@@ -107,3 +107,13 @@ reads the pre-extracted JSON in `src/data/`.
   prints a large "A" explicitly labelled as the booklet-set code) and reads that
   column of the key. If a future year's download ever turns out to be a different
   booklet set, its answers would be wrong until that's corrected here.
+
+## Publishing an update to the phone app
+
+1. Build the APK as usual and copy it to **`releases/latest.apk`** (project root, *not* `public/`).
+2. Raise `version` in `public/version.json` (and `APP_VERSION` in `src/version.js` for the new build).
+3. Keep `Start-StudyTracker.bat` running: phones on the same Wi-Fi see the update banner and
+   download `http://<PC-IP>:5173/releases/latest.apk`, which the dev server serves from `releases/`.
+
+Do not put APKs in `public/`: everything there is copied into the app build, so each new APK
+would contain the previous one (this is why builds had grown to ~120 MB).

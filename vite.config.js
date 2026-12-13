@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { readFileSync, existsSync } from 'fs'
+import { readFileSync, existsSync, statSync, createReadStream } from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 
@@ -55,7 +55,31 @@ function mpscNotificationPlugin() {
   }
 }
 
+// Serves APKs from ./releases at /releases/<name>.apk (the URL in public/version.json).
+// They live OUTSIDE public/ on purpose: everything in public/ is copied into every
+// build, so an APK kept there got packed inside the next APK (which then grew by
+// the size of the previous one on every release).
+const RELEASES_DIR = path.join(__dirname, 'releases')
+function apkReleasesPlugin() {
+  const serve = (req, res, next) => {
+    const name = decodeURIComponent((req.url || '').split('?')[0]).replace(/^\/+/, '')
+    if (!/^[\w.-]+\.apk$/i.test(name)) return next()
+    const file = path.join(RELEASES_DIR, name)
+    if (!existsSync(file)) return next()
+    res.setHeader('Content-Type', 'application/vnd.android.package-archive')
+    res.setHeader('Content-Length', statSync(file).size)
+    res.setHeader('Content-Disposition', `attachment; filename="${name}"`)
+    res.setHeader('Cache-Control', 'no-store')
+    createReadStream(file).pipe(res)
+  }
+  return {
+    name: 'apk-releases',
+    configureServer(server) { server.middlewares.use('/releases', serve) },
+    configurePreviewServer(server) { server.middlewares.use('/releases', serve) },
+  }
+}
+
 export default defineConfig({
-  plugins: [react(), mpscNotificationPlugin()],
+  plugins: [react(), mpscNotificationPlugin(), apkReleasesPlugin()],
   server: { port: 5173, strictPort: false, host: '0.0.0.0' }
 })
