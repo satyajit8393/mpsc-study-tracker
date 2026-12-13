@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Login from './components/Login.jsx'
 import Sidebar from './components/Sidebar.jsx'
 import Dashboard from './components/Dashboard.jsx'
@@ -16,7 +16,9 @@ import GroupCRevision from './components/GroupCRevision.jsx'
 import OtherExamsRevision from './components/OtherExamsRevision.jsx'
 import WeakTopics from './components/WeakTopics.jsx'
 import Chat from './components/Chat.jsx'
-import { usePersistentState, useProgress, exportAllState, importAllState } from './store.js'
+import { usePersistentState, useProgress } from './store.js'
+import BackupRestore from './components/BackupRestore.jsx'
+import { ensureDailyBackup } from './backup.js'
 
 import schedule2027 from './data/schedule-2027.json'
 import schedule2028 from './data/schedule-2028.json'
@@ -45,6 +47,13 @@ export default function App() {
   const [progressGroupC, setProgressGroupC] = useProgress('groupc')
   const [progressITPrep, setProgressITPrep] = useProgress('itprep')
 
+  // Today's automatic backup (to the PC's backup folder), a few seconds after opening, re-checked every 15 min
+  useEffect(() => {
+    const first = setTimeout(ensureDailyBackup, 5000)
+    const t = setInterval(ensureDailyBackup, 15 * 60 * 1000)
+    return () => { clearTimeout(first); clearInterval(t) }
+  }, [])
+
   if (!profile) {
     return <Login onLogin={(name) => setProfile({ name })} />
   }
@@ -58,17 +67,6 @@ export default function App() {
   const notebook = isITPrep ? notebookITPrep : isGroupC ? notebookGroupC : notebookRajyaseva
   const setNotebook = isITPrep ? setNotebookITPrep : isGroupC ? setNotebookGroupC : setNotebookRajyaseva
 
-  const handleExport = () => exportAllState()
-  const handleImport = (file) => {
-    importAllState(file, (ok) => {
-      if (ok) {
-        alert('Progress imported successfully. Reloading...')
-        window.location.reload()
-      } else {
-        alert('Could not read that file — make sure it is a backup exported from this app.')
-      }
-    })
-  }
 
   return (
     <div className="app-shell">
@@ -94,8 +92,7 @@ export default function App() {
         onOpenITPrepRevision={() => setView('itprep-revision')}
         onOpenBehavioral={() => setView('behavioral')}
         onOpenCompanies={() => setView('companies')}
-        onExport={handleExport}
-        onImport={handleImport}
+        onOpenBackup={() => setView('backup')}
         open={sidebarOpen}
         onClose={() => setSidebarOpen(false)}
       />
@@ -151,6 +148,7 @@ export default function App() {
         {view === 'itprep-revision' && <ITPrepRevision />}
         {view === 'behavioral' && <Behavioral />}
         {view === 'companies' && <Companies />}
+        {view === 'backup' && <BackupRestore />}
       </div>
     </div>
   )

@@ -30,15 +30,14 @@ const TOOL_ICONS = {
   chat: { icon: '\u{1F4AC}', color: '#7C4DFF' },
   practice: { icon: '✍️', color: '#2A9D8F' },
   mains: { icon: '\u{1F4DD}', color: '#E9A62A' },
-  export: { icon: '\u{1F4E4}', color: '#5C9EAD' },
-  import: { icon: '\u{1F4E5}', color: '#5C9EAD' },
+  backup: { icon: '\u{1F5C4}️', color: '#5C9EAD' },
   resources: { icon: '\u{1F4C1}', color: '#8D6E63' },
   revision: { icon: '\u{1F501}', color: '#43AA8B' },
   behavioral: { icon: '\u{1F91D}', color: '#F4A259' },
   companies: { icon: '\u{1F3E2}', color: '#4D9DE0' },
 }
 
-export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onExport, onImport, open, onClose }) {
+export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
   // On mobile the sidebar is an off-canvas drawer -- any navigation choice
   // should also close it, same as a normal mobile nav drawer behaves.
   const go = (fn) => { fn(); if (onClose) onClose() }
@@ -228,18 +227,9 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
             </div>
           </>
         )}
-        <div className="nav-item" style={{ color: TOOL_ICONS.export.color }} onClick={onExport}>
-          <span className="nav-icon">{TOOL_ICONS.export.icon}</span>Export Progress (JSON)
+        <div className={`nav-item ${view === 'backup' ? 'active' : ''}`} style={{ color: TOOL_ICONS.backup.color }} onClick={() => go(onOpenBackup)}>
+          <span className="nav-icon">{TOOL_ICONS.backup.icon}</span>Backup &amp; Restore
         </div>
-        <label className="nav-item" style={{ display: 'block', cursor: 'pointer', color: TOOL_ICONS.import.color }}>
-          <span className="nav-icon">{TOOL_ICONS.import.icon}</span>Import Progress (JSON)
-          <input
-            type="file"
-            accept="application/json"
-            style={{ display: 'none' }}
-            onChange={(e) => e.target.files[0] && onImport(e.target.files[0])}
-          />
-        </label>
       </div>
       </div>
       {isDesktop && (

@@ -1,6 +1,13 @@
 @echo off
 title MPSC Study Tracker - Server
 cd /d "%~dp0"
+rem Already running? Just open it (a second copy would fail: port 5173 is fixed).
+netstat -ano | findstr /r /c:":5173 .*LISTENING" >nul
+if not errorlevel 1 (
+  echo MPSC Study Tracker is already running. Opening http://localhost:5173 ...
+  start "" http://localhost:5173
+  exit /b 0
+)
 echo Starting MPSC Study Tracker...
 start "MPSC Study Tracker Server" cmd /k "npm run dev"
 timeout /t 4 /nobreak >nul
