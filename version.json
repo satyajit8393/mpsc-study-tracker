@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "apkUrl": "http://192.168.1.2:8080/releases/latest.apk",
-  "notes": "New: the app now has a permanent web link that works from anywhere, even with the PC off -- https://satyajit8393.github.io/mpsc-study-tracker/ (install it from there via Add to Home Screen on iPhone or Android). Also new: every day in the Daily Timetable now has a Copy button to copy that day's reading list for pasting elsewhere."
+  "notes": "New: each day in the Daily Timetable now has a Link button -- paste a video/book/channel reference link for that day. Also new: Books & Chapters now groups each subject's chapters by class (Cl.6, Cl.7, etc.) as separate sections instead of one long mixed list."
 }
