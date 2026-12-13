@@ -1,0 +1,5 @@
+{
+  "version": 18,
+  "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
+  "notes": "Desktop only: the sidebar is now resizable -- drag its right edge to widen/narrow it (double-click the edge to reset to default width). Your chosen width is remembered next time you open the app. No change to the mobile/phone layout."
+}

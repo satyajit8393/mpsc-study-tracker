@@ -1,0 +1,114 @@
+[
+  {
+    "id": "beh_w1_q1",
+    "week": "Week 1",
+    "category": "HR / Intro",
+    "question": "Tell me about yourself.",
+    "framework": "Structure: (1) Current role + years of experience + core tech stack in 2 lines. (2) One or two standout achievements with numbers (scaled X to Y, reduced latency by Z%). (3) Why you're looking now, tied to growth/impact, never just money. Keep it under 90 seconds -- this sets the tone for the whole interview, so end on a note that invites a follow-up question into your strongest project."
+  },
+  {
+    "id": "beh_w1_q2",
+    "week": "Week 1",
+    "category": "HR / Intro",
+    "question": "Why do you want to leave your current company?",
+    "framework": "Never criticize your current employer. Frame around what you're moving TOWARD, not away from: bigger scale/ownership, remote-first culture, a tech stack you want to grow in, or a role that better matches your 7 years of experience. One honest, neutral line on limitation (e.g. 'limited scope for backend ownership in my current role') is fine, but spend 80% of the answer on what excites you about this move."
+  },
+  {
+    "id": "beh_w2_q1",
+    "week": "Week 2",
+    "category": "Conflict Management",
+    "question": "Describe a conflict with a teammate and how you resolved it.",
+    "framework": "STAR: Situation (disagreement on approach -- e.g. a teammate wanted a quick fix, you wanted a proper refactor). Task (deliver without damaging the relationship or the deadline). Action (you listened to their reasoning first, proposed a compromise or a data-backed test, looped in a neutral third party only if needed). Result (shipped on time, and describe how the working relationship was afterward -- interviewers specifically probe for whether you preserved the relationship, not just 'won' the argument)."
+  },
+  {
+    "id": "beh_w2_q2",
+    "week": "Week 2",
+    "category": "Project Delivery",
+    "question": "Tell me about a time you missed a deadline. Why did it slip and what were the repercussions?",
+    "framework": "Be honest about the cause (scope creep, underestimation, a dependency that broke) -- don't blame others. Show what you did when you realized it would slip: communicated early, renegotiated scope, brought in help. End with the concrete change you made afterward (better estimation buffer, breaking stories smaller, earlier risk flagging) -- interviewers are testing whether you learn from it, not whether it happened."
+  },
+  {
+    "id": "beh_w3_q1",
+    "week": "Week 3",
+    "category": "Conflict Management",
+    "question": "How do you handle disagreement with your manager's technical decision?",
+    "framework": "Show you can disagree respectfully and with data: state your concern clearly and early (not after the fact), bring evidence (benchmarks, past incidents, a smaller prototype), and if overruled, commit fully rather than quietly resisting. A good close: 'I'll push hard with data while I think there's a better option, but once a decision is made I execute it as my own.'"
+  },
+  {
+    "id": "beh_w3_q2",
+    "week": "Week 3",
+    "category": "Leadership",
+    "question": "Describe a time you mentored a junior engineer.",
+    "framework": "Pick a concrete example: pairing sessions, code review as a teaching tool, or helping them own a feature end-to-end. Show the specific technique you used (not just 'I helped them') and the measurable outcome -- they started shipping independently, their code review turnaround improved, or they owned the next similar feature solo."
+  },
+  {
+    "id": "beh_w4_q1",
+    "week": "Week 4",
+    "category": "Prioritization",
+    "question": "How do you prioritize tasks under pressure with multiple deadlines?",
+    "framework": "Describe your actual framework: impact vs effort, business criticality, what blocks other people's work first. Give one real example where you had to say no or push back a deadline on a lower-priority item, and how you communicated that tradeoff upward -- interviewers want to see you make the tradeoff explicit, not silently overcommit and burn out."
+  },
+  {
+    "id": "beh_w4_q2",
+    "week": "Week 4",
+    "category": "Ownership / Incident",
+    "question": "Tell me about a production outage you handled.",
+    "framework": "STAR with emphasis on calm triage: how you first detected/were alerted, how you narrowed down the root cause (logs, metrics, recent deploys), immediate mitigation (rollback/feature flag/scale up) before root-causing fully, then the postmortem and the concrete prevention step (alert added, test added, runbook written). Shows ownership under pressure, which is exactly what a managerial round probes for."
+  },
+  {
+    "id": "beh_w5_q1",
+    "week": "Week 5",
+    "category": "Leadership",
+    "question": "Describe a time you had to give difficult feedback to a team member.",
+    "framework": "Show you did it privately, specifically (cite concrete examples, not vague impressions), and framed around impact and a path forward rather than character. Mention follow-up -- did you check in afterward, did behavior improve. This question is really testing emotional maturity and directness, both expected at senior level even without formal management title."
+  },
+  {
+    "id": "beh_w5_q2",
+    "week": "Week 5",
+    "category": "Leadership",
+    "question": "How do you handle an underperforming team member?",
+    "framework": "Even as an IC, you may be asked this if targeting lead-adjacent roles. Framework: first understand the root cause (skill gap vs motivation vs unclear expectations vs personal issue) before acting, set clear and measurable expectations, offer support (pairing, resources), and know when/how to escalate to an actual manager if it doesn't improve -- show judgment on when something is above your authority to fully resolve."
+  },
+  {
+    "id": "beh_w6_q1",
+    "week": "Week 6",
+    "category": "HR / Intro",
+    "question": "Tell me about your proudest technical achievement.",
+    "framework": "Pick something with clear, quantifiable business or technical impact (latency reduced, cost saved, a system you designed that scaled well, or you led end-to-end). Explain your specific contribution clearly if it was a team effort -- avoid 'we' language for the parts that were actually yours. Close with what made it hard and what you'd do differently now with more experience."
+  },
+  {
+    "id": "beh_w6_q2",
+    "week": "Week 6",
+    "category": "Growth Mindset",
+    "question": "Tell me about a time you failed. What did you learn?",
+    "framework": "Pick a real failure with real stakes (a bad design decision, a missed edge case that caused an incident, a project that got cancelled) -- not a fake humble-brag failure. Own it without excessive self-flagellation, state the concrete lesson, and ideally show you've applied that lesson since (a process change, a new habit, a technique you now always use)."
+  },
+  {
+    "id": "beh_w7_q1",
+    "week": "Week 7",
+    "category": "HR / Intro",
+    "question": "Why should we hire you over other candidates?",
+    "framework": "Don't guess at what other candidates are like. Instead, connect your specific track record (7 years, specific stack, specific scale you've worked at) directly to what's in the job description -- name 2-3 concrete things from their JD and map your experience onto them. Confidence without arrogance: state it as fit, not superiority."
+  },
+  {
+    "id": "beh_w7_q2",
+    "week": "Week 7",
+    "category": "Adaptability",
+    "question": "How do you handle ambiguity in requirements?",
+    "framework": "Show a concrete process: ask clarifying questions early, make reasonable assumptions explicit in writing (so they can be corrected), build the smallest testable version first rather than guessing at the full scope, and iterate with the stakeholder. Give one real example where ambiguous requirements turned out differently than your first assumption, and how you adapted without it costing much rework."
+  },
+  {
+    "id": "beh_w8_q1",
+    "week": "Week 8",
+    "category": "HR / Negotiation",
+    "question": "What are your salary expectations?",
+    "framework": "Research the range first (Levels.fyi/Glassdoor/AmbitionBox for the specific company+role+location). State a researched range, not a single number, anchored 30-40% above current CTC given you're changing companies, and mention you're flexible based on the full package (remote policy, bonus, stock). Avoid being the first to name a number if you can redirect once ('What's the budgeted range for this role?') -- but have a number ready if pressed."
+  },
+  {
+    "id": "beh_w8_q2",
+    "week": "Week 8",
+    "category": "HR / WFH",
+    "question": "Why do you want to work remotely / fully WFH permanently?",
+    "framework": "Frame around productivity and output, not just personal convenience: deep-focus work needs fewer interruptions, you've already proven you can deliver independently (cite a concrete remote/hybrid project), and you manage communication proactively (overlap hours, async updates, documentation habits). If the company is remote-first by design, affirm that you thrive in async, written-communication-heavy cultures specifically."
+  }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "id": "gc_824b73b7113d",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-1",
+    "title": "Coding-Decoding",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_df5c8baf7a8f",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-2",
+    "title": "Blood Relations / Relationship",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a0be948533c0",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-3",
+    "title": "Analogies",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_e9a0cef1de5b",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-4",
+    "title": "Classification",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_4c3f796f2028",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-5",
+    "title": "Problems on Dice (Verbal/Non-Verbal)",
+    "marker": "O",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_de402542b8a8",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-6",
+    "title": "Series (Number/Letter)",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_e66737de900c",
+    "subject": "Mental Ability",
+    "book": "B.Ed CET",
+    "chapterNo": "MA-7",
+    "title": "Syllogism",
+    "marker": "G",
+    "paperType": "Mental Ability",
+    "pageCount": null
+  },
+  {
+    "id": "gc_9a22efcbc4e6",
+    "subject": "General Knowledge",
+    "book": "B.Ed CET",
+    "chapterNo": "GK-1",
+    "title": "Current Events - National & International",
+    "marker": "G",
+    "paperType": "General Knowledge",
+    "pageCount": null
+  },
+  {
+    "id": "gc_89491b2dc0bd",
+    "subject": "General Knowledge",
+    "book": "B.Ed CET",
+    "chapterNo": "GK-2",
+    "title": "Current Affairs - Science & Technology",
+    "marker": "O",
+    "paperType": "General Knowledge",
+    "pageCount": null
+  },
+  {
+    "id": "gc_dae2a3693a91",
+    "subject": "General Knowledge",
+    "book": "B.Ed CET",
+    "chapterNo": "GK-3",
+    "title": "History, Civics and Geography Basics",
+    "marker": "G",
+    "paperType": "General Knowledge",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d55a1c16ca26",
+    "subject": "General Knowledge",
+    "book": "B.Ed CET",
+    "chapterNo": "GK-4",
+    "title": "Political Science / Indian Polity Basics",
+    "marker": "O",
+    "paperType": "General Knowledge",
+    "pageCount": null
+  },
+  {
+    "id": "gc_bf30033d0363",
+    "subject": "General Knowledge",
+    "book": "B.Ed CET",
+    "chapterNo": "GK-5",
+    "title": "General Literature",
+    "marker": "S",
+    "paperType": "General Knowledge",
+    "pageCount": null
+  },
+  {
+    "id": "gc_1ad27e72fae1",
+    "subject": "Teaching Aptitude",
+    "book": "B.Ed CET",
+    "chapterNo": "TA-1",
+    "title": "Leadership Qualities Awareness",
+    "marker": "O",
+    "paperType": "Teaching Aptitude",
+    "pageCount": null
+  },
+  {
+    "id": "gc_da7eefd50ba4",
+    "subject": "Teaching Aptitude",
+    "book": "B.Ed CET",
+    "chapterNo": "TA-2",
+    "title": "Communication Skills",
+    "marker": "G",
+    "paperType": "Teaching Aptitude",
+    "pageCount": null
+  },
+  {
+    "id": "gc_ce33162965df",
+    "subject": "Teaching Aptitude",
+    "book": "B.Ed CET",
+    "chapterNo": "TA-3",
+    "title": "Changes in Education and Society",
+    "marker": "G",
+    "paperType": "Teaching Aptitude",
+    "pageCount": null
+  },
+  {
+    "id": "gc_f22068023262",
+    "subject": "Teaching Aptitude",
+    "book": "B.Ed CET",
+    "chapterNo": "TA-4",
+    "title": "Professional Commitment",
+    "marker": "O",
+    "paperType": "Teaching Aptitude",
+    "pageCount": null
+  },
+  {
+    "id": "gc_2a096ae7658c",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-1",
+    "title": "Reading Comprehension",
+    "marker": "G",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d687b34f86c3",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-2",
+    "title": "Grammar Focus",
+    "marker": "G",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a54898431414",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-3",
+    "title": "Vocabulary Focus",
+    "marker": "O",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_7e56656c741a",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-4",
+    "title": "Sentence Formation",
+    "marker": "O",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_f0b32756df32",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-5",
+    "title": "Phonetics",
+    "marker": "S",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d67b780703ad",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-6",
+    "title": "Figures of Speech",
+    "marker": "S",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_1ecf22107db1",
+    "subject": "English (ELCT - optional)",
+    "book": "B.Ed CET",
+    "chapterNo": "ELCT-7",
+    "title": "Verbal Idioms and Proverbs",
+    "marker": "O",
+    "paperType": "ELCT",
+    "pageCount": null
+  },
+  {
+    "id": "gc_6985a95e4d5b",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-1",
+    "title": "Current Affairs - National & International",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_1f176d11db92",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-2",
+    "title": "Current Affairs - Maharashtra",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_7161d4111989",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-3",
+    "title": "International Relations",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_6d2cb50a43b6",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-4",
+    "title": "Socio-Economic Issues",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_1b0f6578fda9",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-5",
+    "title": "Freedom Movement - Political & Cultural History of Modern India",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_5a629cb4db6d",
+    "subject": "Current Affairs",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "CA-6",
+    "title": "Disaster Management, Prevention & Mitigation",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d61c8caf9770",
+    "subject": "History",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "HI-1",
+    "title": "Modern Indian History - Overview",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_b7c6b84904d1",
+    "subject": "History",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "HI-2",
+    "title": "British Rule in India - Key Events",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_18a3084c963e",
+    "subject": "History",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "HI-3",
+    "title": "Maharashtra in the Freedom Struggle",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_f9d28e34084c",
+    "subject": "History",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "HI-4",
+    "title": "Social Reform Movements in Maharashtra",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a39f534bcc41",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-1",
+    "title": "Physical Geography - Earth and Climate",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_46bee24264b0",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-2",
+    "title": "Latitude and Longitude",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_6c5ed910e093",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-3",
+    "title": "Maharashtra Geography - Land Types & Rainfall",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_df1a4e5d5b2d",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-4",
+    "title": "Maharashtra - Major Crops",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d4c51ddb3310",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-5",
+    "title": "Maharashtra - Rivers and Cities",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_322753de64f5",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-6",
+    "title": "World Geography - Regions Overview",
+    "marker": "S",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_8bc4268ccbf9",
+    "subject": "Geography",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "GE-7",
+    "title": "Maharashtra - Industries",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_09dd2ae867f0",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-1",
+    "title": "National Income",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_d7f5861da73d",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-2",
+    "title": "Agriculture and Industry",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_217252a526db",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-3",
+    "title": "Foreign Trade",
+    "marker": "S",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_0098897c6a9f",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-4",
+    "title": "Banking and Currency",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_f623aee4096b",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-5",
+    "title": "Population, Poverty & Unemployment",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_bacb4fc93b8a",
+    "subject": "Economy",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EC-6",
+    "title": "Government Budgeting, Accounting & Auditing",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_ea6a50ae468b",
+    "subject": "Political Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "PO-1",
+    "title": "Indian Constitution - Basic Features",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_eb34351ad932",
+    "subject": "Political Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "PO-2",
+    "title": "Political System and Governance",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_5c4ded6ffbbd",
+    "subject": "Political Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "PO-3",
+    "title": "Public Policy Overview",
+    "marker": "S",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_5a59ab467257",
+    "subject": "Political Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "PO-4",
+    "title": "Science & Technology Achievements of India",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_5996c696135f",
+    "subject": "General Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "SC-1",
+    "title": "Physics - Basic Concepts",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_0f53450b97d9",
+    "subject": "General Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "SC-2",
+    "title": "Chemistry - Basic Concepts",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_9e5a88ee0d3a",
+    "subject": "General Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "SC-3",
+    "title": "Zoology - Basic Concepts",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_e3243ae1f157",
+    "subject": "General Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "SC-4",
+    "title": "Botany - Basic Concepts",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_5b134aefb222",
+    "subject": "General Science",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "SC-5",
+    "title": "Hygiene and Health",
+    "marker": "S",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_59c484717786",
+    "subject": "Arithmetic",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "AR-1",
+    "title": "Number System - Addition/Subtraction",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_e3c6adb0fccb",
+    "subject": "Arithmetic",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "AR-2",
+    "title": "Multiplication and Division",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_212fb17b42ac",
+    "subject": "Arithmetic",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "AR-3",
+    "title": "Decimals and Fractions",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_88031c59db43",
+    "subject": "Arithmetic",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "AR-4",
+    "title": "Percentages",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a63b70a31f1c",
+    "subject": "Arithmetic",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "AR-5",
+    "title": "Simplification Problems",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_ce2d9aa79ee3",
+    "subject": "Intelligence Test",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "IT-1",
+    "title": "Coding-Decoding",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_948bbbf8822f",
+    "subject": "Intelligence Test",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "IT-2",
+    "title": "Series Completion",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a94e8c739e7f",
+    "subject": "Intelligence Test",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "IT-3",
+    "title": "Classification",
+    "marker": "G",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_b8cffccb0991",
+    "subject": "Intelligence Test",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "IT-4",
+    "title": "Analogy",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_365341d2a267",
+    "subject": "Intelligence Test",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "IT-5",
+    "title": "Reasoning Speed & Accuracy Practice",
+    "marker": "O",
+    "paperType": "Prelim",
+    "pageCount": null
+  },
+  {
+    "id": "gc_0f0ab03ebff1",
+    "subject": "Marathi (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "MR-1",
+    "title": "Marathi Vocabulary",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_6f6f2b1f14a3",
+    "subject": "Marathi (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "MR-2",
+    "title": "Marathi Sentence Construction",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_254e7eabcd86",
+    "subject": "Marathi (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "MR-3",
+    "title": "Marathi Grammar",
+    "marker": "G",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_3f0d5a28f51f",
+    "subject": "Marathi (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "MR-4",
+    "title": "Marathi Idioms and Proverbs",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_123788307af5",
+    "subject": "Marathi (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "MR-5",
+    "title": "Marathi Passage / Comprehension",
+    "marker": "G",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_e0c91dd502c4",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-1",
+    "title": "English Grammar and Usage",
+    "marker": "G",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_7e097fce243e",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-2",
+    "title": "Error Correction",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_eb0bc01d2375",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-3",
+    "title": "Synonyms and Antonyms",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_fe9b0193b1de",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-4",
+    "title": "Voice - Active/Passive",
+    "marker": "S",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_b0bbed01d5ee",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-5",
+    "title": "Spelling and Idioms",
+    "marker": "S",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  },
+  {
+    "id": "gc_a619f16a7b89",
+    "subject": "English (Mains Language Paper)",
+    "book": "MPSC Group C Prelim",
+    "chapterNo": "EN-6",
+    "title": "Sentence Arrangement / Fill in the Blanks",
+    "marker": "O",
+    "paperType": "Mains-Language",
+    "pageCount": null
+  }
+]

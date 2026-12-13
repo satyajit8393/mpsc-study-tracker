@@ -1,0 +1,2761 @@
+[
+  {
+    "id": "ssc2024_q1",
+    "chapterRef": "History",
+    "questionText": "Who among the following has authored the play 'Nil Darpan'?",
+    "options": [
+      { "label": "A", "text": "Motilal Nehru" },
+      { "label": "B", "text": "Chittaranjan Das" },
+      { "label": "C", "text": "Dinabandhu Mitra" },
+      { "label": "D", "text": "Sarojini Naidu" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q1"
+  },
+  {
+    "id": "ssc2024_q2",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following awards was won by Lata Mangeshkar in the year 2001?",
+    "options": [
+      { "label": "A", "text": "Filmfare Lifetime Achievement Award" },
+      { "label": "B", "text": "Padma Vibhushan" },
+      { "label": "C", "text": "Dadasaheb Phalke Award" },
+      { "label": "D", "text": "Bharat Ratna" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q2"
+  },
+  {
+    "id": "ssc2024_q3",
+    "chapterRef": "Science",
+    "questionText": "Which of the following is a correct order of basicity (most basic first) of the Group 1 hydroxides?",
+    "options": [
+      { "label": "A", "text": "LiOH>NaOH>KOH>CsOH" },
+      { "label": "B", "text": "LiOH>KOH>CsOH>NaOH" },
+      { "label": "C", "text": "KOH>CsOH>NaOH>LiOH" },
+      { "label": "D", "text": "CsOH>KOH>NaOH>LiOH" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q3"
+  },
+  {
+    "id": "ssc2024_q4",
+    "chapterRef": "History",
+    "questionText": "Who founded the Prarthana Samaj in Mumbai in 1867?",
+    "options": [
+      { "label": "A", "text": "Atmaram Pandurang" },
+      { "label": "B", "text": "Gopal Krishna Gokhale" },
+      { "label": "C", "text": "Shri Ram Bajpai" },
+      { "label": "D", "text": "Ram Mohan Roy" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q4"
+  },
+  {
+    "id": "ssc2024_q5",
+    "chapterRef": "History",
+    "questionText": "Who among the following formed the Bihar Provincial Kisan Sabha in 1929?",
+    "options": [
+      { "label": "A", "text": "Kunwar Singh" },
+      { "label": "B", "text": "JM Sengupta" },
+      { "label": "C", "text": "Jayprakash Narayan" },
+      { "label": "D", "text": "Swami Sahajanand Saraswati" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q5"
+  },
+  {
+    "id": "ssc2024_q6",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which city was the first golf club of India situated?",
+    "options": [
+      { "label": "A", "text": "Shimla" },
+      { "label": "B", "text": "Gulmarg" },
+      { "label": "C", "text": "Mysore" },
+      { "label": "D", "text": "Kolkata" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q6"
+  },
+  {
+    "id": "ssc2024_q7",
+    "chapterRef": "Polity",
+    "questionText": "Which article has a similar provision to that of Article 32 and deals with writ jurisdiction?",
+    "options": [
+      { "label": "A", "text": "Article 227" },
+      { "label": "B", "text": "Article 228" },
+      { "label": "C", "text": "Article 225" },
+      { "label": "D", "text": "Article 226" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q7"
+  },
+  {
+    "id": "ssc2024_q8",
+    "chapterRef": "History",
+    "questionText": "Mahendravarman I was the ruler of which of the following dynasties?",
+    "options": [
+      { "label": "A", "text": "Pandya" },
+      { "label": "B", "text": "Chola" },
+      { "label": "C", "text": "Chalukya" },
+      { "label": "D", "text": "Pallava" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q8"
+  },
+  {
+    "id": "ssc2024_q9",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who is Union Minister of State (Independent Charge) for Science and Technology as of July 2023?",
+    "options": [
+      { "label": "A", "text": "Ramesh Pokhriyal" },
+      { "label": "B", "text": "Dharmendra Pradhan" },
+      { "label": "C", "text": "Ashwini Vaishnaw" },
+      { "label": "D", "text": "Jitendra Singh" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q10"
+  },
+  {
+    "id": "ssc2024_q10",
+    "chapterRef": "Current Affairs",
+    "questionText": "Lathmar Holi is primarily celebrated in the state of:",
+    "options": [
+      { "label": "A", "text": "Karnataka" },
+      { "label": "B", "text": "Arunachal Pradesh" },
+      { "label": "C", "text": "Uttar Pradesh" },
+      { "label": "D", "text": "Himachal Pradesh" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q11"
+  },
+  {
+    "id": "ssc2024_q11",
+    "chapterRef": "Geography",
+    "questionText": "When the analysis of population density is done by calculating it through net cultivated area, then the measure is termed as:",
+    "options": [
+      { "label": "A", "text": "Agricultural density" },
+      { "label": "B", "text": "Physiological density" },
+      { "label": "C", "text": "Gross density" },
+      { "label": "D", "text": "Net density" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q14"
+  },
+  {
+    "id": "ssc2024_q12",
+    "chapterRef": "Current Affairs",
+    "questionText": "Mohan Veena player, Pandit Vishwa Mohan Bhatt won which award in the year 1994?",
+    "options": [
+      { "label": "A", "text": "Sangita Kalanidhi" },
+      { "label": "B", "text": "Oscar" },
+      { "label": "C", "text": "Grammy" },
+      { "label": "D", "text": "Sangeet Natak Akademi" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q15"
+  },
+  {
+    "id": "ssc2024_q13",
+    "chapterRef": "Geography",
+    "questionText": "Which plateau is very fertile because it is rich in black soil that is very good for farming?",
+    "options": [
+      { "label": "A", "text": "African plateau" },
+      { "label": "B", "text": "Ethiopian plateau" },
+      { "label": "C", "text": "Katanga plateau" },
+      { "label": "D", "text": "Deccan lava plateau" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q16"
+  },
+  {
+    "id": "ssc2024_q14",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who is the Chief Minister of Tamil Nadu as of July 2023?",
+    "options": [
+      { "label": "A", "text": "Pinarayi Vijayan" },
+      { "label": "B", "text": "M Yedurappa" },
+      { "label": "C", "text": "KN Nehru" },
+      { "label": "D", "text": "MK Stalin" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q18"
+  },
+  {
+    "id": "ssc2024_q15",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which year was Project Tiger launched in India?",
+    "options": [
+      { "label": "A", "text": "1985" },
+      { "label": "B", "text": "1973" },
+      { "label": "C", "text": "1972" },
+      { "label": "D", "text": "1970" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q20"
+  },
+  {
+    "id": "ssc2024_q16",
+    "chapterRef": "Current Affairs",
+    "questionText": "The head office of the Board of Control for Cricket in India (BCCI) is located in ________.",
+    "options": [
+      { "label": "A", "text": "Mumbai" },
+      { "label": "B", "text": "Kolkata" },
+      { "label": "C", "text": "New Delhi" },
+      { "label": "D", "text": "Chennai" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q21"
+  },
+  {
+    "id": "ssc2022_q1",
+    "chapterRef": "Current Affairs",
+    "questionText": "The term 'Back-stick' is used in which of the following games/sports?",
+    "options": [
+      { "label": "A", "text": "Basketball" },
+      { "label": "B", "text": "Badminton" },
+      { "label": "C", "text": "Hockey" },
+      { "label": "D", "text": "Volleyball" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q1"
+  },
+  {
+    "id": "ssc2022_q2",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following festivals in Punjab is celebrated to commemorate the formation of the Khalsa Panth?",
+    "options": [
+      { "label": "A", "text": "Lohri" },
+      { "label": "B", "text": "Hola Mohalla" },
+      { "label": "C", "text": "Teej" },
+      { "label": "D", "text": "Baisakhi" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q2"
+  },
+  {
+    "id": "ssc2022_q3",
+    "chapterRef": "Current Affairs",
+    "questionText": "What theme was decided to celebrate the second 'International Day of Yoga' in India (2016)?",
+    "options": [
+      { "label": "A", "text": "Yoga for the achievement of the Sustainable Development Goals" },
+      { "label": "B", "text": "Yoga for Peace" },
+      { "label": "C", "text": "Yoga for Wellness" },
+      { "label": "D", "text": "Yoga for Heart" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q3"
+  },
+  {
+    "id": "ssc2022_q4",
+    "chapterRef": "Science",
+    "questionText": "Chemical formula of quick lime is ______.",
+    "options": [
+      { "label": "A", "text": "CaO" },
+      { "label": "B", "text": "CO2" },
+      { "label": "C", "text": "CaCO3" },
+      { "label": "D", "text": "Ca(OH)2" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q4"
+  },
+  {
+    "id": "ssc2022_q5",
+    "chapterRef": "Science",
+    "questionText": "What is the unit of work done?",
+    "options": [
+      { "label": "A", "text": "Watt" },
+      { "label": "B", "text": "Decibel" },
+      { "label": "C", "text": "Ampere" },
+      { "label": "D", "text": "Joule" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q5"
+  },
+  {
+    "id": "ssc2022_q6",
+    "chapterRef": "Science",
+    "questionText": "Which of the following sites does 'Not' have a nuclear power plant?",
+    "options": [
+      { "label": "A", "text": "Vijayawada" },
+      { "label": "B", "text": "Naraura" },
+      { "label": "C", "text": "Tarapur" },
+      { "label": "D", "text": "Rawat Bhata" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q6"
+  },
+  {
+    "id": "ssc2022_q7",
+    "chapterRef": "History",
+    "questionText": "The Ramakrishna Mission stressed the ideal of __________ through social service and selfless action.",
+    "options": [
+      { "label": "A", "text": "bhakti" },
+      { "label": "B", "text": "education" },
+      { "label": "C", "text": "salvation" },
+      { "label": "D", "text": "God" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q7"
+  },
+  {
+    "id": "ssc2022_q9",
+    "chapterRef": "History",
+    "questionText": "Which of the following Dynasties established the kingdom of Vijayanagara?",
+    "options": [
+      { "label": "A", "text": "Sangama Dynasty" },
+      { "label": "B", "text": "Nagama Dynasty" },
+      { "label": "C", "text": "Soma Dynasty" },
+      { "label": "D", "text": "Tuluva Dynasty" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q9"
+  },
+  {
+    "id": "ssc2022_q10",
+    "chapterRef": "Current Affairs",
+    "questionText": "When was 'Vayudoot' airline set up in India?",
+    "options": [
+      { "label": "A", "text": "1981" },
+      { "label": "B", "text": "1991" },
+      { "label": "C", "text": "1971" },
+      { "label": "D", "text": "1969" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q10"
+  },
+  {
+    "id": "ssc2022_q11",
+    "chapterRef": "Geography",
+    "questionText": "Wearing away of landscape by different agents like water, wind and ice is called ______.",
+    "options": [
+      { "label": "A", "text": "Weathering" },
+      { "label": "B", "text": "Erosion" },
+      { "label": "C", "text": "Metamorphosis" },
+      { "label": "D", "text": "Sedimentation" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q11"
+  },
+  {
+    "id": "ssc2022_q13",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who among the following is known as 'Sarod Samrat' in Indian Classical Music?",
+    "options": [
+      { "label": "A", "text": "Pandit Ravishankar Prasad" },
+      { "label": "B", "text": "Aamir Ali Khan" },
+      { "label": "C", "text": "Amjad Ali Khan" },
+      { "label": "D", "text": "Kishan Maharaj" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q13"
+  },
+  {
+    "id": "ssc2022_q14",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following is NOT one of the methods of national income estimation?",
+    "options": [
+      { "label": "A", "text": "Banking method" },
+      { "label": "B", "text": "Expenditure method" },
+      { "label": "C", "text": "Product method" },
+      { "label": "D", "text": "Income method" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q14"
+  },
+  {
+    "id": "ssc2022_q15",
+    "chapterRef": "Polity",
+    "questionText": "The term 'Parliament' refers to the ____________.",
+    "options": [
+      { "label": "A", "text": "Rajya Sabha" },
+      { "label": "B", "text": "Lok Sabha" },
+      { "label": "C", "text": "State legislature" },
+      { "label": "D", "text": "National legislature" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q15"
+  },
+  {
+    "id": "ssc2022_q17",
+    "chapterRef": "Current Affairs",
+    "questionText": "A 'Camel Protection and Development Policy' has been announced by the government of _______.",
+    "options": [
+      { "label": "A", "text": "Rajasthan" },
+      { "label": "B", "text": "Punjab" },
+      { "label": "C", "text": "Gujarat" },
+      { "label": "D", "text": "Ladakh" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q17"
+  },
+  {
+    "id": "ssc2022_q19",
+    "chapterRef": "Science",
+    "questionText": "In the Golgi apparatus, the maturing face is:",
+    "options": [
+      { "label": "A", "text": "spherical" },
+      { "label": "B", "text": "convex" },
+      { "label": "C", "text": "bi-concave" },
+      { "label": "D", "text": "concave" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q19"
+  },
+  {
+    "id": "ssc2023_q1",
+    "chapterRef": "Current Affairs",
+    "questionText": "The length of the badminton court for singles is:",
+    "options": [
+      { "label": "A", "text": "13.44 m" },
+      { "label": "B", "text": "13.55 m" },
+      { "label": "C", "text": "14 m" },
+      { "label": "D", "text": "13.40 m" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q1"
+  },
+  {
+    "id": "ssc2023_q2",
+    "chapterRef": "Polity",
+    "questionText": "Who is the Administrative Head of the Indian Audit and Accounts Department?",
+    "options": [
+      { "label": "A", "text": "Accountant General" },
+      { "label": "B", "text": "Principal Accountant General" },
+      { "label": "C", "text": "Director General" },
+      { "label": "D", "text": "The Comptroller and Auditor General" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q2"
+  },
+  {
+    "id": "ssc2023_q3",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following is the largest pan-India scheme to strengthen health care infrastructure across the country with focus on primary, secondary and tertiary care services?",
+    "options": [
+      { "label": "A", "text": "LaQshya" },
+      { "label": "B", "text": "AB-PMJAY" },
+      { "label": "C", "text": "PM-ABHIM" },
+      { "label": "D", "text": "PM-MI" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q3"
+  },
+  {
+    "id": "ssc2023_q4",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following festivals is associated with the term 'ties of protection'?",
+    "options": [
+      { "label": "A", "text": "Baisakhi" },
+      { "label": "B", "text": "Karwa Chauth" },
+      { "label": "C", "text": "Chhath Pooja" },
+      { "label": "D", "text": "Raksha Bandhan" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q4"
+  },
+  {
+    "id": "ssc2023_q5",
+    "chapterRef": "Current Affairs",
+    "questionText": "In October 2021, which 19-year-old wrestler won the silver medal at the World Wrestling Championship?",
+    "options": [
+      { "label": "A", "text": "Anshu Malik" },
+      { "label": "B", "text": "Seema Bisla" },
+      { "label": "C", "text": "Sanju Devi" },
+      { "label": "D", "text": "Sonam Malik" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q5"
+  },
+  {
+    "id": "ssc2023_q6",
+    "chapterRef": "Current Affairs",
+    "questionText": "________ emerged as the poorest state as per the first-ever Multi-dimensional Poverty Index (MPI) prepared by Niti Aayog and launched in November 2021.",
+    "options": [
+      { "label": "A", "text": "Bihar" },
+      { "label": "B", "text": "Madhya Pradesh" },
+      { "label": "C", "text": "Uttar Pradesh" },
+      { "label": "D", "text": "Mizoram" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q6"
+  },
+  {
+    "id": "ssc2023_q7",
+    "chapterRef": "Economics",
+    "questionText": "The consumption of fixed capital is also known as _________.",
+    "options": [
+      { "label": "A", "text": "depreciation" },
+      { "label": "B", "text": "net investment" },
+      { "label": "C", "text": "appreciation" },
+      { "label": "D", "text": "gross investment" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q7"
+  },
+  {
+    "id": "ssc2023_q8",
+    "chapterRef": "History",
+    "questionText": "The Vedic Aryans lived in the area called Sapt-Sindhu, which means area drained by seven rivers. One of the rivers among the seven is Jhelum. What was its ancient name?",
+    "options": [
+      { "label": "A", "text": "Askini" },
+      { "label": "B", "text": "Parushni" },
+      { "label": "C", "text": "Vipash" },
+      { "label": "D", "text": "Vitasta" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q8"
+  },
+  {
+    "id": "ssc2023_q9",
+    "chapterRef": "History",
+    "questionText": "In Chola administration, ________ was the assembly in the villages which were inhabited predominantly by the Brahmanas.",
+    "options": [
+      { "label": "A", "text": "Ur" },
+      { "label": "B", "text": "Khilya" },
+      { "label": "C", "text": "Nagaram" },
+      { "label": "D", "text": "Sabha" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q9"
+  },
+  {
+    "id": "ssc2023_q10",
+    "chapterRef": "Geography",
+    "questionText": "Which of the following states is NOT a part of the Tapi Basin?",
+    "options": [
+      { "label": "A", "text": "Rajasthan" },
+      { "label": "B", "text": "Maharashtra" },
+      { "label": "C", "text": "Madhya Pradesh" },
+      { "label": "D", "text": "Gujarat" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q10"
+  },
+  {
+    "id": "ssc2023_q11",
+    "chapterRef": "Science",
+    "questionText": "Which of the following is used as a cooling medium for the Large Hadron Collider (LHC) and the superconducting magnets in MRI scanners and NMR spectrometers?",
+    "options": [
+      { "label": "A", "text": "Neon" },
+      { "label": "B", "text": "Chlorine" },
+      { "label": "C", "text": "Argon" },
+      { "label": "D", "text": "Helium" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q11"
+  },
+  {
+    "id": "ssc2023_q12",
+    "chapterRef": "Current Affairs",
+    "questionText": "In 2018, Google Doodle celebrated the 100th birthday of Mrinalini Sarabhai. She is an exponent of which of the following dance forms?",
+    "options": [
+      { "label": "A", "text": "Bharatanatyam and Kathakali" },
+      { "label": "B", "text": "Odissi and Kathak" },
+      { "label": "C", "text": "Kuchipudi and Bharatanatyam" },
+      { "label": "D", "text": "Yakshagana" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q12"
+  },
+  {
+    "id": "ssc2023_q13",
+    "chapterRef": "Current Affairs",
+    "questionText": "Bharatanatyam expresses South Indian religious themes and spiritual ideas of _______.",
+    "options": [
+      { "label": "A", "text": "Sufism" },
+      { "label": "B", "text": "Shaivism" },
+      { "label": "C", "text": "Buddhism" },
+      { "label": "D", "text": "Jainism" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q13"
+  },
+  {
+    "id": "ssc2023_q14",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who among the following musicians is popular for his mastery over the musical instrument Sitar?",
+    "options": [
+      { "label": "A", "text": "Ali Akbar Khan" },
+      { "label": "B", "text": "Vilayat Khan" },
+      { "label": "C", "text": "Bahadur Khan" },
+      { "label": "D", "text": "Amjad Ali Khan" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q14"
+  },
+  {
+    "id": "ssc2023_q15",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following countries was the host of AFC Women's Asia Cup Football 2022?",
+    "options": [
+      { "label": "A", "text": "Japan" },
+      { "label": "B", "text": "Bangladesh" },
+      { "label": "C", "text": "India" },
+      { "label": "D", "text": "China" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q15"
+  },
+  {
+    "id": "ssc2023_q16",
+    "chapterRef": "Current Affairs",
+    "questionText": "Ms Bhakti Pradip Kulkarni was conferred with the Arjuna Award 2022 for her outstanding contribution in which of the following sports?",
+    "options": [
+      { "label": "A", "text": "Table Tennis" },
+      { "label": "B", "text": "Chess" },
+      { "label": "C", "text": "Badminton" },
+      { "label": "D", "text": "Wrestling" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q16"
+  },
+  {
+    "id": "ssc2023_q17",
+    "chapterRef": "History",
+    "questionText": "Who among the following was the founder of 'Tiger Legion' or 'Free India Legion'?",
+    "options": [
+      { "label": "A", "text": "Vinayak Damodar Savarkar" },
+      { "label": "B", "text": "Subhas Chandra Bose" },
+      { "label": "C", "text": "Sohan Singh Bhakhna" },
+      { "label": "D", "text": "Lala Hardayal" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q17"
+  },
+  {
+    "id": "ssc2024_q17",
+    "chapterRef": "Science",
+    "questionText": "Which of the following pairs is INCORRECT regarding the grade of organisation and its example?",
+    "options": [
+      { "label": "A", "text": "Cellular grade organisation - Sycon" },
+      { "label": "B", "text": "Protoplasmic grade organisation - Paramecium" },
+      { "label": "C", "text": "Cell-tissue grade organisation - Jellyfish" },
+      { "label": "D", "text": "Tissue-organ grade organisation - Euplectella" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q17"
+  },
+  {
+    "id": "ssc2024_q18",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who is the Chief Minister of Tamil Nadu as of July 2023?",
+    "options": [
+      { "label": "A", "text": "Pinarayi Vijayan" },
+      { "label": "B", "text": "M Yedurappa" },
+      { "label": "C", "text": "KN Nehru" },
+      { "label": "D", "text": "MK Stalin" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q18"
+  },
+  {
+    "id": "ssc2024_q19",
+    "chapterRef": "Geography",
+    "questionText": "Which of the following states is the biggest producer of Pulses?",
+    "options": [
+      { "label": "A", "text": "Madhya Pradesh" },
+      { "label": "B", "text": "Haryana" },
+      { "label": "C", "text": "Punjab" },
+      { "label": "D", "text": "Bihar" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q19"
+  },
+  {
+    "id": "ssc2024_q20",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which year was Project Tiger launched in India?",
+    "options": [
+      { "label": "A", "text": "1985" },
+      { "label": "B", "text": "1973" },
+      { "label": "C", "text": "1972" },
+      { "label": "D", "text": "1970" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q20"
+  },
+  {
+    "id": "ssc2024_q21",
+    "chapterRef": "Current Affairs",
+    "questionText": "The head office of Board of Control for Cricket in India (BCCI) is located in ________.",
+    "options": [
+      { "label": "A", "text": "Mumbai" },
+      { "label": "B", "text": "Kolkata" },
+      { "label": "C", "text": "New Delhi" },
+      { "label": "D", "text": "Chennai" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q21"
+  },
+  {
+    "id": "ssc2024_q22",
+    "chapterRef": "Science",
+    "questionText": "Which of the following decomposition reactions is NOT a redox reaction?",
+    "options": [
+      { "label": "A", "text": "Decomposition of dihydrogen monoxide" },
+      { "label": "B", "text": "Decomposition of sodium hydride" },
+      { "label": "C", "text": "Decomposition of potassium chlorate" },
+      { "label": "D", "text": "Decomposition of calcium carbonate" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q22"
+  },
+  {
+    "id": "ssc2024_q24",
+    "chapterRef": "Economics",
+    "questionText": "___________ is an industry association and self-regulatory organisation (SRO) whose primary objective is to work towards the robust development of the microfinance sector.",
+    "options": [
+      { "label": "A", "text": "Self-help Group Association" },
+      { "label": "B", "text": "Microfinance Institutions Network" },
+      { "label": "C", "text": "Microfinance and Investments Regulatory Authority" },
+      { "label": "D", "text": "NABARD" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q24"
+  },
+  {
+    "id": "ssc2024_q25",
+    "chapterRef": "History",
+    "questionText": "Details about Sudarshana lake is given in a rock inscription at Girnar (Junagarh), which was composed to record the achievements of the Shaka ruler _________.",
+    "options": [
+      { "label": "A", "text": "Rudrasimha III" },
+      { "label": "B", "text": "Rudradaman I" },
+      { "label": "C", "text": "Chashtana" },
+      { "label": "D", "text": "Maues" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 1, Q25"
+  },
+  {
+    "id": "ssc2022_q8",
+    "chapterRef": "Current Affairs",
+    "questionText": "International Non-Violence Day is observed on:",
+    "options": [
+      { "label": "A", "text": "15 August" },
+      { "label": "B", "text": "31 October" },
+      { "label": "C", "text": "2 October" },
+      { "label": "D", "text": "14 November" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q8"
+  },
+  {
+    "id": "ssc2022_q12",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who has been appointed as the new chairman of the Central Board of Direct Taxes in June 2022?",
+    "options": [
+      { "label": "A", "text": "Nitin Gupta" },
+      { "label": "B", "text": "Nidhi Chibber" },
+      { "label": "C", "text": "Ashish Jha" },
+      { "label": "D", "text": "M Jagadesh Kumar" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q12"
+  },
+  {
+    "id": "ssc2022_q16",
+    "chapterRef": "Current Affairs",
+    "questionText": "Chief Minister of which state has inaugurated a project of the Women and Child Development department to provide milk and eggs to children at all anganwadis in the state in a bid to improve their nutrition levels?",
+    "options": [
+      { "label": "A", "text": "Andhra Pradesh" },
+      { "label": "B", "text": "Kerala" },
+      { "label": "C", "text": "Karnataka" },
+      { "label": "D", "text": "Tamil Nadu" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q16"
+  },
+  {
+    "id": "ssc2022_q20",
+    "chapterRef": "History",
+    "questionText": "Raja Ram Mohan Roy founded a reform association known as Brahmo Sabha which was later known as ______.",
+    "options": [
+      { "label": "A", "text": "Dev Samaj" },
+      { "label": "B", "text": "Arya Samaj" },
+      { "label": "C", "text": "Brahmo School" },
+      { "label": "D", "text": "Brahmo Samaj" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q20"
+  },
+  {
+    "id": "ssc2022_q21",
+    "chapterRef": "Science",
+    "questionText": "______ part of xylem tissue in plants stores food.",
+    "options": [
+      { "label": "A", "text": "Vessels" },
+      { "label": "B", "text": "Xylem fibres" },
+      { "label": "C", "text": "Xylem parenchyma" },
+      { "label": "D", "text": "Tracheids" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q21"
+  },
+  {
+    "id": "ssc2022_q22",
+    "chapterRef": "Current Affairs",
+    "questionText": "Who among the following composers won the Grammy in 2015 for his album 'Winds of Samsara' - a collaboration with South African flautist Wouter Kellerman?",
+    "options": [
+      { "label": "A", "text": "Mano Murthy" },
+      { "label": "B", "text": "Raghu Dixit" },
+      { "label": "C", "text": "Subhashish Ghosh" },
+      { "label": "D", "text": "Ricky Kej" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q22"
+  },
+  {
+    "id": "ssc2022_q23",
+    "chapterRef": "History",
+    "questionText": "In which of the following Indian states, Harappan cities have NOT been found?",
+    "options": [
+      { "label": "A", "text": "Uttarakhand" },
+      { "label": "B", "text": "Gujarat" },
+      { "label": "C", "text": "Rajasthan" },
+      { "label": "D", "text": "Haryana" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q23"
+  },
+  {
+    "id": "ssc2022_q24",
+    "chapterRef": "Science",
+    "questionText": "Burning of coal is an example of ______.",
+    "options": [
+      { "label": "A", "text": "decomposition reaction" },
+      { "label": "B", "text": "double displacement reaction" },
+      { "label": "C", "text": "combination reaction" },
+      { "label": "D", "text": "displacement reaction" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q24"
+  },
+  {
+    "id": "ssc2022_q25",
+    "chapterRef": "Polity",
+    "questionText": "The foremost right among rights to freedom is ________.",
+    "options": [
+      { "label": "A", "text": "Right to life and personal liberty" },
+      { "label": "B", "text": "Preventive detention" },
+      { "label": "C", "text": "Freedom to assemble" },
+      { "label": "D", "text": "Right to freedom of speech and expression" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2022 Tier I, 01 Dec 2022 Shift 1, Q25"
+  },
+  {
+    "id": "ssc2023_q18",
+    "chapterRef": "Science",
+    "questionText": "Name a reproductive strategy in which parasites take advantage of the care of other individuals of the same species or different species to raise their young.",
+    "options": [
+      { "label": "A", "text": "Brood parasitism" },
+      { "label": "B", "text": "Sexual parasitism" },
+      { "label": "C", "text": "Klepto parasitism" },
+      { "label": "D", "text": "Competitive parasitism" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q18"
+  },
+  {
+    "id": "ssc2023_q19",
+    "chapterRef": "Geography",
+    "questionText": "On the basis of tribal population (2011), identify the option that arranges the following states in ascending order.\nA. Madhya Pradesh\nB. Maharashtra\nC. Odisha",
+    "options": [
+      { "label": "A", "text": "(C), (B), (A)" },
+      { "label": "B", "text": "(B), (A), (C)" },
+      { "label": "C", "text": "(C), (A), (B)" },
+      { "label": "D", "text": "(B), (C), (A)" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q19"
+  },
+  {
+    "id": "ssc2023_q20",
+    "chapterRef": "Economics",
+    "questionText": "In which industrial policy was the investment limit for tiny industry/unit increased to ₹2 lakh?",
+    "options": [
+      { "label": "A", "text": "1977" },
+      { "label": "B", "text": "1991" },
+      { "label": "C", "text": "1980" },
+      { "label": "D", "text": "1956" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q20"
+  },
+  {
+    "id": "ssc2023_q21",
+    "chapterRef": "Science",
+    "questionText": "Which scientist thought of the concept of steady state of the universe?",
+    "options": [
+      { "label": "A", "text": "Harold Jeffrey" },
+      { "label": "B", "text": "Edwin Hubble" },
+      { "label": "C", "text": "Fred Hoyle" },
+      { "label": "D", "text": "Pierre-Simon Laplace" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q21"
+  },
+  {
+    "id": "ssc2023_q23",
+    "chapterRef": "Economics",
+    "questionText": "Ryotwari system of revenue collection in India, introduced by the British, was based on the _______.",
+    "options": [
+      { "label": "A", "text": "Smith's theory of rent" },
+      { "label": "B", "text": "Ricardian theory of rent" },
+      { "label": "C", "text": "Malthusian theory of rent" },
+      { "label": "D", "text": "Marx's theory of rent" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q23"
+  },
+  {
+    "id": "ssc2023_q24",
+    "chapterRef": "Science",
+    "questionText": "Who received the Nobel Prize in 1901 for 'recognition of the extraordinary services rendered by the discovery of the laws of chemical dynamics and osmotic pressure in solutions'?",
+    "options": [
+      { "label": "A", "text": "Hermann Emil Fischer" },
+      { "label": "B", "text": "Jacobus Henricus van 't Hoff" },
+      { "label": "C", "text": "Svante August Arrhenius" },
+      { "label": "D", "text": "Henri Moissan" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q24"
+  },
+  {
+    "id": "ssc2023_q25",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following Articles of the Indian Constitution are related to citizenship?",
+    "options": [
+      { "label": "A", "text": "Articles 15 to 21" },
+      { "label": "B", "text": "Articles 5 to 11" },
+      { "label": "C", "text": "Articles 2 to 4" },
+      { "label": "D", "text": "Articles 25 to 31" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2023 Tier I, 14 Jul 2023 Shift 1, Q25"
+  },
+  {
+    "id": "ssc2024b_s1_q1",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which of the following cities of Manipur is the Jawaharlal Nehru Manipur Dance Academy located?",
+    "options": [
+      { "label": "A", "text": "Imphal" },
+      { "label": "B", "text": "Ukhrul" },
+      { "label": "C", "text": "Chandel" },
+      { "label": "D", "text": "Thoubal" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q1"
+  },
+  {
+    "id": "ssc2024b_s1_q2",
+    "chapterRef": "Current Affairs",
+    "questionText": "By which of the following state governments is the Tansen Music Festival organised?",
+    "options": [
+      { "label": "A", "text": "Maharashtra Government" },
+      { "label": "B", "text": "Madhya Pradesh Government" },
+      { "label": "C", "text": "Rajasthan Government" },
+      { "label": "D", "text": "Uttar Pradesh Government" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q2"
+  },
+  {
+    "id": "ssc2024b_s1_q3",
+    "chapterRef": "History",
+    "questionText": "Which of the following places is related to Gandhi's Satyagraha of the year 1917?",
+    "options": [
+      { "label": "A", "text": "Kheda" },
+      { "label": "B", "text": "Ahmedabad" },
+      { "label": "C", "text": "Champaran" },
+      { "label": "D", "text": "Bardoli" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q3"
+  },
+  {
+    "id": "ssc2024b_s1_q4",
+    "chapterRef": "Science",
+    "questionText": "Hubbardia heptaneuron, which has become endangered, is a species of which of the following?",
+    "options": [
+      { "label": "A", "text": "Grass" },
+      { "label": "B", "text": "Bamboo" },
+      { "label": "C", "text": "Tiger" },
+      { "label": "D", "text": "Crane" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q4"
+  },
+  {
+    "id": "ssc2024b_s1_q6",
+    "chapterRef": "Economics",
+    "questionText": "Which Five-Year Plan primarily focused on the 'Garibi Hatao' initiative?",
+    "options": [
+      { "label": "A", "text": "Sixth Five-Year Plan" },
+      { "label": "B", "text": "Fourth Five-Year Plan" },
+      { "label": "C", "text": "Fifth Five-Year Plan" },
+      { "label": "D", "text": "Third Five-Year Plan" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q6"
+  },
+  {
+    "id": "ssc2024b_s1_q7",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following statements is INCORRECT about the Directive Principles of State Policy?",
+    "options": [
+      { "label": "A", "text": "They promote welfare of individuals. Hence, they are personal and individualistic." },
+      { "label": "B", "text": "These have moral and political sanctions." },
+      { "label": "C", "text": "They aim at establishing social and economic democracy in the country." },
+      { "label": "D", "text": "They are positive, as they require the State to do certain things." }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q7"
+  },
+  {
+    "id": "ssc2024b_s1_q8",
+    "chapterRef": "History",
+    "questionText": "After the death of Humayun, the 13 year-old Akbar was coronated in 1556 at Kalanaur in ________.",
+    "options": [
+      { "label": "A", "text": "Rajasthan" },
+      { "label": "B", "text": "Gujarat" },
+      { "label": "C", "text": "Bengal" },
+      { "label": "D", "text": "Punjab" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q8"
+  },
+  {
+    "id": "ssc2024b_s1_q9",
+    "chapterRef": "Geography",
+    "questionText": "The climate of a place is NOT affected by which of the following?",
+    "options": [
+      { "label": "A", "text": "Relief" },
+      { "label": "B", "text": "Type of soil" },
+      { "label": "C", "text": "Location" },
+      { "label": "D", "text": "Distance from the sea" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q9"
+  },
+  {
+    "id": "ssc2024b_s1_q11",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following is NOT correct with regards to the history of calculating National Income (NI) in India?",
+    "options": [
+      { "label": "A", "text": "First attempt to compute NI was made by Dadabhai Naoroji." },
+      { "label": "B", "text": "First official attempt to compute NI was made by PC Mahalanobis." },
+      { "label": "C", "text": "Dadabhai Naoroji divided the Indian economy into two parts: primary sector and secondary sector." },
+      { "label": "D", "text": "First scientific method to compute NI was used by Dr VKRV Rao." }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q11"
+  },
+  {
+    "id": "ssc2024b_s1_q12",
+    "chapterRef": "Geography",
+    "questionText": "According to the Indian Railways (2019-2020), which state has the largest railway track in India?",
+    "options": [
+      { "label": "A", "text": "Punjab" },
+      { "label": "B", "text": "Haryana" },
+      { "label": "C", "text": "Madhya Pradesh" },
+      { "label": "D", "text": "Uttar Pradesh" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q12"
+  },
+  {
+    "id": "ssc2024b_s1_q13",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which government honoured a distinguished percussionist named Pandit Anindo Chatterjee with the Banga Vibhushan Award in 2022?",
+    "options": [
+      { "label": "A", "text": "Assam" },
+      { "label": "B", "text": "Tripura" },
+      { "label": "C", "text": "West Bengal" },
+      { "label": "D", "text": "Jharkhand" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q13"
+  },
+  {
+    "id": "ssc2024b_s1_q14",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following festivals is celebrated as the birth anniversary of Guru Nanak Dev?",
+    "options": [
+      { "label": "A", "text": "Hola Mohalla" },
+      { "label": "B", "text": "Baisakhi" },
+      { "label": "C", "text": "Gurpurab" },
+      { "label": "D", "text": "Chappar Mela" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q14"
+  },
+  {
+    "id": "ssc2024b_s1_q16",
+    "chapterRef": "Current Affairs",
+    "questionText": "The Parliament passed the Marine Aids to Navigation Bill, 2021 to repeal and replace which of the following Acts?",
+    "options": [
+      { "label": "A", "text": "The Dangerous Machines (Regulation) Act, 1983" },
+      { "label": "B", "text": "The Personal Injuries (Emergency Provisions) Act, 1962" },
+      { "label": "C", "text": "The Lighthouse Act, 1927" },
+      { "label": "D", "text": "The Dourine Act, 1910" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q16"
+  },
+  {
+    "id": "ssc2024b_s1_q17",
+    "chapterRef": "Science",
+    "questionText": "Which of the following is a non-perishable food?",
+    "options": [
+      { "label": "A", "text": "Pulses" },
+      { "label": "B", "text": "Meat" },
+      { "label": "C", "text": "Curds" },
+      { "label": "D", "text": "Milk" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q17"
+  },
+  {
+    "id": "ssc2024b_s1_q19",
+    "chapterRef": "History",
+    "questionText": "Which Governor-General of British India helped Raja Ram Mohan Roy legally abolish the sati practice?",
+    "options": [
+      { "label": "A", "text": "Lord Ripon" },
+      { "label": "B", "text": "Lord Curzon" },
+      { "label": "C", "text": "Lord Cornwallis" },
+      { "label": "D", "text": "Lord William Bentinck" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q19"
+  },
+  {
+    "id": "ssc2024b_s1_q20",
+    "chapterRef": "Current Affairs",
+    "questionText": "When was the 1st Asian Kabaddi Championship held?",
+    "options": [
+      { "label": "A", "text": "1970" },
+      { "label": "B", "text": "1985" },
+      { "label": "C", "text": "1980" },
+      { "label": "D", "text": "1975" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q20"
+  },
+  {
+    "id": "ssc2024b_s1_q21",
+    "chapterRef": "Science",
+    "questionText": "The decomposition of gaseous Ammonia on a hot platinum surface is a _______________ order reaction at high pressure.",
+    "options": [
+      { "label": "A", "text": "two" },
+      { "label": "B", "text": "zero" },
+      { "label": "C", "text": "three" },
+      { "label": "D", "text": "one" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q21"
+  },
+  {
+    "id": "ssc2024b_s1_q22",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which of the following was the mascot of the FIH men's Hockey World Cup - 2023?",
+    "options": [
+      { "label": "A", "text": "Jitu" },
+      { "label": "B", "text": "Bheema" },
+      { "label": "C", "text": "Olly" },
+      { "label": "D", "text": "Asha" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q22"
+  },
+  {
+    "id": "ssc2024b_s1_q23",
+    "chapterRef": "Polity",
+    "questionText": "The Indian Constitution has established _________.",
+    "options": [
+      { "label": "A", "text": "partial Judicial system" },
+      { "label": "B", "text": "dual judicial system" },
+      { "label": "C", "text": "independent judicial system" },
+      { "label": "D", "text": "plural judicial system" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q23"
+  },
+  {
+    "id": "ssc2024b_s1_q24",
+    "chapterRef": "Science",
+    "questionText": "Which organisms are classified as Aves?",
+    "options": [
+      { "label": "A", "text": "Fishes" },
+      { "label": "B", "text": "Frogs" },
+      { "label": "C", "text": "Snakes" },
+      { "label": "D", "text": "Birds" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q24"
+  },
+  {
+    "id": "ssc2024b_s1_q25",
+    "chapterRef": "History",
+    "questionText": "Mahabalipuram emerged as an important centre of temple architecture under which of the following kingdoms of south India?",
+    "options": [
+      { "label": "A", "text": "Pallava" },
+      { "label": "B", "text": "Chola" },
+      { "label": "C", "text": "Chera" },
+      { "label": "D", "text": "Chalukya" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 1, Q25"
+  },
+  {
+    "id": "ssc2024b_s2_q1",
+    "chapterRef": "Polity",
+    "questionText": "As of March 2023, how many High Courts are there in India?",
+    "options": [
+      { "label": "A", "text": "25" },
+      { "label": "B", "text": "35" },
+      { "label": "C", "text": "30" },
+      { "label": "D", "text": "20" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q1"
+  },
+  {
+    "id": "ssc2024b_s2_q2",
+    "chapterRef": "Current Affairs",
+    "questionText": "Harela is a festival of greenery, peace, prosperity, and environmental conservation, primarily celebrated in which of the following states?",
+    "options": [
+      { "label": "A", "text": "Madhya Pradesh" },
+      { "label": "B", "text": "Haryana" },
+      { "label": "C", "text": "Assam" },
+      { "label": "D", "text": "Uttarakhand" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q2"
+  },
+  {
+    "id": "ssc2024b_s2_q3",
+    "chapterRef": "Science",
+    "questionText": "Which species is known as black lipped pearl oyster found in the Indo-Pacific, within tropical coral reefs?",
+    "options": [
+      { "label": "A", "text": "Aplysia dactylomela" },
+      { "label": "B", "text": "Dentalium neohexagonum" },
+      { "label": "C", "text": "Chaetopleura apiculata" },
+      { "label": "D", "text": "Pinctada margaritifera" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q3"
+  },
+  {
+    "id": "ssc2024b_s2_q4",
+    "chapterRef": "Economics",
+    "questionText": "The CSO adopted the concept of Gross Value Added in ______.",
+    "options": [
+      { "label": "A", "text": "January 2012" },
+      { "label": "B", "text": "January 2015" },
+      { "label": "C", "text": "January 2017" },
+      { "label": "D", "text": "January 2013" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q4"
+  },
+  {
+    "id": "ssc2024b_s2_q5",
+    "chapterRef": "History",
+    "questionText": "Which of the following social reformers of 19th century India was the author of 'Stree Purush Tulana'?",
+    "options": [
+      { "label": "A", "text": "Tarabai Shinde" },
+      { "label": "B", "text": "Swarnakumari Devi" },
+      { "label": "C", "text": "Pandita Ramabai" },
+      { "label": "D", "text": "Usha Mehta" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q5"
+  },
+  {
+    "id": "ssc2024b_s2_q7",
+    "chapterRef": "Current Affairs",
+    "questionText": "Ustad Vilayat Khan is a maestro in ________.",
+    "options": [
+      { "label": "A", "text": "Tabla" },
+      { "label": "B", "text": "Mridangam" },
+      { "label": "C", "text": "Sitar" },
+      { "label": "D", "text": "Flute" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q7"
+  },
+  {
+    "id": "ssc2024b_s2_q8",
+    "chapterRef": "Geography",
+    "questionText": "Which physical feature of India prevents the cold winds from central Asia from entering the Indian subcontinent?",
+    "options": [
+      { "label": "A", "text": "Indian plains" },
+      { "label": "B", "text": "Indian desert" },
+      { "label": "C", "text": "Coastal area" },
+      { "label": "D", "text": "Himalayas" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q8"
+  },
+  {
+    "id": "ssc2024b_s2_q9",
+    "chapterRef": "Current Affairs",
+    "questionText": "Which state initiated the implementation of the Mid-day Meal scheme in elementary schools?",
+    "options": [
+      { "label": "A", "text": "Tamil Nadu" },
+      { "label": "B", "text": "Madhya Pradesh" },
+      { "label": "C", "text": "Uttar Pradesh" },
+      { "label": "D", "text": "Karnataka" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q9"
+  },
+  {
+    "id": "ssc2024b_s2_q10",
+    "chapterRef": "History",
+    "questionText": "In the 7th Century AD, a new religion called Islam was born in _________.",
+    "options": [
+      { "label": "A", "text": "Malaysia" },
+      { "label": "B", "text": "South Africa" },
+      { "label": "C", "text": "Arabia" },
+      { "label": "D", "text": "Indonesia" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q10"
+  },
+  {
+    "id": "ssc2024b_s2_q11",
+    "chapterRef": "History",
+    "questionText": "Who among the following freedom fighters of India is the author of the book, 'The Indian Struggle'?",
+    "options": [
+      { "label": "A", "text": "Mahatma Gandhi" },
+      { "label": "B", "text": "Motilal Nehru" },
+      { "label": "C", "text": "Vallabhbhai Patel" },
+      { "label": "D", "text": "Subhas Chandra Bose" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q11"
+  },
+  {
+    "id": "ssc2024b_s2_q12",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following Articles of the Indian Constitution mentions about the organisation of 'Village Panchayats'?",
+    "options": [
+      { "label": "A", "text": "Article 31" },
+      { "label": "B", "text": "Article 38" },
+      { "label": "C", "text": "Article 36" },
+      { "label": "D", "text": "Article 40" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q12"
+  },
+  {
+    "id": "ssc2024b_s2_q13",
+    "chapterRef": "Current Affairs",
+    "questionText": "Sitar maestro, Pandit Ravi Shankar was awarded which of the following awards by the Government of India in 1999?",
+    "options": [
+      { "label": "A", "text": "Padma Shri" },
+      { "label": "B", "text": "Padma Bhushan" },
+      { "label": "C", "text": "Bharat Ratna" },
+      { "label": "D", "text": "Padma Vibhushan" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q13"
+  },
+  {
+    "id": "ssc2024b_s2_q14",
+    "chapterRef": "Science",
+    "questionText": "'Au' is the symbol for which of the following elements?",
+    "options": [
+      { "label": "A", "text": "Gold" },
+      { "label": "B", "text": "Aluminium" },
+      { "label": "C", "text": "Silver" },
+      { "label": "D", "text": "Argon" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q14"
+  },
+  {
+    "id": "ssc2024b_s2_q15",
+    "chapterRef": "Science",
+    "questionText": "Which of the following options is associated with the class of cold-blooded animals?",
+    "options": [
+      { "label": "A", "text": "Chameleon" },
+      { "label": "B", "text": "Pavo" },
+      { "label": "C", "text": "Macropus" },
+      { "label": "D", "text": "Psittacula" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q15"
+  },
+  {
+    "id": "ssc2024b_s2_q16",
+    "chapterRef": "Polity",
+    "questionText": "Which Article of the Constitution of India grants power to the President to appoint Judges of the Supreme Court?",
+    "options": [
+      { "label": "A", "text": "Article 124(2)" },
+      { "label": "B", "text": "Article 123(1)" },
+      { "label": "C", "text": "Article 127(3)" },
+      { "label": "D", "text": "Article 128(4)" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q16"
+  },
+  {
+    "id": "ssc2024b_s2_q17",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which year was the International Olympic Committee formed?",
+    "options": [
+      { "label": "A", "text": "1896" },
+      { "label": "B", "text": "1892" },
+      { "label": "C", "text": "1898" },
+      { "label": "D", "text": "1894" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q17"
+  },
+  {
+    "id": "ssc2024b_s2_q18",
+    "chapterRef": "Science",
+    "questionText": "To which group do the alkaline earth metals such as radium, barium and strontium belong?",
+    "options": [
+      { "label": "A", "text": "Group 5A" },
+      { "label": "B", "text": "Group 2A" },
+      { "label": "C", "text": "Group 1A" },
+      { "label": "D", "text": "Group 3A" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q18"
+  },
+  {
+    "id": "ssc2024b_s2_q19",
+    "chapterRef": "Current Affairs",
+    "questionText": "In which of the following games is one player known as the Wicketkeeper?",
+    "options": [
+      { "label": "A", "text": "Football" },
+      { "label": "B", "text": "Basketball" },
+      { "label": "C", "text": "Cricket" },
+      { "label": "D", "text": "Hockey" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q19"
+  },
+  {
+    "id": "ssc2024b_s2_q21",
+    "chapterRef": "Geography",
+    "questionText": "According to the Agricultural and Processed food products Export Development Authority (APEDA) 2020-2021, which state of India has the first rank in grapes production?",
+    "options": [
+      { "label": "A", "text": "Maharashtra" },
+      { "label": "B", "text": "Karnataka" },
+      { "label": "C", "text": "Bihar" },
+      { "label": "D", "text": "Uttar Pradesh" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q21"
+  },
+  {
+    "id": "ssc2024b_s2_q22",
+    "chapterRef": "History",
+    "questionText": "Gautamiputra Satakarni titled Rajaraja and Maharaja is related to which of the following dynasties?",
+    "options": [
+      { "label": "A", "text": "Shunga" },
+      { "label": "B", "text": "Pandya" },
+      { "label": "C", "text": "Satavahana" },
+      { "label": "D", "text": "Shaka" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q22"
+  },
+  {
+    "id": "ssc2024b_s2_q23",
+    "chapterRef": "Geography",
+    "questionText": "Which of the following has the highest salinity?",
+    "options": [
+      { "label": "A", "text": "Great salt lake" },
+      { "label": "B", "text": "Lake Van" },
+      { "label": "C", "text": "Red sea" },
+      { "label": "D", "text": "Dead sea" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q23"
+  },
+  {
+    "id": "ssc2024b_s2_q24",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following Articles of the Indian Constitution contains Fundamental Duties?",
+    "options": [
+      { "label": "A", "text": "32A" },
+      { "label": "B", "text": "45A" },
+      { "label": "C", "text": "62B" },
+      { "label": "D", "text": "51A" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q24"
+  },
+  {
+    "id": "ssc2024b_s2_q25",
+    "chapterRef": "Current Affairs",
+    "questionText": "Mohiniyattam is associated with which of the following traditional dance styles?",
+    "options": [
+      { "label": "A", "text": "Samapadam" },
+      { "label": "B", "text": "Tribhanga" },
+      { "label": "C", "text": "Chowk" },
+      { "label": "D", "text": "Lasya style" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 10 Sept 2024 Shift 2, Q25"
+  }
+  ,
+  {
+    "id": "ssc2024c_s2_q2",
+    "chapterRef": "Biology",
+    "questionText": "Which of the following pairs is INCORRECTLY matched?",
+    "options": [
+      { "label": "A", "text": "Nucleus: Lipid metabolism" },
+      { "label": "B", "text": "Lysosomes: Suicidal bags" },
+      { "label": "C", "text": "Mitochondria: Power house of the cell" },
+      { "label": "D", "text": "Ribosomes: Protein factory" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q2"
+  },
+  {
+    "id": "ssc2024c_s2_q3",
+    "chapterRef": "History",
+    "questionText": "Which of the following battles is considered the formal beginning of the British Raj in India?",
+    "options": [
+      { "label": "A", "text": "First Carnatic War" },
+      { "label": "B", "text": "Battle of Plassey" },
+      { "label": "C", "text": "Battle of Wandiwash" },
+      { "label": "D", "text": "Battle of Buxar" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q3"
+  },
+  {
+    "id": "ssc2024c_s2_q5",
+    "chapterRef": "Polity",
+    "questionText": "Who among the following, while praising the amending feature of the Indian Constitution said that 'This variety in the amending process is wise but is rarely found'?",
+    "options": [
+      { "label": "A", "text": "Granville Austin" },
+      { "label": "B", "text": "Ivor Jennings" },
+      { "label": "C", "text": "K C Wheare" },
+      { "label": "D", "text": "HM Seervai" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q5"
+  },
+  {
+    "id": "ssc2024c_s2_q6",
+    "chapterRef": "General Awareness",
+    "questionText": "Tabla player, Ustad Zakir Hussain was awarded which of the following awards by the Government of India in 2023?",
+    "options": [
+      { "label": "A", "text": "Bharat Ratna" },
+      { "label": "B", "text": "Padma Shri" },
+      { "label": "C", "text": "Padma Vibhushan" },
+      { "label": "D", "text": "Padma Bhushan" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q6"
+  },
+  {
+    "id": "ssc2024c_s2_q7",
+    "chapterRef": "General Awareness",
+    "questionText": "Gangubai Hangal and Prabha Atre were exponents of the ___________ Gharana.",
+    "options": [
+      { "label": "A", "text": "Rampur" },
+      { "label": "B", "text": "Jaipur" },
+      { "label": "C", "text": "Kirana" },
+      { "label": "D", "text": "Mewati" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q7"
+  },
+  {
+    "id": "ssc2024c_s2_q8",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following famous Indian athletes won the Zurich Diamond League final 2022 in September 2022?",
+    "options": [
+      { "label": "A", "text": "Bajrang Punia" },
+      { "label": "B", "text": "Mirabai Chanu" },
+      { "label": "C", "text": "Neeraj Chopra" },
+      { "label": "D", "text": "PT Usha" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q8"
+  },
+  {
+    "id": "ssc2024c_s2_q9",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following Table Tennis World Championship events was held in India?",
+    "options": [
+      { "label": "A", "text": "19th World Championships, 1952" },
+      { "label": "B", "text": "17th World Championships, 1950" },
+      { "label": "C", "text": "20th World Championships, 1953" },
+      { "label": "D", "text": "18th World Championships, 1951" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q9"
+  },
+  {
+    "id": "ssc2024c_s2_q11",
+    "chapterRef": "Chemistry",
+    "questionText": "When haloalkanes and aryl and vinyl halides react with magnesium metal they yield which reagent?",
+    "options": [
+      { "label": "A", "text": "Hinsberg reagent" },
+      { "label": "B", "text": "Grignard reagent" },
+      { "label": "C", "text": "Tollens' reagent" },
+      { "label": "D", "text": "Fehling reagent" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q11"
+  },
+  {
+    "id": "ssc2024c_s2_q12",
+    "chapterRef": "Biology",
+    "questionText": "How many chambers are there in the heart of fishes?",
+    "options": [
+      { "label": "A", "text": "1" },
+      { "label": "B", "text": "2" },
+      { "label": "C", "text": "4" },
+      { "label": "D", "text": "3" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q12"
+  },
+  {
+    "id": "ssc2024c_s2_q13",
+    "chapterRef": "General Awareness",
+    "questionText": "As per the report of the NITI Aayog in 2023, which among the following states in India has the lowest percentage of the total population that is multidimensionally poor?",
+    "options": [
+      { "label": "A", "text": "Goa" },
+      { "label": "B", "text": "Kerala" },
+      { "label": "C", "text": "Sikkim" },
+      { "label": "D", "text": "Uttarakhand" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q13"
+  },
+  {
+    "id": "ssc2024c_s2_q14",
+    "chapterRef": "Physics",
+    "questionText": "What is the unit of measurement for optical power of the lens?",
+    "options": [
+      { "label": "A", "text": "Yotta" },
+      { "label": "B", "text": "Katal" },
+      { "label": "C", "text": "Radian" },
+      { "label": "D", "text": "Diopter" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q14"
+  },
+  {
+    "id": "ssc2024c_s2_q15",
+    "chapterRef": "Economics",
+    "questionText": "The Government of India allowed automatic approval of _____% of FDI by Reserve Bank of India in nine categories of industries.",
+    "options": [
+      { "label": "A", "text": "Up to 51" },
+      { "label": "B", "text": "Up to 60" },
+      { "label": "C", "text": "Up to 41" },
+      { "label": "D", "text": "Up to 74" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q15"
+  },
+  {
+    "id": "ssc2024c_s2_q16",
+    "chapterRef": "History",
+    "questionText": "Who among the following was the last sultan of Delhi sultanate?",
+    "options": [
+      { "label": "A", "text": "Firoz Shah Tughlaq" },
+      { "label": "B", "text": "Sikandar Lodi" },
+      { "label": "C", "text": "Muhammad Bin Tughlaq" },
+      { "label": "D", "text": "Ibrahim Lodi" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q16"
+  },
+  {
+    "id": "ssc2024c_s2_q17",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following cups/trophies is NOT related to the Indian domestic cricket?",
+    "options": [
+      { "label": "A", "text": "Duleep Trophy" },
+      { "label": "B", "text": "Durand Cup" },
+      { "label": "C", "text": "Deodhar Trophy" },
+      { "label": "D", "text": "Ranji Trophy" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q17"
+  },
+  {
+    "id": "ssc2024c_s2_q18",
+    "chapterRef": "Geography",
+    "questionText": "In the context of water bodies, Neap Tides occur:",
+    "options": [
+      { "label": "A", "text": "when the earth, moon and sun line up in a straight line" },
+      { "label": "B", "text": "when the sun and moon are on the opposite sides" },
+      { "label": "C", "text": "when there is so much interference by continents" },
+      { "label": "D", "text": "when the sun and moon are at right angles to each other" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q18"
+  },
+  {
+    "id": "ssc2024c_s2_q19",
+    "chapterRef": "General Awareness",
+    "questionText": "Chittani Ramachandra Hegde was associated with which of the following dances?",
+    "options": [
+      { "label": "A", "text": "Chhau dance" },
+      { "label": "B", "text": "Chappeli dance" },
+      { "label": "C", "text": "Yakshagana dance" },
+      { "label": "D", "text": "Huttari dance" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q19"
+  },
+  {
+    "id": "ssc2024c_s2_q20",
+    "chapterRef": "General Awareness",
+    "questionText": "The idols of which three Gods are installed in Jagannath Temple, Puri?",
+    "options": [
+      { "label": "A", "text": "Brahma, Vishnu and Mahesh" },
+      { "label": "B", "text": "Radha, Krishna and Balram" },
+      { "label": "C", "text": "Jagannath, Balabhadra and Subhadra" },
+      { "label": "D", "text": "Ram, Lakshman and Janaki" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q20"
+  },
+  {
+    "id": "ssc2024c_s2_q21",
+    "chapterRef": "Polity",
+    "questionText": "Anna Chandy, the first Indian woman to serve as a judge at a high court, was appointed in which High Court?",
+    "options": [
+      { "label": "A", "text": "West Bengal" },
+      { "label": "B", "text": "Kerala" },
+      { "label": "C", "text": "Tamil Nadu" },
+      { "label": "D", "text": "Andhra Pradesh" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q21"
+  },
+  {
+    "id": "ssc2024c_s2_q22",
+    "chapterRef": "General Awareness",
+    "questionText": "As of July 2021, the NIPUN Bharat Scheme was launched by which of the following Ministries?",
+    "options": [
+      { "label": "A", "text": "Ministry of Health and Family Welfare" },
+      { "label": "B", "text": "Ministry of Education" },
+      { "label": "C", "text": "Ministry of Corporate Affairs" },
+      { "label": "D", "text": "Ministry of Agriculture and Farmers" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q22"
+  },
+  {
+    "id": "ssc2024c_s2_q23",
+    "chapterRef": "Polity",
+    "questionText": "Which Article of the Constitution of India expressly provides that the President is eligible for re-election?",
+    "options": [
+      { "label": "A", "text": "Article 58" },
+      { "label": "B", "text": "Article 56" },
+      { "label": "C", "text": "Article 59" },
+      { "label": "D", "text": "Article 57" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q23"
+  },
+  {
+    "id": "ssc2024c_s2_q24",
+    "chapterRef": "History",
+    "questionText": "In which of the following cities did Mahatma Gandhi lead the peasant movement against the imposed indigo cultivation by the British planters?",
+    "options": [
+      { "label": "A", "text": "Kheda" },
+      { "label": "B", "text": "Gorakhpur" },
+      { "label": "C", "text": "Bardoli" },
+      { "label": "D", "text": "Champaran" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q24"
+  },
+  {
+    "id": "ssc2024c_s2_q25",
+    "chapterRef": "General Awareness",
+    "questionText": "According to the Ashrama system of Vedic life, which of the following was the third stage of life?",
+    "options": [
+      { "label": "A", "text": "Grihastha" },
+      { "label": "B", "text": "Sanyasa" },
+      { "label": "C", "text": "Brahmacharya" },
+      { "label": "D", "text": "Vanaprastha" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 2, Q25"
+  },
+  {
+    "id": "ssc2024c_s3_q1",
+    "chapterRef": "Chemistry",
+    "questionText": "Who developed the theory of combustion as a chemical reaction with oxygen in the 18th century, that excluded phlogiston theory?",
+    "options": [
+      { "label": "A", "text": "Antoine Lavoisier" },
+      { "label": "B", "text": "Robert Boyle" },
+      { "label": "C", "text": "Friedrich Wohler" },
+      { "label": "D", "text": "Johann Becher" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q1"
+  },
+  {
+    "id": "ssc2024c_s3_q2",
+    "chapterRef": "Biology",
+    "questionText": "What do we mean by Allen's rule?",
+    "options": [
+      { "label": "A", "text": "Mammals from colder climates generally have shorter ears and limbs to minimise heat loss." },
+      { "label": "B", "text": "Desert lizards lack the physiological ability that mammals have to deal with the high temperatures of their habitat." },
+      { "label": "C", "text": "Some plants have no leaves - they are reduced to spines - and the photosynthetic function is taken over by the flattened stems." },
+      { "label": "D", "text": "The body compensates low oxygen availability by increasing red blood cell production, decreasing the binding affinity of haemoglobin and by increasing the breathing rate." }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q2"
+  },
+  {
+    "id": "ssc2024c_s3_q3",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following schemes enables students mobility across Higher Education Institutions?",
+    "options": [
+      { "label": "A", "text": "National Educational Technology Forum" },
+      { "label": "B", "text": "PM Umeed scheme" },
+      { "label": "C", "text": "Structured Assessment for Analysing Learning Levels (SAFAL)" },
+      { "label": "D", "text": "Academic Bank of Credits" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q3"
+  },
+  {
+    "id": "ssc2024c_s3_q4",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following Constitutions inspired the law-making process in India?",
+    "options": [
+      { "label": "A", "text": "Irish Constitution" },
+      { "label": "B", "text": "British Constitution" },
+      { "label": "C", "text": "US Constitution" },
+      { "label": "D", "text": "Canadian Constitution" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q4"
+  },
+  {
+    "id": "ssc2024c_s3_q5",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following definitions best describes the concept of microfinance?",
+    "options": [
+      { "label": "A", "text": "A microfinance institution is a company registered under the Companies Act, 1956, and engaged in the business of loans and advances and acquisition of shares/stocks/bonds/debentures/securities issued by the government." },
+      { "label": "B", "text": "Microfinance is a banking service provided to unemployed or low-income individuals or groups, who otherwise would have no other access to financial services." },
+      { "label": "C", "text": "A microfinance institution is a digital-only and mobile-first bank." },
+      { "label": "D", "text": "Microfinance refers to providing banking services to individuals living in rural areas." }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q5"
+  },
+  {
+    "id": "ssc2024c_s3_q6",
+    "chapterRef": "Physics",
+    "questionText": "Ernest Rutherford used about ________ thick gold foil for alpha scattering experiments.",
+    "options": [
+      { "label": "A", "text": "500 atoms" },
+      { "label": "B", "text": "1000 atoms" },
+      { "label": "C", "text": "900 atoms" },
+      { "label": "D", "text": "700 atoms" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q6"
+  },
+  {
+    "id": "ssc2024c_s3_q7",
+    "chapterRef": "General Awareness",
+    "questionText": "In May 2022, then President Ram Nath Kovind appointed _________ as the Lieutenant Governor of Delhi.",
+    "options": [
+      { "label": "A", "text": "Kiran Bedi" },
+      { "label": "B", "text": "Anil Baijal" },
+      { "label": "C", "text": "Vijai Kapoor" },
+      { "label": "D", "text": "Vinai Kumar Saxena" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q7"
+  },
+  {
+    "id": "ssc2024c_s3_q8",
+    "chapterRef": "General Awareness",
+    "questionText": "How many players are there on each side of the Kabaddi Team in the field?",
+    "options": [
+      { "label": "A", "text": "9" },
+      { "label": "B", "text": "7" },
+      { "label": "C", "text": "8" },
+      { "label": "D", "text": "10" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q8"
+  },
+  {
+    "id": "ssc2024c_s3_q9",
+    "chapterRef": "History",
+    "questionText": "Which of the following events took place in the United Provinces in February, 1922?",
+    "options": [
+      { "label": "A", "text": "Quit India" },
+      { "label": "B", "text": "Chauri Chaura" },
+      { "label": "C", "text": "Khilafat Movement" },
+      { "label": "D", "text": "Kakori Incident" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q9"
+  },
+  {
+    "id": "ssc2024c_s3_q10",
+    "chapterRef": "Economics",
+    "questionText": "The Mahalanobis model was the basis for which Five-Year Plan?",
+    "options": [
+      { "label": "A", "text": "Fourth Five-Year Plan" },
+      { "label": "B", "text": "Second Five-Year Plan" },
+      { "label": "C", "text": "Sixth Five-Year Plan" },
+      { "label": "D", "text": "First Five-Year Plan" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q10"
+  },
+  {
+    "id": "ssc2024c_s3_q11",
+    "chapterRef": "General Awareness",
+    "questionText": "In which state of India was the Neeru-Meeru programme introduced for construction of water harvesting structures?",
+    "options": [
+      { "label": "A", "text": "Andhra Pradesh" },
+      { "label": "B", "text": "Rajasthan" },
+      { "label": "C", "text": "Uttar Pradesh" },
+      { "label": "D", "text": "Punjab" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q11"
+  },
+  {
+    "id": "ssc2024c_s3_q12",
+    "chapterRef": "General Awareness",
+    "questionText": "Lata Mangeshkar was honoured with the Bharat Ratna in the year ________.",
+    "options": [
+      { "label": "A", "text": "2001" },
+      { "label": "B", "text": "2003" },
+      { "label": "C", "text": "2004" },
+      { "label": "D", "text": "2002" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q12"
+  },
+  {
+    "id": "ssc2024c_s3_q13",
+    "chapterRef": "Geography",
+    "questionText": "In which of the following districts of Rajasthan are the 'Barchans' found?",
+    "options": [
+      { "label": "A", "text": "Udaipur" },
+      { "label": "B", "text": "Jaisalmer" },
+      { "label": "C", "text": "Bhilwara" },
+      { "label": "D", "text": "Alwar" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q13"
+  },
+  {
+    "id": "ssc2024c_s3_q14",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following types of unemployment is found in India when people are employed for a certain period of a year in tourist resorts and various tourism-related activities in the mountain regions, but are unemployed in off-seasons?",
+    "options": [
+      { "label": "A", "text": "Seasonal unemployment" },
+      { "label": "B", "text": "Under employment" },
+      { "label": "C", "text": "Disguised unemployment" },
+      { "label": "D", "text": "Cyclical unemployment" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q14"
+  },
+  {
+    "id": "ssc2024c_s3_q15",
+    "chapterRef": "General Awareness",
+    "questionText": "When was the Jawaharlal Nehru Manipur Dance Academy established?",
+    "options": [
+      { "label": "A", "text": "1951" },
+      { "label": "B", "text": "1953" },
+      { "label": "C", "text": "1954" },
+      { "label": "D", "text": "1952" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q15"
+  },
+  {
+    "id": "ssc2024c_s3_q16",
+    "chapterRef": "General Awareness",
+    "questionText": "'Poush Mela' is a unique festival celebrated in which of the following Indian states?",
+    "options": [
+      { "label": "A", "text": "Uttar Pradesh" },
+      { "label": "B", "text": "Himachal Pradesh" },
+      { "label": "C", "text": "West Bengal" },
+      { "label": "D", "text": "Madhya Pradesh" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q16"
+  },
+  {
+    "id": "ssc2024c_s3_q17",
+    "chapterRef": "History",
+    "questionText": "According to which of the following foreign travellers, people of Delhi used to write letters containing abuses to the Sultan, therefore, in order to punish them the Sultan decided to shift the capital?",
+    "options": [
+      { "label": "A", "text": "Isami" },
+      { "label": "B", "text": "Hasan Nizami" },
+      { "label": "C", "text": "Ibn Batuta" },
+      { "label": "D", "text": "Al Biruni" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q17"
+  },
+  {
+    "id": "ssc2024c_s3_q18",
+    "chapterRef": "General Awareness",
+    "questionText": "In 2022, which of the following railway stations has been selected for the 'One Station One Product' scheme launched by Indian Railways, which identifies Kanchipuram sarees as the chosen product?",
+    "options": [
+      { "label": "A", "text": "Howrah" },
+      { "label": "B", "text": "Visakhapatnam" },
+      { "label": "C", "text": "Chennai Central" },
+      { "label": "D", "text": "Patna Jn" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q18"
+  },
+  {
+    "id": "ssc2024c_s3_q19",
+    "chapterRef": "History",
+    "questionText": "With reference to the Morley-Minto Reforms of 1909, consider the following statements.\na) They are also called the Indian Councils Act, 1909.\nb) They increased the strength of Legislative Councils.\nc) The right to separate electorate was given to the Muslims.\nWhich of the above statements is/are correct?",
+    "options": [
+      { "label": "A", "text": "b, c" },
+      { "label": "B", "text": "a, b, c" },
+      { "label": "C", "text": "c, a" },
+      { "label": "D", "text": "a, b" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q19"
+  },
+  {
+    "id": "ssc2024c_s3_q20",
+    "chapterRef": "Physics",
+    "questionText": "How long will a sound wave take to travel 1.5 km, which has a frequency of 5 kHz and wavelength of 6 cm?",
+    "options": [
+      { "label": "A", "text": "2.5 seconds" },
+      { "label": "B", "text": "50 seconds" },
+      { "label": "C", "text": "5 seconds" },
+      { "label": "D", "text": "25 seconds" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q20"
+  },
+  {
+    "id": "ssc2024c_s3_q21",
+    "chapterRef": "Polity",
+    "questionText": "Which Article of the Constitution of India deals with the conduct of business of the Government of a state?",
+    "options": [
+      { "label": "A", "text": "Article 177" },
+      { "label": "B", "text": "Article 167" },
+      { "label": "C", "text": "Article 164" },
+      { "label": "D", "text": "Article 166" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q21"
+  },
+  {
+    "id": "ssc2024c_s3_q22",
+    "chapterRef": "General Awareness",
+    "questionText": "Hariprasad Chaurasia, an Indian flutist in the Hindustani classical tradition, was awarded with which of the following awards in 2000?",
+    "options": [
+      { "label": "A", "text": "Padma Shri" },
+      { "label": "B", "text": "Padma Vibhushan" },
+      { "label": "C", "text": "Bharat Ratna" },
+      { "label": "D", "text": "Padma Bhushan" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q22"
+  },
+  {
+    "id": "ssc2024c_s3_q23",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following terms is NOT related to cricket?",
+    "options": [
+      { "label": "A", "text": "Wide Ball" },
+      { "label": "B", "text": "Wicket" },
+      { "label": "C", "text": "No Ball" },
+      { "label": "D", "text": "Deuce" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q23"
+  },
+  {
+    "id": "ssc2024c_s3_q24",
+    "chapterRef": "History",
+    "questionText": "Vasudeva I, who issued coins in gold (dinars and quarter dinars) and copper (single denomination), was a _________ king.",
+    "options": [
+      { "label": "A", "text": "Shunga" },
+      { "label": "B", "text": "Vakataka" },
+      { "label": "C", "text": "Shaka" },
+      { "label": "D", "text": "Kushana" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q24"
+  },
+  {
+    "id": "ssc2024c_s3_q25",
+    "chapterRef": "Biology",
+    "questionText": "What is the reason for the similar size of the vascular bundle in monocot leaves?",
+    "options": [
+      { "label": "A", "text": "Cubical venation" },
+      { "label": "B", "text": "Radial venation" },
+      { "label": "C", "text": "Rectangular venation" },
+      { "label": "D", "text": "Parallel venation" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 11 Sept 2024 Shift 3, Q25"
+  }
+  ,
+  {
+    "id": "ssc2024d_s2_q1",
+    "chapterRef": "Biology",
+    "questionText": "Which condition, also known as icterus, causes a yellowing of your skin and the whites of your eyes?",
+    "options": [
+      { "label": "A", "text": "Ichthyosis" },
+      { "label": "B", "text": "Jaundice" },
+      { "label": "C", "text": "Eczema" },
+      { "label": "D", "text": "Pemphigus" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q1"
+  },
+  {
+    "id": "ssc2024d_s2_q2",
+    "chapterRef": "History",
+    "questionText": "Under the leadership of which of the following revolutionaries was the Chittagong Armoury Raid conducted?",
+    "options": [
+      { "label": "A", "text": "Rash Behari Bose" },
+      { "label": "B", "text": "Badal Gupta" },
+      { "label": "C", "text": "Hemu Kalani" },
+      { "label": "D", "text": "Surya Sen" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q2"
+  },
+  {
+    "id": "ssc2024d_s2_q3",
+    "chapterRef": "General Awareness",
+    "questionText": "In which of the following states is Govindji Nartanalaya located?",
+    "options": [
+      { "label": "A", "text": "Manipur" },
+      { "label": "B", "text": "Assam" },
+      { "label": "C", "text": "Nagaland" },
+      { "label": "D", "text": "Tripura" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q3"
+  },
+  {
+    "id": "ssc2024d_s2_q4",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following celebrations is dedicated to Sun God and his wife Usha to thank them for sustaining life on earth and for granting wishes?",
+    "options": [
+      { "label": "A", "text": "Madai Festival" },
+      { "label": "B", "text": "Chhath Puja" },
+      { "label": "C", "text": "Vishwakarma Puja" },
+      { "label": "D", "text": "Sorath Sabha" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q4"
+  },
+  {
+    "id": "ssc2024d_s2_q5",
+    "chapterRef": "History",
+    "questionText": "Which of the following inscriptions of Rudradaman happened to be the first royal inscription of early India composed in chaste Sanskrit?",
+    "options": [
+      { "label": "A", "text": "Prayag" },
+      { "label": "B", "text": "Girnar" },
+      { "label": "C", "text": "Chirand" },
+      { "label": "D", "text": "Mehrauli" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q5"
+  },
+  {
+    "id": "ssc2024d_s2_q6",
+    "chapterRef": "History",
+    "questionText": "The first southern campaign of Alauddin Khilji in 1307-08 AD was led to which of the following regions?",
+    "options": [
+      { "label": "A", "text": "Devagiri" },
+      { "label": "B", "text": "Warangal" },
+      { "label": "C", "text": "Dwar Samudra" },
+      { "label": "D", "text": "Madura" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q6"
+  },
+  {
+    "id": "ssc2024d_s2_q7",
+    "chapterRef": "Chemistry",
+    "questionText": "What is the IUPAC name of tertiary butyl alcohol?",
+    "options": [
+      { "label": "A", "text": "2-Methylpropan-2-ol" },
+      { "label": "B", "text": "1-propylpropan-3-ol" },
+      { "label": "C", "text": "1-Methylpropan-3-ol" },
+      { "label": "D", "text": "1-ethylpropan-3-ol" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q7"
+  },
+  {
+    "id": "ssc2024d_s2_q8",
+    "chapterRef": "Economics",
+    "questionText": "What is the relationship between interest rate and demand for money?",
+    "options": [
+      { "label": "A", "text": "No relationship exists" },
+      { "label": "B", "text": "Inverse" },
+      { "label": "C", "text": "Direct" },
+      { "label": "D", "text": "Proportionate" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q8"
+  },
+  {
+    "id": "ssc2024d_s2_q9",
+    "chapterRef": "Chemistry",
+    "questionText": "When electricity is passed through water, what kind of chemical reaction occurs?",
+    "options": [
+      { "label": "A", "text": "Decomposition" },
+      { "label": "B", "text": "Displacement" },
+      { "label": "C", "text": "Double displacement" },
+      { "label": "D", "text": "Combination" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q9"
+  },
+  {
+    "id": "ssc2024d_s2_q10",
+    "chapterRef": "General Awareness",
+    "questionText": "Which music-composer duo was honoured with the National Lata Mangeshkar Award for the year 2020?",
+    "options": [
+      { "label": "A", "text": "Sachin Jigar" },
+      { "label": "B", "text": "Jatin-Lalit" },
+      { "label": "C", "text": "Salim-Sulaiman" },
+      { "label": "D", "text": "Anand-Milind" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q10"
+  },
+  {
+    "id": "ssc2024d_s2_q11",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following can be represented as a functional unit of nature?",
+    "options": [
+      { "label": "A", "text": "Vehicles" },
+      { "label": "B", "text": "Ecosystem" },
+      { "label": "C", "text": "Humans" },
+      { "label": "D", "text": "Plants" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q11"
+  },
+  {
+    "id": "ssc2024d_s2_q12",
+    "chapterRef": "Geography",
+    "questionText": "In which state of India is Kund or Tanka used for water harvesting?",
+    "options": [
+      { "label": "A", "text": "Rajasthan" },
+      { "label": "B", "text": "Andhra Pradesh" },
+      { "label": "C", "text": "Uttar Pradesh" },
+      { "label": "D", "text": "Punjab" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q12"
+  },
+  {
+    "id": "ssc2024d_s2_q13",
+    "chapterRef": "General Awareness",
+    "questionText": "The inaugural match of the Women's Premier League 2023 cricket was played in which of the following venues?",
+    "options": [
+      { "label": "A", "text": "Delhi" },
+      { "label": "B", "text": "Mumbai" },
+      { "label": "C", "text": "Chennai" },
+      { "label": "D", "text": "Kolkata" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q13"
+  },
+  {
+    "id": "ssc2024d_s2_q14",
+    "chapterRef": "Polity",
+    "questionText": "Which of the following is NOT correct about Directive Principles of State Policy?",
+    "options": [
+      { "label": "A", "text": "They ensure social and economic development" },
+      { "label": "B", "text": "They are justiciable in nature." },
+      { "label": "C", "text": "They provide guidelines for the governance of the country." },
+      { "label": "D", "text": "They are morally binding on the government." }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q14"
+  },
+  {
+    "id": "ssc2024d_s2_q15",
+    "chapterRef": "Geography",
+    "questionText": "At what latitude does the easterly jet stream blow over peninsular India during the summer months?",
+    "options": [
+      { "label": "A", "text": "24 N" },
+      { "label": "B", "text": "30 N" },
+      { "label": "C", "text": "14 N" },
+      { "label": "D", "text": "28 N" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q15"
+  },
+  {
+    "id": "ssc2024d_s2_q16",
+    "chapterRef": "Geography",
+    "questionText": "According to Census of India 2011, in rural India, which state has the maximum female workforce participation rate?",
+    "options": [
+      { "label": "A", "text": "Arunachal Pradesh" },
+      { "label": "B", "text": "Uttar Pradesh" },
+      { "label": "C", "text": "Himachal Pradesh" },
+      { "label": "D", "text": "Andhra Pradesh" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q16"
+  },
+  {
+    "id": "ssc2024d_s2_q17",
+    "chapterRef": "General Awareness",
+    "questionText": "In 2021, in which of the following states did the Prime Minister lay the foundation stone for the Raja Mahendra Pratap Singh State University?",
+    "options": [
+      { "label": "A", "text": "Uttar Pradesh" },
+      { "label": "B", "text": "Gujarat" },
+      { "label": "C", "text": "Himachal Pradesh" },
+      { "label": "D", "text": "Nagaland" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q17"
+  },
+  {
+    "id": "ssc2024d_s2_q18",
+    "chapterRef": "History",
+    "questionText": "When was a Madrasa opened in Kolkata to promote the study of Arabic, Persian and Islamic law?",
+    "options": [
+      { "label": "A", "text": "1772 C.E." },
+      { "label": "B", "text": "1783 C.E." },
+      { "label": "C", "text": "1781 C.E." },
+      { "label": "D", "text": "1774 C.E." }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q18"
+  },
+  {
+    "id": "ssc2024d_s2_q19",
+    "chapterRef": "Polity",
+    "questionText": "Which Article of the Constitution explains that the executive power of every state shall be so exercised as not to impede or prejudice the exercise of the executive power of the Union, and the executive power of the Union shall extend to the giving of such directions to a state as may appear to the Government of India to be necessary for that purpose?",
+    "options": [
+      { "label": "A", "text": "Article 261" },
+      { "label": "B", "text": "Article 247" },
+      { "label": "C", "text": "Article 257" },
+      { "label": "D", "text": "Article 123" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q19"
+  },
+  {
+    "id": "ssc2024d_s2_q20",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following statements correctly defines the green revolution?",
+    "options": [
+      { "label": "A", "text": "It is a new strategy in agriculture to produce food grains, especially wheat and rice." },
+      { "label": "B", "text": "It is a new strategy to increase the share of the forest." },
+      { "label": "C", "text": "It is a new strategy to use green colour for all purposes." },
+      { "label": "D", "text": "It is a new strategy to use only herbal products." }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q20"
+  },
+  {
+    "id": "ssc2024d_s2_q21",
+    "chapterRef": "General Awareness",
+    "questionText": "In the year 1952, who among the following lent his voice for the film 'Amar Bhupali', which was being produced in two languages simultaneously, and he sang in both Bengali and Marathi?",
+    "options": [
+      { "label": "A", "text": "Kishore Kumar" },
+      { "label": "B", "text": "Hemanta Mukherjee" },
+      { "label": "C", "text": "Debabrata Biswas" },
+      { "label": "D", "text": "Manna Dey" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q21"
+  },
+  {
+    "id": "ssc2024d_s2_q22",
+    "chapterRef": "Geography",
+    "questionText": "In which part of India does the hot wind 'Loo' blow?",
+    "options": [
+      { "label": "A", "text": "West and Southwestern" },
+      { "label": "B", "text": "North and Northwestern" },
+      { "label": "C", "text": "East and Northeastern" },
+      { "label": "D", "text": "South and Southwestern" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q22"
+  },
+  {
+    "id": "ssc2024d_s2_q23",
+    "chapterRef": "General Awareness",
+    "questionText": "The government of which of the following states created a draft policy in 2022 for senior citizens on the basis of Article 41, which aims to form a directorate for the welfare of senior citizens?",
+    "options": [
+      { "label": "A", "text": "Karnataka" },
+      { "label": "B", "text": "Telangana" },
+      { "label": "C", "text": "Tamil Nadu" },
+      { "label": "D", "text": "Kerala" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q23"
+  },
+  {
+    "id": "ssc2024d_s2_q24",
+    "chapterRef": "Polity",
+    "questionText": "When was the High Court and Supreme Court Judges (Salaries and Conditions of Service) Amendment Bill, 2021 introduced in Lok Sabha?",
+    "options": [
+      { "label": "A", "text": "27 September 2021" },
+      { "label": "B", "text": "30 November 2021" },
+      { "label": "C", "text": "29 March 2021" },
+      { "label": "D", "text": "28 April 2021" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q24"
+  },
+  {
+    "id": "ssc2024d_s2_q25",
+    "chapterRef": "General Awareness",
+    "questionText": "At which Olympics did Gagan Narang win a bronze medal?",
+    "options": [
+      { "label": "A", "text": "London 2012" },
+      { "label": "B", "text": "Rio 2016" },
+      { "label": "C", "text": "Athens 2004" },
+      { "label": "D", "text": "Beijing 2008" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 2, Q25"
+  },
+  {
+    "id": "ssc2024d_s3_q1",
+    "chapterRef": "History",
+    "questionText": "Who among the following devised the system of 'Subsidiary Alliance'?",
+    "options": [
+      { "label": "A", "text": "Lord Wellesley" },
+      { "label": "B", "text": "Lord Canning" },
+      { "label": "C", "text": "Lord William Bentinck" },
+      { "label": "D", "text": "Lord Dalhousie" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q1"
+  },
+  {
+    "id": "ssc2024d_s3_q2",
+    "chapterRef": "General Awareness",
+    "questionText": "At which Olympics was Kho-Kho featured in an exhibition in the main stadium?",
+    "options": [
+      { "label": "A", "text": "1936" },
+      { "label": "B", "text": "1932" },
+      { "label": "C", "text": "2008" },
+      { "label": "D", "text": "2016" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q2"
+  },
+  {
+    "id": "ssc2024d_s3_q3",
+    "chapterRef": "Chemistry",
+    "questionText": "Which of the following statements is INCORRECT?",
+    "options": [
+      { "label": "A", "text": "Fats and oils get reduced over time and smell bad." },
+      { "label": "B", "text": "Fats and oils are oxidised, they become rancid." },
+      { "label": "C", "text": "Antioxidants are added to foods containing fats and oil to prevent oxidation." },
+      { "label": "D", "text": "Chips manufacturers usually flush bags of chips with Nitrogen to prevent the chips from getting rancid." }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q3"
+  },
+  {
+    "id": "ssc2024d_s3_q4",
+    "chapterRef": "Geography",
+    "questionText": "Hot local wind that flows over north India in summer is known as:",
+    "options": [
+      { "label": "A", "text": "Loo" },
+      { "label": "B", "text": "Chinook" },
+      { "label": "C", "text": "Mango showers" },
+      { "label": "D", "text": "Purga" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q4"
+  },
+  {
+    "id": "ssc2024d_s3_q5",
+    "chapterRef": "General Awareness",
+    "questionText": "'Nuakhai' is the state festival of:",
+    "options": [
+      { "label": "A", "text": "Meghalaya" },
+      { "label": "B", "text": "Odisha" },
+      { "label": "C", "text": "Tamil Nadu" },
+      { "label": "D", "text": "Bihar" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q5"
+  },
+  {
+    "id": "ssc2024d_s3_q6",
+    "chapterRef": "Polity",
+    "questionText": "Which Article of the Indian Constitution prohibits providing of any religious instruction in the educational institutions maintained by the State?",
+    "options": [
+      { "label": "A", "text": "Article 29" },
+      { "label": "B", "text": "Article 28" },
+      { "label": "C", "text": "Article 30" },
+      { "label": "D", "text": "Article 31" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q6"
+  },
+  {
+    "id": "ssc2024d_s3_q7",
+    "chapterRef": "General Awareness",
+    "questionText": "As per the definition of Census of India, a 'marginal worker' is a person who works for:",
+    "options": [
+      { "label": "A", "text": "less than 183 days (or six months) in a year" },
+      { "label": "B", "text": "more than 183 days (or six months) in a year" },
+      { "label": "C", "text": "eight months in a year" },
+      { "label": "D", "text": "83 days in a year" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q7"
+  },
+  {
+    "id": "ssc2024d_s3_q8",
+    "chapterRef": "General Awareness",
+    "questionText": "In which year was the 'Naye Bharat Ke Sapne' campaign launched by Meta and the Ministry of Women?",
+    "options": [
+      { "label": "A", "text": "2022" },
+      { "label": "B", "text": "2023" },
+      { "label": "C", "text": "2020" },
+      { "label": "D", "text": "2021" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q8"
+  },
+  {
+    "id": "ssc2024d_s3_q9",
+    "chapterRef": "History",
+    "questionText": "Under which of the following Acts was the power to rule India transferred from the East India Company to the British Crown?",
+    "options": [
+      { "label": "A", "text": "Charter Act of 1833" },
+      { "label": "B", "text": "Regulating Act 1773" },
+      { "label": "C", "text": "Pitt's India Act 1784" },
+      { "label": "D", "text": "Government of India Act 1858" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q9"
+  },
+  {
+    "id": "ssc2024d_s3_q10",
+    "chapterRef": "Biology",
+    "questionText": "Which of the following is an inactivated (killed) polio vaccine developed in 1952?",
+    "options": [
+      { "label": "A", "text": "Salk vaccine" },
+      { "label": "B", "text": "Imvanex vaccine" },
+      { "label": "C", "text": "HDCV vaccine" },
+      { "label": "D", "text": "TAB vaccine" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q10"
+  },
+  {
+    "id": "ssc2024d_s3_q11",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following statements is correct?",
+    "options": [
+      { "label": "A", "text": "The five-year plan focuses mostly on private intervention in the economy." },
+      { "label": "B", "text": "The five-year plan always focused on the growth of the tertiary sector." },
+      { "label": "C", "text": "The five-year plan permits long-term intervention by the government in the economy." },
+      { "label": "D", "text": "A five-year plan always stresses market-oriented activities." }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q11"
+  },
+  {
+    "id": "ssc2024d_s3_q12",
+    "chapterRef": "General Awareness",
+    "questionText": "What is the length of the Indian Railways network, according to the Railway Yearbook 2019-20?",
+    "options": [
+      { "label": "A", "text": "67,956 km" },
+      { "label": "B", "text": "1,604 km" },
+      { "label": "C", "text": "63,950 km" },
+      { "label": "D", "text": "2,402 km" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q12"
+  },
+  {
+    "id": "ssc2024d_s3_q13",
+    "chapterRef": "General Awareness",
+    "questionText": "In Pradhan Mantri Gramin Awaas Yojana, the cost of unit assistance is shared between Central and State Governments in which ratio in plain areas?",
+    "options": [
+      { "label": "A", "text": "60:40" },
+      { "label": "B", "text": "40:60" },
+      { "label": "C", "text": "90:10" },
+      { "label": "D", "text": "30:70" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q13"
+  },
+  {
+    "id": "ssc2024d_s3_q14",
+    "chapterRef": "General Awareness",
+    "questionText": "Silappathikaram (the Jewelled Anklet), the earliest epic poem in Tamil, was written in the 5th-6th century CE by:",
+    "options": [
+      { "label": "A", "text": "Tolkappiyar" },
+      { "label": "B", "text": "Ilango Adigal" },
+      { "label": "C", "text": "Sittalai Sattanar" },
+      { "label": "D", "text": "Tirumalisai Alwar" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q14"
+  },
+  {
+    "id": "ssc2024d_s3_q15",
+    "chapterRef": "Geography",
+    "questionText": "Which of the following is the largest crustal plate on Earth, with an area of 103,000,000 sq km?",
+    "options": [
+      { "label": "A", "text": "South American plate" },
+      { "label": "B", "text": "African plate" },
+      { "label": "C", "text": "Eurasian plate" },
+      { "label": "D", "text": "Pacific plate" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q15"
+  },
+  {
+    "id": "ssc2024d_s3_q16",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following personalities is a Padma Shri awardee folk singer from the state of Uttar Pradesh?",
+    "options": [
+      { "label": "A", "text": "Ila Arun" },
+      { "label": "B", "text": "Ajita Srivastava" },
+      { "label": "C", "text": "Gurmeet Bawa" },
+      { "label": "D", "text": "Teejan Bai" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q16"
+  },
+  {
+    "id": "ssc2024d_s3_q17",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following countries won the first men's Asian Hockey Championship trophy?",
+    "options": [
+      { "label": "A", "text": "Japan" },
+      { "label": "B", "text": "China" },
+      { "label": "C", "text": "India" },
+      { "label": "D", "text": "Pakistan" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q17"
+  },
+  {
+    "id": "ssc2024d_s3_q18",
+    "chapterRef": "Economics",
+    "questionText": "Which of the following goods needs further transformation in the economic process?",
+    "options": [
+      { "label": "A", "text": "Consumer durable goods" },
+      { "label": "B", "text": "Finished goods" },
+      { "label": "C", "text": "Intermediate goods" },
+      { "label": "D", "text": "Capital goods" }
+    ],
+    "correctAnswer": "C",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q18"
+  },
+  {
+    "id": "ssc2024d_s3_q19",
+    "chapterRef": "General Awareness",
+    "questionText": "In which of the following states is the Nrityagram, an Odissi dance institution, located?",
+    "options": [
+      { "label": "A", "text": "Kerala" },
+      { "label": "B", "text": "Karnataka" },
+      { "label": "C", "text": "Tamil Nadu" },
+      { "label": "D", "text": "Maharashtra" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q19"
+  },
+  {
+    "id": "ssc2024d_s3_q20",
+    "chapterRef": "General Awareness",
+    "questionText": "Who among the following was the youngest instrumentalist to be awarded the Padma Bhushan, the third highest civilian award of India, in 2002?",
+    "options": [
+      { "label": "A", "text": "Pandit Ravi Shankar" },
+      { "label": "B", "text": "Ustad Zakir Hussain" },
+      { "label": "C", "text": "Pandit Bhimsen Joshi" },
+      { "label": "D", "text": "Ustad Bismillah Khan" }
+    ],
+    "correctAnswer": "B",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q20"
+  },
+  {
+    "id": "ssc2024d_s3_q21",
+    "chapterRef": "History",
+    "questionText": "Who was the revenue minister during the reign of Akbar?",
+    "options": [
+      { "label": "A", "text": "Todar Mal" },
+      { "label": "B", "text": "Abdul Rahim" },
+      { "label": "C", "text": "Mulla Do-Piyaza" },
+      { "label": "D", "text": "Tansen" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q21"
+  },
+  {
+    "id": "ssc2024d_s3_q23",
+    "chapterRef": "Chemistry",
+    "questionText": "Which of the following is a straight-chain alkyl carboxylic acid with the chemical formula CH3CH2CH2CO2H?",
+    "options": [
+      { "label": "A", "text": "Methanoic acid" },
+      { "label": "B", "text": "Propionic acid" },
+      { "label": "C", "text": "Ethanoic acid" },
+      { "label": "D", "text": "Butyric acid" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q23"
+  },
+  {
+    "id": "ssc2024d_s3_q24",
+    "chapterRef": "Polity",
+    "questionText": "Article 77 of the Indian Constitution deals with the _____.",
+    "options": [
+      { "label": "A", "text": "term of office of the Vice-President" },
+      { "label": "B", "text": "Vice-President of India" },
+      { "label": "C", "text": "Oath of office by the Vice-President" },
+      { "label": "D", "text": "Conduct of business of the Government of India" }
+    ],
+    "correctAnswer": "D",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q24"
+  },
+  {
+    "id": "ssc2024d_s3_q25",
+    "chapterRef": "Polity",
+    "questionText": "The Muslim Women (Protection of Rights on Marriage) Act, 2019 deals with subsistence allowance in which of the following Sections?",
+    "options": [
+      { "label": "A", "text": "Section 5" },
+      { "label": "B", "text": "Section 6" },
+      { "label": "C", "text": "Section 7" },
+      { "label": "D", "text": "Section 4" }
+    ],
+    "correctAnswer": "A",
+    "source": "SSC CGL 2024 Tier I, 09 Sept 2024 Shift 3, Q25"
+  }
+
+]

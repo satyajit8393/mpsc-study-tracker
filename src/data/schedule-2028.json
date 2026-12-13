@@ -1,0 +1,3540 @@
+[
+  {
+    "id": "d_723c582746d8",
+    "date": "2028-04-10",
+    "day": "Monday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.3: From Hunting-Gathering to Growing Food [O]; Cl.6 Ch.5: What Books and Burials Tell Us [G]; Cl.6 Ch.6: Kingdoms, Kings and an Early Republic [O]; Cl.6 Ch.7: New Questions and Ideas [O]; Cl.6 Ch.8: Ashoka, The Emperor Who Gave Up War [O]; Cl.6 Ch.9: Vital Villages, Thriving Towns [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d97ff9b727ef",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "From Hunting-Gathering to Growing Food",
+        "marker": "O"
+      },
+      {
+        "id": "c_6ff1ee9d0b69",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "What Books and Burials Tell Us",
+        "marker": "G"
+      },
+      {
+        "id": "c_ebd61efac67e",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Kingdoms, Kings and an Early Republic",
+        "marker": "O"
+      },
+      {
+        "id": "c_790e5b7981c7",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "New Questions and Ideas",
+        "marker": "O"
+      },
+      {
+        "id": "c_2f719edbb950",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Ashoka, The Emperor Who Gave Up War",
+        "marker": "O"
+      },
+      {
+        "id": "c_e45163455449",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Vital Villages, Thriving Towns",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_2d2609ba16e5",
+    "date": "2028-04-11",
+    "day": "Tuesday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.12: Buildings, Paintings and Books [O]; Cl.7 Ch.2: New Kings and Kingdoms [G]; Cl.7 Ch.3: The Delhi Sultans [G]; Cl.7 Ch.4: The Mughal Empire [O]; Cl.7 Ch.5: Rulers and Buildings [O]; Cl.7 Ch.7: Tribes, Nomads and Settled Communities [O]; Cl.7 Ch.9: The Making of Regional Cultures [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_c4c24f671ac4",
+        "book": "Cl.6",
+        "chapterNo": "12",
+        "title": "Buildings, Paintings and Books",
+        "marker": "O"
+      },
+      {
+        "id": "c_bf256d650451",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "New Kings and Kingdoms",
+        "marker": "G"
+      },
+      {
+        "id": "c_77139999980d",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "The Delhi Sultans",
+        "marker": "G"
+      },
+      {
+        "id": "c_04238483adab",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "The Mughal Empire",
+        "marker": "O"
+      },
+      {
+        "id": "c_50d472187771",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Rulers and Buildings",
+        "marker": "O"
+      },
+      {
+        "id": "c_afcc18753776",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Tribes, Nomads and Settled Communities",
+        "marker": "O"
+      },
+      {
+        "id": "c_b29b9357ea12",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "The Making of Regional Cultures",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_9dafe893797f",
+    "date": "2028-04-12",
+    "day": "Wednesday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.2: From Trade to Territory [G]; Cl.8 Ch.5: When People Rebel - 1857 and After [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_5c5e762a5c75",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "From Trade to Territory",
+        "marker": "G"
+      },
+      {
+        "id": "c_cde0a25951df",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "When People Rebel - 1857 and After",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_88c09622987b",
+    "date": "2028-04-13",
+    "day": "Thursday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.6: Weavers, Iron Smelters and Factory Owners [O]; Cl.8 Ch.8: Women, Caste and Reform [G]; Cl.8 Ch.9: The Making of the National Movement 1870s-1947 [G]; Cl.8 Ch.10: India After Independence [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_804509960344",
+        "book": "Cl.8",
+        "chapterNo": "6",
+        "title": "Weavers, Iron Smelters and Factory Owners",
+        "marker": "O"
+      },
+      {
+        "id": "c_56cfcee5aadb",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Women, Caste and Reform",
+        "marker": "G"
+      },
+      {
+        "id": "c_820bf7e934f3",
+        "book": "Cl.8",
+        "chapterNo": "9",
+        "title": "The Making of the National Movement 1870s-1947",
+        "marker": "G"
+      },
+      {
+        "id": "c_f2d4ac5b54c1",
+        "book": "Cl.8",
+        "chapterNo": "10",
+        "title": "India After Independence",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_3a139bd75ba6",
+    "date": "2028-04-14",
+    "day": "Friday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): MH Ch.1: Modern Maharashtra: Social Reformers and Freedom Movement [G]; Cl.10-ICW 2 Ch.1: The Rise of Nationalism in Europe [O]; Cl.10-ICW 2 Ch.2: Nationalism in India [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_dcebcdb42c89",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Modern Maharashtra: Social Reformers and Freedom Movement",
+        "marker": "G"
+      },
+      {
+        "id": "c_32449bfc74a9",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "1",
+        "title": "The Rise of Nationalism in Europe",
+        "marker": "O"
+      },
+      {
+        "id": "c_0bee61ca6ee6",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "2",
+        "title": "Nationalism in India",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_0175f69a7188",
+    "date": "2028-04-15",
+    "day": "Saturday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.10-ICW 2 Ch.3: The Making of a Global World [G]; Cl.10-ICW 2 Ch.5: Print Culture and the Modern World [O]; Cl.11-WH Ch.1: From the Beginning of Time [G]; Cl.11-WH Ch.2: Writing and City Life [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_1499a2a96826",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "3",
+        "title": "The Making of a Global World",
+        "marker": "G"
+      },
+      {
+        "id": "c_72a15a367e55",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "5",
+        "title": "Print Culture and the Modern World",
+        "marker": "O"
+      },
+      {
+        "id": "c_ad3cef1a0026",
+        "book": "Cl.11-WH",
+        "chapterNo": "1",
+        "title": "From the Beginning of Time",
+        "marker": "G"
+      },
+      {
+        "id": "c_7ddb7e9bfd8a",
+        "book": "Cl.11-WH",
+        "chapterNo": "2",
+        "title": "Writing and City Life",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_92dba2f780e8",
+    "date": "2028-04-16",
+    "day": "Sunday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_7158d8432434",
+    "date": "2028-04-16",
+    "day": "Sunday",
+    "week": "Week 55",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_4d0a23b3a4e1",
+    "date": "2028-04-17",
+    "day": "Monday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-WH Ch.6: The Three Orders [O]; Cl.11-WH Ch.9: The Industrial Revolution [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_06afc6473aed",
+        "book": "Cl.11-WH",
+        "chapterNo": "6",
+        "title": "The Three Orders",
+        "marker": "O"
+      },
+      {
+        "id": "c_873650497700",
+        "book": "Cl.11-WH",
+        "chapterNo": "9",
+        "title": "The Industrial Revolution",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_8dc25649c701",
+    "date": "2028-04-18",
+    "day": "Tuesday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "History",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-TIH 1 Ch.3: Kinship, Caste and Class: Early Societies [G]; Cl.12-TIH 3 Ch.3: Colonial Cities: Urbanisation, Planning and Architecture [O]; Cl.12-TIH 3 Ch.4: Mahatma Gandhi and the Nationalist Movement [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_689264942234",
+        "book": "Cl.12-TIH 1",
+        "chapterNo": "3",
+        "title": "Kinship, Caste and Class: Early Societies",
+        "marker": "G"
+      },
+      {
+        "id": "c_b9b5e4188fc7",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "3",
+        "title": "Colonial Cities: Urbanisation, Planning and Architecture",
+        "marker": "O"
+      },
+      {
+        "id": "c_41048ea5a8dd",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "4",
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_afd0d30894e1",
+    "date": "2028-04-19",
+    "day": "Wednesday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-TIH 3 Ch.5: Understanding Partition [O]; Cl.6 Ch.1: The Earth in the Solar System [G]; Cl.6 Ch.5: Major Domains of the Earth [G]; Cl.6 Ch.6: Major Landforms of the Earth [G]; Cl.6 Ch.7: Our Country - India [G]; Cl.6 Ch.8: India: Climate, Vegetation and Wildlife [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_bb63157a86dc",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "5",
+        "title": "Understanding Partition",
+        "marker": "O"
+      },
+      {
+        "id": "c_76c7bbc0603a",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "The Earth in the Solar System",
+        "marker": "G"
+      },
+      {
+        "id": "c_8e69e1f55729",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Major Domains of the Earth",
+        "marker": "G"
+      },
+      {
+        "id": "c_994fa49ef60e",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Major Landforms of the Earth",
+        "marker": "G"
+      },
+      {
+        "id": "c_81c1582d6ab8",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Our Country - India",
+        "marker": "G"
+      },
+      {
+        "id": "c_f7a678e29398",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "India: Climate, Vegetation and Wildlife",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_2c8c58b8e28b",
+    "date": "2028-04-20",
+    "day": "Thursday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.7 Ch.1: Environment [G]; Cl.7 Ch.2: Inside Our Earth [O]; Cl.7 Ch.3: Our Changing Earth [O]; Cl.7 Ch.4: Air [G]; Cl.7 Ch.5: Water [G]; Cl.7 Ch.6: Natural Vegetation and Wildlife [G]; Cl.7 Ch.7: Human Environment - Settlement, Transport, Communication [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_e0c276426d0f",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "Environment",
+        "marker": "G"
+      },
+      {
+        "id": "c_5824dc49de74",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Inside Our Earth",
+        "marker": "O"
+      },
+      {
+        "id": "c_50fd3d0826b6",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "Our Changing Earth",
+        "marker": "O"
+      },
+      {
+        "id": "c_743af6781fec",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Air",
+        "marker": "G"
+      },
+      {
+        "id": "c_36b605464d07",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Water",
+        "marker": "G"
+      },
+      {
+        "id": "c_9f1d2813cc76",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "Natural Vegetation and Wildlife",
+        "marker": "G"
+      },
+      {
+        "id": "c_029779665beb",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Human Environment - Settlement, Transport, Communication",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_9d7454d0bda5",
+    "date": "2028-04-21",
+    "day": "Friday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.7 Ch.8: Human-Environment Interactions: Tropical/Sub-Tropical Regions [G]; Cl.8 Ch.1: Resources [G]; Cl.8 Ch.2: Land, Soil, Water, Natural Vegetation and Wildlife Resources [G]; Cl.8 Ch.3: Agriculture [G]; Cl.8 Ch.4: Industries [O]; Cl.8 Ch.5: Human Resources [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3dcaacbeb0ca",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Human-Environment Interactions: Tropical/Sub-Tropical Regions",
+        "marker": "G"
+      },
+      {
+        "id": "c_bad3c95d7589",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_97a07f66e074",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_a6595a13b07a",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Agriculture",
+        "marker": "G"
+      },
+      {
+        "id": "c_85bd8d609e06",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Industries",
+        "marker": "O"
+      },
+      {
+        "id": "c_5ea8f9f09ddc",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Human Resources",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_7c6e707ca9d2",
+    "date": "2028-04-22",
+    "day": "Saturday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.9 Ch.1: India - Size and Location [G]; Cl.9 Ch.2: Physical Features of India [O]; Cl.9 Ch.3: Drainage [O]; Cl.9 Ch.4: Climate [G]; Cl.9 Ch.5: Natural Vegetation and Wildlife [O]; Cl.9 Ch.6: Population [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_8b43619eea28",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "India - Size and Location",
+        "marker": "G"
+      },
+      {
+        "id": "c_a13bf5197fd6",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "Physical Features of India",
+        "marker": "O"
+      },
+      {
+        "id": "c_3e88f2ebc441",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Drainage",
+        "marker": "O"
+      },
+      {
+        "id": "c_935c371cd4cc",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Climate",
+        "marker": "G"
+      },
+      {
+        "id": "c_ddb7558633bb",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "Natural Vegetation and Wildlife",
+        "marker": "O"
+      },
+      {
+        "id": "c_9b885106683a",
+        "book": "Cl.9",
+        "chapterNo": "6",
+        "title": "Population",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_d5ec850c8f23",
+    "date": "2028-04-23",
+    "day": "Sunday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_44a412730b95",
+    "date": "2028-04-23",
+    "day": "Sunday",
+    "week": "Week 56",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_92853f406c15",
+    "date": "2028-04-24",
+    "day": "Monday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.10 Ch.1: Resources and Development [G]; Cl.10 Ch.2: Forest and Wildlife Resources [O]; Cl.10 Ch.3: Water Resources [G]; Cl.10 Ch.4: Agriculture [G]; Cl.10 Ch.5: Minerals and Energy Resources [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d585d37a7bbf",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Resources and Development",
+        "marker": "G"
+      },
+      {
+        "id": "c_da3e0da1f88d",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Forest and Wildlife Resources",
+        "marker": "O"
+      },
+      {
+        "id": "c_93d6c5c961f4",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Water Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_bb7a9e892765",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Agriculture",
+        "marker": "G"
+      },
+      {
+        "id": "c_cf78e6722c05",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Minerals and Energy Resources",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_13c64517561b",
+    "date": "2028-04-25",
+    "day": "Tuesday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): MH Ch.1: Geography of Maharashtra: Regions, Rivers, Soil, Climate [G]; Cl.11-FP G Ch.2: The Origin and Evolution of the Earth [G]; Cl.11-FP G Ch.3: Interior of the Earth [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_6946c5c8a9dd",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Geography of Maharashtra: Regions, Rivers, Soil, Climate",
+        "marker": "G"
+      },
+      {
+        "id": "c_9a5d876475f1",
+        "book": "Cl.11-FP G",
+        "chapterNo": "2",
+        "title": "The Origin and Evolution of the Earth",
+        "marker": "G"
+      },
+      {
+        "id": "c_1bb0fc6e81c1",
+        "book": "Cl.11-FP G",
+        "chapterNo": "3",
+        "title": "Interior of the Earth",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_f77d62121123",
+    "date": "2028-04-26",
+    "day": "Wednesday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-FP G Ch.5: Minerals and Rocks [O]; Cl.11-FP G Ch.7: Landforms and their Evolution [O]; Cl.11-FP G Ch.8: Composition and Structure of Atmosphere [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a1960456f6a3",
+        "book": "Cl.11-FP G",
+        "chapterNo": "5",
+        "title": "Minerals and Rocks",
+        "marker": "O"
+      },
+      {
+        "id": "c_4a62ccf66b03",
+        "book": "Cl.11-FP G",
+        "chapterNo": "7",
+        "title": "Landforms and their Evolution",
+        "marker": "O"
+      },
+      {
+        "id": "c_ad42e2307c82",
+        "book": "Cl.11-FP G",
+        "chapterNo": "8",
+        "title": "Composition and Structure of Atmosphere",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_f8dbc11a0d8e",
+    "date": "2028-04-27",
+    "day": "Thursday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-FP G Ch.9: Solar Radiation, Heat Balance and Temperature [G]; Cl.11-FP G Ch.10: Atmospheric Circulation and Weather Systems [O]; Cl.11-FP G Ch.11: Water in the Atmosphere [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_28b04e52f770",
+        "book": "Cl.11-FP G",
+        "chapterNo": "9",
+        "title": "Solar Radiation, Heat Balance and Temperature",
+        "marker": "G"
+      },
+      {
+        "id": "c_b3bef23d1b27",
+        "book": "Cl.11-FP G",
+        "chapterNo": "10",
+        "title": "Atmospheric Circulation and Weather Systems",
+        "marker": "O"
+      },
+      {
+        "id": "c_3aad0ea0ef7e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "11",
+        "title": "Water in the Atmosphere",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_caf522eeefdd",
+    "date": "2028-04-28",
+    "day": "Friday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-FP G Ch.12: World Climate and Climate Change [G]; Cl.11-FP G Ch.13: Water (Oceans) [G]; Cl.11-FP G Ch.15: Life on the Earth [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_f76b87a16c0e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "12",
+        "title": "World Climate and Climate Change",
+        "marker": "G"
+      },
+      {
+        "id": "c_9923e314b26e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "13",
+        "title": "Water (Oceans)",
+        "marker": "G"
+      },
+      {
+        "id": "c_abcee33a02a9",
+        "book": "Cl.11-FP G",
+        "chapterNo": "15",
+        "title": "Life on the Earth",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_6709023fdd43",
+    "date": "2028-04-29",
+    "day": "Saturday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-FP G Ch.16: Biodiversity and Conservation [G]; Cl.11-IPE Ch.1: India - Location [G]; Cl.11-IPE Ch.3: Drainage System [O]; Cl.11-IPE Ch.4: Climate [G]; Cl.11-IPE Ch.5: Natural Vegetation [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_cbad215d8add",
+        "book": "Cl.11-FP G",
+        "chapterNo": "16",
+        "title": "Biodiversity and Conservation",
+        "marker": "G"
+      },
+      {
+        "id": "c_e5c37661267b",
+        "book": "Cl.11-IPE",
+        "chapterNo": "1",
+        "title": "India - Location",
+        "marker": "G"
+      },
+      {
+        "id": "c_0ba844851bbd",
+        "book": "Cl.11-IPE",
+        "chapterNo": "3",
+        "title": "Drainage System",
+        "marker": "O"
+      },
+      {
+        "id": "c_1e5c4ddb4f4e",
+        "book": "Cl.11-IPE",
+        "chapterNo": "4",
+        "title": "Climate",
+        "marker": "G"
+      },
+      {
+        "id": "c_1ee85f2a263c",
+        "book": "Cl.11-IPE",
+        "chapterNo": "5",
+        "title": "Natural Vegetation",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_e0fd24b38257",
+    "date": "2028-04-30",
+    "day": "Sunday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_38a59a494015",
+    "date": "2028-04-30",
+    "day": "Sunday",
+    "week": "Week 57",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_317179b0b219",
+    "date": "2028-05-01",
+    "day": "Monday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-IPE Ch.6: Soils [G]; Cl.12-FH G Ch.1: Human Geography: Nature and Scope [G]; Cl.12-FH G Ch.2: The World Population: Distribution, Density and Growth [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_33f10ac1b7db",
+        "book": "Cl.11-IPE",
+        "chapterNo": "6",
+        "title": "Soils",
+        "marker": "G"
+      },
+      {
+        "id": "c_c11e98237065",
+        "book": "Cl.12-FH G",
+        "chapterNo": "1",
+        "title": "Human Geography: Nature and Scope",
+        "marker": "G"
+      },
+      {
+        "id": "c_3429771156bc",
+        "book": "Cl.12-FH G",
+        "chapterNo": "2",
+        "title": "The World Population: Distribution, Density and Growth",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c0db355eda07",
+    "date": "2028-05-02",
+    "day": "Tuesday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-FH G Ch.3: Population Composition [O]; Cl.12-FH G Ch.4: Human Development [G]; Cl.12-FH G Ch.5: Primary Activities [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_811f94f87349",
+        "book": "Cl.12-FH G",
+        "chapterNo": "3",
+        "title": "Population Composition",
+        "marker": "O"
+      },
+      {
+        "id": "c_7a1a38116163",
+        "book": "Cl.12-FH G",
+        "chapterNo": "4",
+        "title": "Human Development",
+        "marker": "G"
+      },
+      {
+        "id": "c_2e1c80e7f5b5",
+        "book": "Cl.12-FH G",
+        "chapterNo": "5",
+        "title": "Primary Activities",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_2de6039ff148",
+    "date": "2028-05-03",
+    "day": "Wednesday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-FH G Ch.6: Secondary Activities [O]; Cl.12-FH G Ch.8: Transport and Communication [O]; Cl.12-FH G Ch.9: International Trade [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d40f022b7824",
+        "book": "Cl.12-FH G",
+        "chapterNo": "6",
+        "title": "Secondary Activities",
+        "marker": "O"
+      },
+      {
+        "id": "c_506366dceca7",
+        "book": "Cl.12-FH G",
+        "chapterNo": "8",
+        "title": "Transport and Communication",
+        "marker": "O"
+      },
+      {
+        "id": "c_49f136fbb4a5",
+        "book": "Cl.12-FH G",
+        "chapterNo": "9",
+        "title": "International Trade",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_ee136e9ee6cf",
+    "date": "2028-05-04",
+    "day": "Thursday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-FH G Ch.10: Human Settlements [G]; Cl.12-IPE co Ch.1: Population: Distribution, Density, Growth and Composition [G]; Cl.12-IPE co Ch.2: Migration: Types, Causes and Consequences [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_669bce92db5e",
+        "book": "Cl.12-FH G",
+        "chapterNo": "10",
+        "title": "Human Settlements",
+        "marker": "G"
+      },
+      {
+        "id": "c_02d978d79f61",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "1",
+        "title": "Population: Distribution, Density, Growth and Composition",
+        "marker": "G"
+      },
+      {
+        "id": "c_a792c4e9df90",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "2",
+        "title": "Migration: Types, Causes and Consequences",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_ad4d90c8dfa0",
+    "date": "2028-05-05",
+    "day": "Friday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-IPE co Ch.3: Human Development [G]; Cl.12-IPE co Ch.4: Human Settlements [G]; Cl.12-IPE co Ch.5: Land Resources and Agriculture [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_31e83d2a5500",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "3",
+        "title": "Human Development",
+        "marker": "G"
+      },
+      {
+        "id": "c_374848552a61",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "4",
+        "title": "Human Settlements",
+        "marker": "G"
+      },
+      {
+        "id": "c_fce6efdda04f",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "5",
+        "title": "Land Resources and Agriculture",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_6e4147c56208",
+    "date": "2028-05-06",
+    "day": "Saturday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-IPE co Ch.6: Water Resources [G]; Cl.12-IPE co Ch.7: Mineral and Energy Resources [G]; Cl.12-IPE co Ch.9: Planning and Sustainable Development in Indian Context [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b7ecf186cd35",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "6",
+        "title": "Water Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_d575413d69e8",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "7",
+        "title": "Mineral and Energy Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_1a0d1571be64",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "9",
+        "title": "Planning and Sustainable Development in Indian Context",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_7babc12e020f",
+    "date": "2028-05-07",
+    "day": "Sunday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_5b9abb1214e0",
+    "date": "2028-05-07",
+    "day": "Sunday",
+    "week": "Week 58",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_bb7c419a54ed",
+    "date": "2028-05-08",
+    "day": "Monday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-IPE co Ch.10: Transport and Communication [O]; Cl.12-IPE co Ch.11: International Trade [G]; Cl.6 Ch.2: Diversity and Discrimination [G]; Cl.6 Ch.3: What is Government? [G]; Cl.6 Ch.4: Key Elements of a Democratic Government [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_ebf7325343cf",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "10",
+        "title": "Transport and Communication",
+        "marker": "O"
+      },
+      {
+        "id": "c_6d44b866d0f7",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "11",
+        "title": "International Trade",
+        "marker": "G"
+      },
+      {
+        "id": "c_8e5aff2772f2",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "Diversity and Discrimination",
+        "marker": "G"
+      },
+      {
+        "id": "c_9dd9b7dfe961",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "What is Government?",
+        "marker": "G"
+      },
+      {
+        "id": "c_ef905ffd99e7",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "Key Elements of a Democratic Government",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_cc7cb1a762de",
+    "date": "2028-05-09",
+    "day": "Tuesday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.5: Panchayati Raj [O]; Cl.6 Ch.6: Rural Administration [G]; Cl.6 Ch.7: Urban Administration [G]; Cl.6 Ch.8: Rural Livelihoods [G]; Cl.7 Ch.1: On Equality [G]; Cl.7 Ch.2: Role of the Government in Health [G]; Cl.7 Ch.3: How the State Government Works [G]; Cl.7 Ch.4: Growing up as Boys and Girls [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_1fa002aff4c0",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Panchayati Raj",
+        "marker": "O"
+      },
+      {
+        "id": "c_5e46709109b8",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Rural Administration",
+        "marker": "G"
+      },
+      {
+        "id": "c_81298e44628a",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Urban Administration",
+        "marker": "G"
+      },
+      {
+        "id": "c_b47f811a66b4",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Rural Livelihoods",
+        "marker": "G"
+      },
+      {
+        "id": "c_369a5725d81e",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "On Equality",
+        "marker": "G"
+      },
+      {
+        "id": "c_db7d82cfdc5a",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Role of the Government in Health",
+        "marker": "G"
+      },
+      {
+        "id": "c_01014bf621e3",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "How the State Government Works",
+        "marker": "G"
+      },
+      {
+        "id": "c_57043dac123f",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Growing up as Boys and Girls",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_f99da0367750",
+    "date": "2028-05-10",
+    "day": "Wednesday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.7 Ch.5: Women Change the World [G]; Cl.7 Ch.8: Markets Around Us [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_87bec8ef66b2",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Women Change the World",
+        "marker": "G"
+      },
+      {
+        "id": "c_e7df0d3f557e",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Markets Around Us",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_0dc95cbbde8a",
+    "date": "2028-05-11",
+    "day": "Thursday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.1: The Indian Constitution [G]; Cl.8 Ch.3: Why Do We Need a Parliament? [G]; Cl.8 Ch.5: Judiciary [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_478cc82222e8",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "The Indian Constitution",
+        "marker": "G"
+      },
+      {
+        "id": "c_8e1bc6290bad",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Why Do We Need a Parliament?",
+        "marker": "G"
+      },
+      {
+        "id": "c_e01f0bdcba0c",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Judiciary",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_587c694d6dfe",
+    "date": "2028-05-12",
+    "day": "Friday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.9 Ch.1: What is Democracy? Why Democracy? [G]; Cl.9 Ch.2: Constitutional Design [G]; Cl.9 Ch.3: Electoral Politics [O]; Cl.9 Ch.4: Working of Institutions [G]; Cl.9 Ch.5: Democratic Rights [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_7589fb1e2670",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "What is Democracy? Why Democracy?",
+        "marker": "G"
+      },
+      {
+        "id": "c_9b58c5bfe4fd",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "Constitutional Design",
+        "marker": "G"
+      },
+      {
+        "id": "c_f6f607b93ff1",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Electoral Politics",
+        "marker": "O"
+      },
+      {
+        "id": "c_30f4464c1875",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Working of Institutions",
+        "marker": "G"
+      },
+      {
+        "id": "c_02f0e3b6f722",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "Democratic Rights",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_e80837401a69",
+    "date": "2028-05-13",
+    "day": "Saturday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.10 Ch.2: Federalism [G]; Cl.10 Ch.4: Gender, Religion and Caste [G]; Cl.10 Ch.6: Political Parties [G]; Cl.10 Ch.7: Outcomes of Democracy [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_dc51e6c20859",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Federalism",
+        "marker": "G"
+      },
+      {
+        "id": "c_5c47e2879682",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Gender, Religion and Caste",
+        "marker": "G"
+      },
+      {
+        "id": "c_554305be2629",
+        "book": "Cl.10",
+        "chapterNo": "6",
+        "title": "Political Parties",
+        "marker": "G"
+      },
+      {
+        "id": "c_e6ba53f4faa5",
+        "book": "Cl.10",
+        "chapterNo": "7",
+        "title": "Outcomes of Democracy",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_535441c82ba6",
+    "date": "2028-05-14",
+    "day": "Sunday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_600d310c839c",
+    "date": "2028-05-14",
+    "day": "Sunday",
+    "week": "Week 59",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_78b62b0256ea",
+    "date": "2028-05-15",
+    "day": "Monday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): MH Ch.1: Maharashtra State Legislature [G]; MH Ch.3: Urban Local Bodies [G]; MH Ch.4: State Election Commission [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_80d3ec399f5f",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Maharashtra State Legislature",
+        "marker": "G"
+      },
+      {
+        "id": "c_593e85ad2602",
+        "book": "MH",
+        "chapterNo": "3",
+        "title": "Urban Local Bodies",
+        "marker": "G"
+      },
+      {
+        "id": "c_840bd1d450af",
+        "book": "MH",
+        "chapterNo": "4",
+        "title": "State Election Commission",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_e196046cc345",
+    "date": "2028-05-16",
+    "day": "Tuesday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-PT Ch.1: Political Theory: An Introduction [G]; Cl.11-PT Ch.2: Freedom [G]; Cl.11-PT Ch.3: Equality [G]; Cl.11-PT Ch.4: Social Justice [G]; Cl.11-PT Ch.5: Rights [G]; Cl.11-PT Ch.6: Citizenship [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d251df1cebae",
+        "book": "Cl.11-PT",
+        "chapterNo": "1",
+        "title": "Political Theory: An Introduction",
+        "marker": "G"
+      },
+      {
+        "id": "c_b92eba7a279b",
+        "book": "Cl.11-PT",
+        "chapterNo": "2",
+        "title": "Freedom",
+        "marker": "G"
+      },
+      {
+        "id": "c_90136c014a15",
+        "book": "Cl.11-PT",
+        "chapterNo": "3",
+        "title": "Equality",
+        "marker": "G"
+      },
+      {
+        "id": "c_abe0c0102ac9",
+        "book": "Cl.11-PT",
+        "chapterNo": "4",
+        "title": "Social Justice",
+        "marker": "G"
+      },
+      {
+        "id": "c_03d26f702be7",
+        "book": "Cl.11-PT",
+        "chapterNo": "5",
+        "title": "Rights",
+        "marker": "G"
+      },
+      {
+        "id": "c_12302d8bb837",
+        "book": "Cl.11-PT",
+        "chapterNo": "6",
+        "title": "Citizenship",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_bcf3da151a3f",
+    "date": "2028-05-17",
+    "day": "Wednesday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-PT Ch.7: Nationalism [O]; Cl.11-PT Ch.8: Secularism [O]; Cl.11-PT Ch.9: Peace [G]; Cl.11-PT Ch.10: Development [G]; Cl.11-ICW Ch.1: Constitution: Why and How? [G]; Cl.11-ICW Ch.2: Rights in the Indian Constitution [G]; Cl.11-ICW Ch.3: Election and Representation [G]; Cl.11-ICW Ch.4: Executive [G]; Cl.11-ICW Ch.5: Legislature [G]; Cl.11-ICW Ch.6: Judiciary [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_9508f2102c2d",
+        "book": "Cl.11-PT",
+        "chapterNo": "7",
+        "title": "Nationalism",
+        "marker": "O"
+      },
+      {
+        "id": "c_9f2dab553267",
+        "book": "Cl.11-PT",
+        "chapterNo": "8",
+        "title": "Secularism",
+        "marker": "O"
+      },
+      {
+        "id": "c_1a94ea9eb09b",
+        "book": "Cl.11-PT",
+        "chapterNo": "9",
+        "title": "Peace",
+        "marker": "G"
+      },
+      {
+        "id": "c_9a1e4adb83fa",
+        "book": "Cl.11-PT",
+        "chapterNo": "10",
+        "title": "Development",
+        "marker": "G"
+      },
+      {
+        "id": "c_8ed90de37882",
+        "book": "Cl.11-ICW",
+        "chapterNo": "1",
+        "title": "Constitution: Why and How?",
+        "marker": "G"
+      },
+      {
+        "id": "c_84806b1c9e90",
+        "book": "Cl.11-ICW",
+        "chapterNo": "2",
+        "title": "Rights in the Indian Constitution",
+        "marker": "G"
+      },
+      {
+        "id": "c_2005edb52d79",
+        "book": "Cl.11-ICW",
+        "chapterNo": "3",
+        "title": "Election and Representation",
+        "marker": "G"
+      },
+      {
+        "id": "c_0ccda51da88b",
+        "book": "Cl.11-ICW",
+        "chapterNo": "4",
+        "title": "Executive",
+        "marker": "G"
+      },
+      {
+        "id": "c_355c38c6cade",
+        "book": "Cl.11-ICW",
+        "chapterNo": "5",
+        "title": "Legislature",
+        "marker": "G"
+      },
+      {
+        "id": "c_f4cda30bc4ee",
+        "book": "Cl.11-ICW",
+        "chapterNo": "6",
+        "title": "Judiciary",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_4d26b1ef7835",
+    "date": "2028-05-18",
+    "day": "Thursday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-ICW Ch.7: Federalism [G]; Cl.11-ICW Ch.8: Local Governments [G]; Cl.11-ICW Ch.9: Constitution as a Living Document [O]; Cl.12-CW P Ch.6: International Organisations [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_c898ed3fcc3b",
+        "book": "Cl.11-ICW",
+        "chapterNo": "7",
+        "title": "Federalism",
+        "marker": "G"
+      },
+      {
+        "id": "c_01c2c92f7779",
+        "book": "Cl.11-ICW",
+        "chapterNo": "8",
+        "title": "Local Governments",
+        "marker": "G"
+      },
+      {
+        "id": "c_4bcdcc9d8477",
+        "book": "Cl.11-ICW",
+        "chapterNo": "9",
+        "title": "Constitution as a Living Document",
+        "marker": "O"
+      },
+      {
+        "id": "c_1f3b7f7c25f8",
+        "book": "Cl.12-CW P",
+        "chapterNo": "6",
+        "title": "International Organisations",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_5faf9b3f3cfa",
+    "date": "2028-05-19",
+    "day": "Friday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-CW P Ch.8: Environment and Natural Resources [G]; Cl.12-CW P Ch.9: Globalisation [O]; Cl.12-PII Ch.1: Challenges of Nation Building [O]; Cl.6 Ch.6: Changes Around Us [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_dce30527b149",
+        "book": "Cl.12-CW P",
+        "chapterNo": "8",
+        "title": "Environment and Natural Resources",
+        "marker": "G"
+      },
+      {
+        "id": "c_336325df495e",
+        "book": "Cl.12-CW P",
+        "chapterNo": "9",
+        "title": "Globalisation",
+        "marker": "O"
+      },
+      {
+        "id": "c_4868f4e0729b",
+        "book": "Cl.12-PII",
+        "chapterNo": "1",
+        "title": "Challenges of Nation Building",
+        "marker": "O"
+      },
+      {
+        "id": "c_0ca13c263a34",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Changes Around Us",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_fead649b3b37",
+    "date": "2028-05-20",
+    "day": "Saturday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.7: Getting to Know Plants [G]; Cl.6 Ch.14: Water [G]; Cl.7 Ch.13: Motion and Time [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_f98aa2543707",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Getting to Know Plants",
+        "marker": "G"
+      },
+      {
+        "id": "c_6e2e124142a8",
+        "book": "Cl.6",
+        "chapterNo": "14",
+        "title": "Water",
+        "marker": "G"
+      },
+      {
+        "id": "c_96204b5118be",
+        "book": "Cl.7",
+        "chapterNo": "13",
+        "title": "Motion and Time",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_75d4fe37c128",
+    "date": "2028-05-21",
+    "day": "Sunday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_0275d6611ea5",
+    "date": "2028-05-21",
+    "day": "Sunday",
+    "week": "Week 60",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_1378c0c06272",
+    "date": "2028-05-22",
+    "day": "Monday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.7 Ch.14: Electric Current and its Effects [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_fd6a17ed84e4",
+        "book": "Cl.7",
+        "chapterNo": "14",
+        "title": "Electric Current and its Effects",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_597a61278fbd",
+    "date": "2028-05-23",
+    "day": "Tuesday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.8: Cell - Structure and Functions [G]; Cl.8 Ch.11: Force and Pressure [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b2362e978ced",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Cell - Structure and Functions",
+        "marker": "G"
+      },
+      {
+        "id": "c_ca7620e89e5b",
+        "book": "Cl.8",
+        "chapterNo": "11",
+        "title": "Force and Pressure",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_0fec0f729da3",
+    "date": "2028-05-24",
+    "day": "Wednesday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.13: Sound [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a834f51e374e",
+        "book": "Cl.8",
+        "chapterNo": "13",
+        "title": "Sound",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_71802139d00c",
+    "date": "2028-05-25",
+    "day": "Thursday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.9 Ch.4: Structure of the Atom [G]; Cl.9 Ch.5: The Fundamental Unit of Life [G]; Cl.9 Ch.8: Motion [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_06272b4e2ce6",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Structure of the Atom",
+        "marker": "G"
+      },
+      {
+        "id": "c_233740f26ffd",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "The Fundamental Unit of Life",
+        "marker": "G"
+      },
+      {
+        "id": "c_c941f36f229c",
+        "book": "Cl.9",
+        "chapterNo": "8",
+        "title": "Motion",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_e08ad0f7dc12",
+    "date": "2028-05-26",
+    "day": "Friday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.9 Ch.14: Natural Resources [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_ec18560a2fdd",
+        "book": "Cl.9",
+        "chapterNo": "14",
+        "title": "Natural Resources",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_ed3816ac33f0",
+    "date": "2028-05-27",
+    "day": "Saturday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Science",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.10 Ch.4: Carbon and its Compounds [G]; Cl.10 Ch.6: Life Processes [G]; Cl.10 Ch.12: Electricity [G]; Cl.10 Ch.14: Sources of Energy [G]; Cl.10 Ch.15: Our Environment [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_7a6803f5c45f",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Carbon and its Compounds",
+        "marker": "G"
+      },
+      {
+        "id": "c_f129b63c95ad",
+        "book": "Cl.10",
+        "chapterNo": "6",
+        "title": "Life Processes",
+        "marker": "G"
+      },
+      {
+        "id": "c_42c1e362deec",
+        "book": "Cl.10",
+        "chapterNo": "12",
+        "title": "Electricity",
+        "marker": "G"
+      },
+      {
+        "id": "c_ea6d182c5d9f",
+        "book": "Cl.10",
+        "chapterNo": "14",
+        "title": "Sources of Energy",
+        "marker": "G"
+      },
+      {
+        "id": "c_89f7744d79d5",
+        "book": "Cl.10",
+        "chapterNo": "15",
+        "title": "Our Environment",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_ef80a90119cf",
+    "date": "2028-05-28",
+    "day": "Sunday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_6cc6de50102c",
+    "date": "2028-05-28",
+    "day": "Sunday",
+    "week": "Week 61",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_ebf336f05c4d",
+    "date": "2028-05-29",
+    "day": "Monday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Economics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.9 Ch.2: People as Resource [G]; Cl.9 Ch.3: Poverty as a Challenge [G]; Cl.9 Ch.4: Food Security in India [G]; Cl.10 Ch.1: Development [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_44fc691876db",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "People as Resource",
+        "marker": "G"
+      },
+      {
+        "id": "c_de21e6cfef24",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Poverty as a Challenge",
+        "marker": "G"
+      },
+      {
+        "id": "c_e9741eeb1c25",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Food Security in India",
+        "marker": "G"
+      },
+      {
+        "id": "c_9d57f2e8cb59",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Development",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_26d89407769d",
+    "date": "2028-05-30",
+    "day": "Tuesday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Economics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.10 Ch.2: Sectors of the Indian Economy [O]; Cl.10 Ch.3: Money and Credit [O]; Cl.10 Ch.4: Globalisation and the Indian Economy [O]; Cl.10 Ch.5: Consumer Rights [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_4fe2987a3074",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Sectors of the Indian Economy",
+        "marker": "O"
+      },
+      {
+        "id": "c_905d224d0833",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Money and Credit",
+        "marker": "O"
+      },
+      {
+        "id": "c_600e5fc43aec",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Globalisation and the Indian Economy",
+        "marker": "O"
+      },
+      {
+        "id": "c_e8d19e3c5e20",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Consumer Rights",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_9058f78f904c",
+    "date": "2028-05-31",
+    "day": "Wednesday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Economics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-12 Ch.Sel.: Indian Economic Development - selected chapters [G]; Cl.11-IED Ch.1: Indian Economy on the Eve of Independence [O]; Cl.11-IED Ch.2: Indian Economy 1950-1990 [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_7919856d6a27",
+        "book": "Cl.11-12",
+        "chapterNo": "Sel.",
+        "title": "Indian Economic Development - selected chapters",
+        "marker": "G"
+      },
+      {
+        "id": "c_20b8f4edab3a",
+        "book": "Cl.11-IED",
+        "chapterNo": "1",
+        "title": "Indian Economy on the Eve of Independence",
+        "marker": "O"
+      },
+      {
+        "id": "c_b67cbdc7cefd",
+        "book": "Cl.11-IED",
+        "chapterNo": "2",
+        "title": "Indian Economy 1950-1990",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_a5d343734c5b",
+    "date": "2028-06-01",
+    "day": "Thursday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Economics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.11-IED Ch.3: Liberalisation, Privatisation and Globalisation: An Appraisal [O]; Cl.11-IED Ch.4: Poverty [G]; Cl.11-IED Ch.5: Human Capital Formation in India [G]; Cl.11-IED Ch.6: Rural Development [G]; Cl.11-IED Ch.7: Employment: Growth, Informalisation and Other Issues [G]; Cl.11-IED Ch.8: Infrastructure [G]; Cl.11-IED Ch.9: Environment and Sustainable Development [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d34392e46e63",
+        "book": "Cl.11-IED",
+        "chapterNo": "3",
+        "title": "Liberalisation, Privatisation and Globalisation: An Appraisal",
+        "marker": "O"
+      },
+      {
+        "id": "c_6216d867c632",
+        "book": "Cl.11-IED",
+        "chapterNo": "4",
+        "title": "Poverty",
+        "marker": "G"
+      },
+      {
+        "id": "c_6edc50e50ebf",
+        "book": "Cl.11-IED",
+        "chapterNo": "5",
+        "title": "Human Capital Formation in India",
+        "marker": "G"
+      },
+      {
+        "id": "c_1e51a317f834",
+        "book": "Cl.11-IED",
+        "chapterNo": "6",
+        "title": "Rural Development",
+        "marker": "G"
+      },
+      {
+        "id": "c_c9113e7b7b43",
+        "book": "Cl.11-IED",
+        "chapterNo": "7",
+        "title": "Employment: Growth, Informalisation and Other Issues",
+        "marker": "G"
+      },
+      {
+        "id": "c_5612f9f3117f",
+        "book": "Cl.11-IED",
+        "chapterNo": "8",
+        "title": "Infrastructure",
+        "marker": "G"
+      },
+      {
+        "id": "c_fed0eaba58de",
+        "book": "Cl.11-IED",
+        "chapterNo": "9",
+        "title": "Environment and Sustainable Development",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_d69b028a585c",
+    "date": "2028-06-02",
+    "day": "Friday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Economics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.12-Mac ro Ch.3: Determination of Income and Employment [O]; Cl.12-Mac ro Ch.4: Government Budget and the Economy [O]; CSAT Ch.4: Ratio and Proportion (advanced) [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_c877154ef12d",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "3",
+        "title": "Determination of Income and Employment",
+        "marker": "O"
+      },
+      {
+        "id": "c_c64b9e91eec4",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "4",
+        "title": "Government Budget and the Economy",
+        "marker": "O"
+      },
+      {
+        "id": "c_fa8a6f588684",
+        "book": "CSAT",
+        "chapterNo": "4",
+        "title": "Ratio and Proportion (advanced)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_9b4caed876a7",
+    "date": "2028-06-03",
+    "day": "Saturday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maths/CSAT",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): CSAT Ch.5: Simple and Compound Interest [G]; CSAT Ch.6: Percentage, Profit and Loss (advanced) [G]; CSAT Ch.8: Probability [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_41cdd306cc39",
+        "book": "CSAT",
+        "chapterNo": "5",
+        "title": "Simple and Compound Interest",
+        "marker": "G"
+      },
+      {
+        "id": "c_ffce729c0db6",
+        "book": "CSAT",
+        "chapterNo": "6",
+        "title": "Percentage, Profit and Loss (advanced)",
+        "marker": "G"
+      },
+      {
+        "id": "c_bf33d26aa26b",
+        "book": "CSAT",
+        "chapterNo": "8",
+        "title": "Probability",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_7cec5ae51399",
+    "date": "2028-06-04",
+    "day": "Sunday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_78afeb47e80c",
+    "date": "2028-06-04",
+    "day": "Sunday",
+    "week": "Week 62",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_b5bdfb9b0099",
+    "date": "2028-06-05",
+    "day": "Monday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maths/CSAT",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): CSAT Ch.9: Data Interpretation [G]; CSAT Ch.10: Logical Reasoning [G]; Maharashtra State Board Ch.1: Rise of Shivaji Maharaj and the Maratha Empire [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_41f7dbf86a77",
+        "book": "CSAT",
+        "chapterNo": "9",
+        "title": "Data Interpretation",
+        "marker": "G"
+      },
+      {
+        "id": "c_81b668c29567",
+        "book": "CSAT",
+        "chapterNo": "10",
+        "title": "Logical Reasoning",
+        "marker": "G"
+      },
+      {
+        "id": "c_da2a8613f3e6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Rise of Shivaji Maharaj and the Maratha Empire",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_fbf4c26d8a09",
+    "date": "2028-06-06",
+    "day": "Tuesday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra History & Civics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.2: Maratha Administration: Ashtapradhan and Revenue System [G]; Maharashtra State Board Ch.3: Peshwa Period and Expansion of Maratha Power [O]; Maharashtra State Board Ch.5: Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule [G]; Maharashtra State Board Ch.6: Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_4d521c0be6a8",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "Maratha Administration: Ashtapradhan and Revenue System",
+        "marker": "G"
+      },
+      {
+        "id": "c_8ddecc84d6a6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Peshwa Period and Expansion of Maratha Power",
+        "marker": "O"
+      },
+      {
+        "id": "c_80348f423a93",
+        "book": "Maharashtra State Board",
+        "chapterNo": "5",
+        "title": "Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule",
+        "marker": "G"
+      },
+      {
+        "id": "c_043c4a90019c",
+        "book": "Maharashtra State Board",
+        "chapterNo": "6",
+        "title": "Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_b520525cccd4",
+    "date": "2028-06-07",
+    "day": "Wednesday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra History & Civics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.7: Dr. Babasaheb Ambedkar and the Social Justice Movement [G]; Maharashtra State Board Ch.8: Maharshi Dhondo Keshav Karve and Women's Education [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_add45f0a9a0b",
+        "book": "Maharashtra State Board",
+        "chapterNo": "7",
+        "title": "Dr. Babasaheb Ambedkar and the Social Justice Movement",
+        "marker": "G"
+      },
+      {
+        "id": "c_c85584ecfc39",
+        "book": "Maharashtra State Board",
+        "chapterNo": "8",
+        "title": "Maharshi Dhondo Keshav Karve and Women's Education",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_172291cb56f8",
+    "date": "2028-06-08",
+    "day": "Thursday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra History & Civics",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.9: Freedom Movement in Maharashtra (Lokmanya Tilak and others) [G]; Maharashtra State Board Ch.11: Formation of Maharashtra State (1 May 1960) [G]; Maharashtra State Board Ch.1: Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_36f11f778ad1",
+        "book": "Maharashtra State Board",
+        "chapterNo": "9",
+        "title": "Freedom Movement in Maharashtra (Lokmanya Tilak and others)",
+        "marker": "G"
+      },
+      {
+        "id": "c_23f69f387c4f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "11",
+        "title": "Formation of Maharashtra State (1 May 1960)",
+        "marker": "G"
+      },
+      {
+        "id": "c_34216d9e6a1f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c058dee00fcc",
+    "date": "2028-06-09",
+    "day": "Friday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.2: River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins [G]; Maharashtra State Board Ch.3: Climate and Rainfall Pattern of Maharashtra [G]; Maharashtra State Board Ch.4: Soil Types of Maharashtra [G]; Maharashtra State Board Ch.5: Agriculture and Major Crops of Maharashtra [G]; Maharashtra State Board Ch.6: Minerals and Industries of Maharashtra [O]; Maharashtra State Board Ch.7: Irrigation Projects and Water Management in Maharashtra [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_6efdd99969c9",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins",
+        "marker": "G"
+      },
+      {
+        "id": "c_5027e42230d4",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Climate and Rainfall Pattern of Maharashtra",
+        "marker": "G"
+      },
+      {
+        "id": "c_78fadd58588b",
+        "book": "Maharashtra State Board",
+        "chapterNo": "4",
+        "title": "Soil Types of Maharashtra",
+        "marker": "G"
+      },
+      {
+        "id": "c_8e5a733011fb",
+        "book": "Maharashtra State Board",
+        "chapterNo": "5",
+        "title": "Agriculture and Major Crops of Maharashtra",
+        "marker": "G"
+      },
+      {
+        "id": "c_fbf5535fe025",
+        "book": "Maharashtra State Board",
+        "chapterNo": "6",
+        "title": "Minerals and Industries of Maharashtra",
+        "marker": "O"
+      },
+      {
+        "id": "c_523b5f470a5f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "7",
+        "title": "Irrigation Projects and Water Management in Maharashtra",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_24cd7149d454",
+    "date": "2028-06-10",
+    "day": "Saturday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra Polity / Local Self-Government",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.8: Administrative Divisions: Districts and Divisions of Maharashtra [O]; Maharashtra State Board Ch.1: Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad [G]; Maharashtra State Board Ch.2: Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_85c8d68fe5d6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "8",
+        "title": "Administrative Divisions: Districts and Divisions of Maharashtra",
+        "marker": "O"
+      },
+      {
+        "id": "c_b69b77d63986",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad",
+        "marker": "G"
+      },
+      {
+        "id": "c_ce6228b8ab36",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_0f50e20e5533",
+    "date": "2028-06-11",
+    "day": "Sunday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_041508c18440",
+    "date": "2028-06-11",
+    "day": "Sunday",
+    "week": "Week 63",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_f966601c17f8",
+    "date": "2028-06-12",
+    "day": "Monday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra Polity / Local Self-Government",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Maharashtra State Board Ch.3: Urban Local Bodies: Municipal Corporations and Municipal Councils [G]; Maharashtra State Board Ch.4: State Election Commission and Local Body Elections [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_ce67e2a5444e",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Urban Local Bodies: Municipal Corporations and Municipal Councils",
+        "marker": "G"
+      },
+      {
+        "id": "c_5ac6ca6a181e",
+        "book": "Maharashtra State Board",
+        "chapterNo": "4",
+        "title": "State Election Commission and Local Body Elections",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_1fd3e4980fe7",
+    "date": "2028-06-13",
+    "day": "Tuesday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "M. Laxmikanth - Indian Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): M. Laxmikanth - Indian Polity Ch.2: Centre-State Relations / Federalism [G]; M. Laxmikanth - Indian Polity Ch.3: Fundamental Rights [G]; M. Laxmikanth - Indian Polity Ch.4: Parliament - Lok Sabha & Rajya Sabha [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_fdb3e31abe0a",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "2",
+        "title": "Centre-State Relations / Federalism",
+        "marker": "G"
+      },
+      {
+        "id": "c_ffd0c536cb77",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "3",
+        "title": "Fundamental Rights",
+        "marker": "G"
+      },
+      {
+        "id": "c_4dba020b8a02",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "4",
+        "title": "Parliament - Lok Sabha & Rajya Sabha",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_3691bb61aa94",
+    "date": "2028-06-14",
+    "day": "Wednesday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "M. Laxmikanth - Indian Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): M. Laxmikanth - Indian Polity Ch.5: Supreme Court & Judiciary [G]; M. Laxmikanth - Indian Polity Ch.6: Panchayati Raj & Local Government [O]; M. Laxmikanth - Indian Polity Ch.7: Political Parties & Elections [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_93bf7db852bb",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "5",
+        "title": "Supreme Court & Judiciary",
+        "marker": "G"
+      },
+      {
+        "id": "c_7aee01a2c0a0",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "6",
+        "title": "Panchayati Raj & Local Government",
+        "marker": "O"
+      },
+      {
+        "id": "c_e15bd5925708",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "7",
+        "title": "Political Parties & Elections",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_0fc5de7bf40b",
+    "date": "2028-06-15",
+    "day": "Thursday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "M. Laxmikanth - Indian Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): M. Laxmikanth - Indian Polity Ch.8: President, PM, Council of Ministers [G]; M. Laxmikanth - Indian Polity Ch.9: Emergency Provisions / Power Sharing (nearest proxy) [G]; M. Laxmikanth - Indian Polity Ch.10: Constitutional Bodies (EC, UPSC, CAG, Finance Comm.) [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3827c774aed9",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "8",
+        "title": "President, PM, Council of Ministers",
+        "marker": "G"
+      },
+      {
+        "id": "c_89011a723d52",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "9",
+        "title": "Emergency Provisions / Power Sharing (nearest proxy)",
+        "marker": "G"
+      },
+      {
+        "id": "c_e6d0635f5198",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": "10",
+        "title": "Constitutional Bodies (EC, UPSC, CAG, Finance Comm.)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_1efebffd78bc",
+    "date": "2028-06-16",
+    "day": "Friday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Spectrum - A Brief History of Modern India Ch.1: Indian National Movement 1870s-1947 [G]; Spectrum - A Brief History of Modern India Ch.2: Revolt of 1857 [G]; Spectrum - A Brief History of Modern India Ch.4: Advent of Europeans / East India Company [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_5584ee814d84",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": "1",
+        "title": "Indian National Movement 1870s-1947",
+        "marker": "G"
+      },
+      {
+        "id": "c_1f9d754ea3c1",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": "2",
+        "title": "Revolt of 1857",
+        "marker": "G"
+      },
+      {
+        "id": "c_7762b466bb54",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": "4",
+        "title": "Advent of Europeans / East India Company",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_b4faab09b1d2",
+    "date": "2028-06-17",
+    "day": "Saturday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Spectrum - A Brief History of Modern India Ch.5: Land Revenue Systems (Permanent/Ryotwari/Mahalwari) [G]; Spectrum - A Brief History of Modern India Ch.6: British Education & Press Policy [G]; G.C. Leong - Physical & Human Geography Ch.1: Earth's Interior, Rocks, Volcanoes, Earthquakes [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_55fd485efae7",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": "5",
+        "title": "Land Revenue Systems (Permanent/Ryotwari/Mahalwari)",
+        "marker": "G"
+      },
+      {
+        "id": "c_ecff0ad1dc82",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": "6",
+        "title": "British Education & Press Policy",
+        "marker": "G"
+      },
+      {
+        "id": "c_d8d4bbdedcb0",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": "1",
+        "title": "Earth's Interior, Rocks, Volcanoes, Earthquakes",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_4be775a0c6b4",
+    "date": "2028-06-18",
+    "day": "Sunday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_60782a06bfe9",
+    "date": "2028-06-18",
+    "day": "Sunday",
+    "week": "Week 64",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_b5d15ab0686d",
+    "date": "2028-06-19",
+    "day": "Monday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "G.C. Leong - Physical & Human Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): G.C. Leong - Physical & Human Geography Ch.2: Atmosphere, Pressure Belts, Winds [G]; G.C. Leong - Physical & Human Geography Ch.3: World Climate / Monsoon Mechanism [G]; G.C. Leong - Physical & Human Geography Ch.6: River Systems (India & World) [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_2e06769fb9b8",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": "2",
+        "title": "Atmosphere, Pressure Belts, Winds",
+        "marker": "G"
+      },
+      {
+        "id": "c_e91d186e53ca",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": "3",
+        "title": "World Climate / Monsoon Mechanism",
+        "marker": "G"
+      },
+      {
+        "id": "c_2c0873cac66d",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": "6",
+        "title": "River Systems (India & World)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c7084a8cb5e8",
+    "date": "2028-06-20",
+    "day": "Tuesday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Shankar IAS - Environment",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): G.C. Leong - Physical & Human Geography Ch.7: Agricultural Geography / Cropping Patterns [O]; Shankar IAS - Environment Ch.1: Biodiversity, Protected Areas, Wildlife [G]; Shankar IAS - Environment Ch.4: National Parks, Biosphere Reserves, Ramsar Sites [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_2c6b2a03dc6a",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": "7",
+        "title": "Agricultural Geography / Cropping Patterns",
+        "marker": "O"
+      },
+      {
+        "id": "c_d27883f32b51",
+        "book": "Shankar IAS - Environment",
+        "chapterNo": "1",
+        "title": "Biodiversity, Protected Areas, Wildlife",
+        "marker": "G"
+      },
+      {
+        "id": "c_c0cb698e8a76",
+        "book": "Shankar IAS - Environment",
+        "chapterNo": "4",
+        "title": "National Parks, Biosphere Reserves, Ramsar Sites",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_09774a7480ba",
+    "date": "2028-06-21",
+    "day": "Wednesday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Ramesh Singh - Indian Economy",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Ramesh Singh - Indian Economy Ch.1: National Income & Growth Indicators [O]; Ramesh Singh - Indian Economy Ch.2: Banking, RBI & Monetary Policy [O]; Ramesh Singh - Indian Economy Ch.3: Sectors of Economy / Agriculture / Industry [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_79f97c862ccf",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "1",
+        "title": "National Income & Growth Indicators",
+        "marker": "O"
+      },
+      {
+        "id": "c_2763e0bbb51d",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "2",
+        "title": "Banking, RBI & Monetary Policy",
+        "marker": "O"
+      },
+      {
+        "id": "c_9370089698d5",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "3",
+        "title": "Sectors of Economy / Agriculture / Industry",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c148b8529f8a",
+    "date": "2028-06-22",
+    "day": "Thursday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Ramesh Singh - Indian Economy",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Ramesh Singh - Indian Economy Ch.4: Trade, Globalisation, Balance of Payments [G]; Ramesh Singh - Indian Economy Ch.5: Five-Year Plans, NITI Aayog, Budget & Fiscal Policy [G]; Ramesh Singh - Indian Economy Ch.6: Poverty, Food Security, PDS [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_08272c056533",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "4",
+        "title": "Trade, Globalisation, Balance of Payments",
+        "marker": "G"
+      },
+      {
+        "id": "c_f22e2f15a77d",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "5",
+        "title": "Five-Year Plans, NITI Aayog, Budget & Fiscal Policy",
+        "marker": "G"
+      },
+      {
+        "id": "c_e7e61d1fc5bf",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": "6",
+        "title": "Poverty, Food Security, PDS",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_8ca24db0e0b1",
+    "date": "2028-06-23",
+    "day": "Friday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.2: On the Trail of the Earliest People [O]; Cl.7 Ch.10: Life in the Deserts [O]; Cl.6 Ch.9: Urban Livelihoods [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_1b5ea3f9823a",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "On the Trail of the Earliest People",
+        "marker": "O"
+      },
+      {
+        "id": "c_08e7ced3b5ba",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Life in the Deserts",
+        "marker": "O"
+      },
+      {
+        "id": "c_4d34a2409f7b",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Urban Livelihoods",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_0aea5b04535e",
+    "date": "2028-06-24",
+    "day": "Saturday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.7 Ch.10: Struggles for Equality [O]; Cl.10 Ch.8: Challenges to Democracy [G]; Spectrum - A Brief History of Modern India Ch.None: Advent of Europeans in India [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_2d7009a158cd",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Struggles for Equality",
+        "marker": "O"
+      },
+      {
+        "id": "c_e6d51ad42517",
+        "book": "Cl.10",
+        "chapterNo": "8",
+        "title": "Challenges to Democracy",
+        "marker": "G"
+      },
+      {
+        "id": "u_89b1f29eb9a0",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Advent of Europeans in India",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_acd448af3aa5",
+    "date": "2028-06-25",
+    "day": "Sunday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_82c25f5840b0",
+    "date": "2028-06-25",
+    "day": "Sunday",
+    "week": "Week 65",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_3a225b47e26e",
+    "date": "2028-06-26",
+    "day": "Monday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "G.C. Leong - Physical & Human Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): G.C. Leong - Physical & Human Geography Ch.None: Earth's Structure and Landforms [O]; Ramesh Singh - Indian Economy Ch.None: National Income Concepts [O]; Shankar IAS - Environment Ch.None: Biodiversity and Conservation [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_faabea4b18e4",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": null,
+        "title": "Earth's Structure and Landforms",
+        "marker": "O"
+      },
+      {
+        "id": "u_09ae84c7fefc",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "National Income Concepts",
+        "marker": "O"
+      },
+      {
+        "id": "u_df07c93645ab",
+        "book": "Shankar IAS - Environment",
+        "chapterNo": null,
+        "title": "Biodiversity and Conservation",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_3920d7874f54",
+    "date": "2028-06-27",
+    "day": "Tuesday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Ramesh Singh - Indian Economy",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Ramesh Singh - Indian Economy Ch.None: Economic Growth and Planning [O]; Ramesh Singh - Indian Economy Ch.None: Banking and RBI Functions [O]; Spectrum - A Brief History of Modern India Ch.None: Formation of Indian National Congress [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_1b0ba7bd5ee2",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Economic Growth and Planning",
+        "marker": "O"
+      },
+      {
+        "id": "u_9d7bc184035a",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Banking and RBI Functions",
+        "marker": "O"
+      },
+      {
+        "id": "u_3f036da90d72",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Formation of Indian National Congress",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_a6bda0fa6a0f",
+    "date": "2028-06-28",
+    "day": "Wednesday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Spectrum - A Brief History of Modern India Ch.None: Partition of Bengal & Swadeshi Movement [G]; G.C. Leong - Physical & Human Geography Ch.None: Climate - Temperature and Pressure Belts [G]; M. Laxmikanth - Indian Polity Ch.None: Fundamental Duties and DPSP [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_0c4a86cb6abc",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Partition of Bengal & Swadeshi Movement",
+        "marker": "G"
+      },
+      {
+        "id": "u_e485f61c0fa5",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": null,
+        "title": "Climate - Temperature and Pressure Belts",
+        "marker": "G"
+      },
+      {
+        "id": "u_3a80b8547778",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Fundamental Duties and DPSP",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_293a62903806",
+    "date": "2028-06-29",
+    "day": "Thursday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Ramesh Singh - Indian Economy Ch.None: Fiscal Policy and Union Budget [G]; Spectrum - A Brief History of Modern India Ch.None: Gandhian Era - Non-Cooperation Movement [G]; M. Laxmikanth - Indian Polity Ch.None: Union Executive - President and PM [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_51b82f33f3ec",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Fiscal Policy and Union Budget",
+        "marker": "G"
+      },
+      {
+        "id": "u_b1971e08294c",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Gandhian Era - Non-Cooperation Movement",
+        "marker": "G"
+      },
+      {
+        "id": "u_7af76919ab48",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Union Executive - President and PM",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_7617bc178e76",
+    "date": "2028-06-30",
+    "day": "Friday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Spectrum - A Brief History of Modern India Ch.None: Civil Disobedience Movement [G]; M. Laxmikanth - Indian Polity Ch.None: Parliament - Lok Sabha and Rajya Sabha [G]; Shankar IAS - Environment Ch.None: Protected Areas and Wildlife of India [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_88514283e09e",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Civil Disobedience Movement",
+        "marker": "G"
+      },
+      {
+        "id": "u_c7500ba26425",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Parliament - Lok Sabha and Rajya Sabha",
+        "marker": "G"
+      },
+      {
+        "id": "u_15c7725840c9",
+        "book": "Shankar IAS - Environment",
+        "chapterNo": null,
+        "title": "Protected Areas and Wildlife of India",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c6512f41bf90",
+    "date": "2028-07-01",
+    "day": "Saturday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Spectrum - A Brief History of Modern India",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Ramesh Singh - Indian Economy Ch.None: Agriculture Economy and Policy [G]; Spectrum - A Brief History of Modern India Ch.None: Quit India Movement [G]; G.C. Leong - Physical & Human Geography Ch.None: World Climate Types [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_0d64240191b7",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Agriculture Economy and Policy",
+        "marker": "G"
+      },
+      {
+        "id": "u_12c8649b7a0c",
+        "book": "Spectrum - A Brief History of Modern India",
+        "chapterNo": null,
+        "title": "Quit India Movement",
+        "marker": "G"
+      },
+      {
+        "id": "u_273630b1c01f",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": null,
+        "title": "World Climate Types",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_c7d6c5873cf0",
+    "date": "2028-07-02",
+    "day": "Sunday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_aa9475dcb9e3",
+    "date": "2028-07-02",
+    "day": "Sunday",
+    "week": "Week 66",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_0aac7cbdd263",
+    "date": "2028-07-03",
+    "day": "Monday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Ramesh Singh - Indian Economy",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): M. Laxmikanth - Indian Polity Ch.None: Judiciary - Supreme Court and High Courts [G]; Ramesh Singh - Indian Economy Ch.None: Industry and Infrastructure [G]; Ramesh Singh - Indian Economy Ch.None: External Sector - Trade and BoP [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_e7fd0fe28a6b",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Judiciary - Supreme Court and High Courts",
+        "marker": "G"
+      },
+      {
+        "id": "u_99ae4297d13d",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Industry and Infrastructure",
+        "marker": "G"
+      },
+      {
+        "id": "u_237b3a7a3fed",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "External Sector - Trade and BoP",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_2d57d1d2fb33",
+    "date": "2028-07-04",
+    "day": "Tuesday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "G.C. Leong - Physical & Human Geography",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): G.C. Leong - Physical & Human Geography Ch.None: Economic Geography - Agriculture [O]; M. Laxmikanth - Indian Polity Ch.None: Constitutional Bodies (EC, CAG, UPSC) [G]; Ramesh Singh - Indian Economy Ch.None: Employment and Poverty [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_13dc66c626d5",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": null,
+        "title": "Economic Geography - Agriculture",
+        "marker": "O"
+      },
+      {
+        "id": "u_b460a23f047d",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Constitutional Bodies (EC, CAG, UPSC)",
+        "marker": "G"
+      },
+      {
+        "id": "u_a3e5c69d73b1",
+        "book": "Ramesh Singh - Indian Economy",
+        "chapterNo": null,
+        "title": "Employment and Poverty",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_2871e5232f4e",
+    "date": "2028-07-05",
+    "day": "Wednesday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "M. Laxmikanth - Indian Polity",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): G.C. Leong - Physical & Human Geography Ch.None: Economic Geography - Industry and Minerals [O]; M. Laxmikanth - Indian Polity Ch.None: Non-Constitutional Bodies (NITI Aayog etc.) [G]; M. Laxmikanth - Indian Polity Ch.None: Local Government - Panchayati Raj and Municipalities [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_a3e4dbfcd8cf",
+        "book": "G.C. Leong - Physical & Human Geography",
+        "chapterNo": null,
+        "title": "Economic Geography - Industry and Minerals",
+        "marker": "O"
+      },
+      {
+        "id": "u_188f56b86f85",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Non-Constitutional Bodies (NITI Aayog etc.)",
+        "marker": "G"
+      },
+      {
+        "id": "u_c0b021d10445",
+        "book": "M. Laxmikanth - Indian Polity",
+        "chapterNo": null,
+        "title": "Local Government - Panchayati Raj and Municipalities",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_078495cbf155",
+    "date": "2028-07-06",
+    "day": "Thursday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maths/CSAT",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.6 Ch.1: Knowing Our Numbers [O]; Cl.6 Ch.9: Data Handling [G]; Cl.7 Ch.3: Data Handling [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_4673df8fbada",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "Knowing Our Numbers",
+        "marker": "O"
+      },
+      {
+        "id": "u_aac53775383e",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Data Handling",
+        "marker": "G"
+      },
+      {
+        "id": "u_5f9a3126db4b",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "Data Handling",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_27ed40b2c6f8",
+    "date": "2028-07-07",
+    "day": "Friday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maths/CSAT",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): Cl.8 Ch.5: Data Handling [G]; Cl.8 Ch.8: Comparing Quantities (%, Profit-Loss, Interest) [G]; Cl.9 Ch.12: Sound [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_cadc358c07df",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Data Handling",
+        "marker": "G"
+      },
+      {
+        "id": "u_473a9dd855a0",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Comparing Quantities (%, Profit-Loss, Interest)",
+        "marker": "G"
+      },
+      {
+        "id": "u_a070745589d0",
+        "book": "Cl.9",
+        "chapterNo": "12",
+        "title": "Sound",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "d_6630587b231e",
+    "date": "2028-07-08",
+    "day": "Saturday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Maharashtra Economy",
+    "task": "R-Backup (default weak-set, adjust via Mistake/Weak-Topics Notebook): St.Bd Ch.4: Agriculture Economy and Rural Development Schemes [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_99ac6e8b0308",
+        "book": "St.Bd",
+        "chapterNo": "4",
+        "title": "Agriculture Economy and Rural Development Schemes",
+        "marker": "O"
+      }
+    ]
+  },
+  {
+    "id": "d_0d0fdf0b321a",
+    "date": "2028-07-09",
+    "day": "Sunday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_a9d076c88452",
+    "date": "2028-07-09",
+    "day": "Sunday",
+    "week": "Week 67",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_16547567dfd0",
+    "date": "2028-07-10",
+    "day": "Monday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #1 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_0078ebddcdb0",
+    "date": "2028-07-11",
+    "day": "Tuesday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #2 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_d7e85a6b0894",
+    "date": "2028-07-12",
+    "day": "Wednesday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #3 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_ad638911824f",
+    "date": "2028-07-13",
+    "day": "Thursday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #4 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_a8ce158f92e5",
+    "date": "2028-07-14",
+    "day": "Friday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #5 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_0afae45cbbdf",
+    "date": "2028-07-15",
+    "day": "Saturday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #6 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_cb3072119c64",
+    "date": "2028-07-16",
+    "day": "Sunday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_62004ca615a3",
+    "date": "2028-07-16",
+    "day": "Sunday",
+    "week": "Week 68",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_25c3ecd0f0c1",
+    "date": "2028-07-17",
+    "day": "Monday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #1 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_fce8a8891e7c",
+    "date": "2028-07-18",
+    "day": "Tuesday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #2 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_4c7984c281c5",
+    "date": "2028-07-19",
+    "day": "Wednesday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #3 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_47c7a41760e6",
+    "date": "2028-07-20",
+    "day": "Thursday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #4 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_ed78916a9f9d",
+    "date": "2028-07-21",
+    "day": "Friday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #5 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_fb514f561866",
+    "date": "2028-07-22",
+    "day": "Saturday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #6 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_476674762193",
+    "date": "2028-07-23",
+    "day": "Sunday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs, NEW): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_88870610ddfe",
+    "date": "2028-07-23",
+    "day": "Sunday",
+    "week": "Week 69",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Mock",
+    "task": "Full mock test + mistake analysis",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_e63d71f6df7d",
+    "date": "2028-07-24",
+    "day": "Monday",
+    "week": "Week 70",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #1 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_55f412e688be",
+    "date": "2028-07-25",
+    "day": "Tuesday",
+    "week": "Week 70",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #2 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_e9e27e5e6844",
+    "date": "2028-07-26",
+    "day": "Wednesday",
+    "week": "Week 70",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #3 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_de184ed8fcb8",
+    "date": "2028-07-27",
+    "day": "Thursday",
+    "week": "Week 70",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #4 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "d_8df05b3c953a",
+    "date": "2028-07-28",
+    "day": "Friday",
+    "week": "Week 70",
+    "phase": "2028 BACKUP CYCLE (use only if repeating)",
+    "subject": "Revision",
+    "task": "Revise weak chapter #5 from mistake notebook",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": []
+  }
+]

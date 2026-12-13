@@ -1,0 +1,470 @@
+[
+  {
+    "id": "rrb2022_q1",
+    "chapterRef": "Polity",
+    "questionText": "Who appoints the Central Council of Ministers (Cabinet)?\n(केंद्रीय मंत्रिमंडल की नियुक्ति कौन करता है?)",
+    "options": [
+      { "label": "A", "text": "The President of India, on the advice of the Prime Minister" },
+      { "label": "B", "text": "Parliament" },
+      { "label": "C", "text": "The President of India, at his own discretion" },
+      { "label": "D", "text": "The Prime Minister of India" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q84"
+  },
+  {
+    "id": "rrb2022_q2",
+    "chapterRef": "General Awareness",
+    "questionText": "In the Vaishnava tradition, how many avatars (incarnations) of the deity (Vishnu) are believed in?\n(वैष्णव संप्रदाय में, देव के कितने अवतार या अवतरणों को माना गया है?)",
+    "options": [
+      { "label": "A", "text": "5" },
+      { "label": "B", "text": "10" },
+      { "label": "C", "text": "9" },
+      { "label": "D", "text": "7" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q106"
+  },
+  {
+    "id": "rrb2022_q3",
+    "chapterRef": "General Awareness",
+    "questionText": "In which of Kalidasa's works is the episode of the birth of Kartikeya, son of Lord Shiva and Goddess Parvati, used as the basis?\n(कालिदास की निम्नलिखित में से किस कृति में भगवान शिव और देवी पार्वती के पुत्र कार्तिकेय के जन्म के प्रसंग को आधार बनाया गया है?)",
+    "options": [
+      { "label": "A", "text": "Ritusamhara" },
+      { "label": "B", "text": "Kumarasambhava" },
+      { "label": "C", "text": "Meghaduta" },
+      { "label": "D", "text": "Raghuvamsha" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q107"
+  },
+  {
+    "id": "rrb2022_q4",
+    "chapterRef": "History",
+    "questionText": "The Champaran Satyagraha took place in the year ____.\n(चंपारण का सत्याग्रह वर्ष ____ में हुआ था।)",
+    "options": [
+      { "label": "A", "text": "1912" },
+      { "label": "B", "text": "1910" },
+      { "label": "C", "text": "1915" },
+      { "label": "D", "text": "1917" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q108"
+  },
+  {
+    "id": "rrb2022_q5",
+    "chapterRef": "Geography",
+    "questionText": "Majuli, the world's largest river island, is situated on which of the following rivers?\n(विश्व का सबसे बड़ा नदीय द्वीप माजुली निम्नलिखित में से किस नदी पर स्थित है?)",
+    "options": [
+      { "label": "A", "text": "Godavari" },
+      { "label": "B", "text": "Indus" },
+      { "label": "C", "text": "Brahmaputra" },
+      { "label": "D", "text": "Ganga" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q112"
+  },
+  {
+    "id": "rrb2022_q6",
+    "chapterRef": "General Awareness",
+    "questionText": "Which of the following is the oldest production unit of Indian Railways?\n(निम्नलिखित में से कौन सी भारतीय रेलवे की सबसे पुरानी उत्पादन इकाई है?)",
+    "options": [
+      { "label": "A", "text": "Diesel Locomotive Works" },
+      { "label": "B", "text": "Integral Coach Factory" },
+      { "label": "C", "text": "Rail Wheel Factory" },
+      { "label": "D", "text": "Chittaranjan Locomotive Works" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q113"
+  },
+  {
+    "id": "rrb2022_q7",
+    "chapterRef": "Science",
+    "questionText": "What is sublimation?\n(उर्ध्वपातन क्या है?)",
+    "options": [
+      { "label": "A", "text": "Direct change of a substance from liquid to gas state" },
+      { "label": "B", "text": "Direct change of a substance from solid to gas state" },
+      { "label": "C", "text": "Direct change of a substance from gas to liquid state" },
+      { "label": "D", "text": "Direct change of a substance from gas to solid state" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q114"
+  },
+  {
+    "id": "rrb2022_q8",
+    "chapterRef": "General Awareness",
+    "questionText": "In which of the following Indian states is Padayani -- a religious dance form performed in Bhadrakali temples -- found?\n(भारत के निम्नलिखित में से किस राज्य में पदयानी भद्रकाली मंदिर में किया जाने वाला एक धार्मिक नृत्य स्वरूप है?)",
+    "options": [
+      { "label": "A", "text": "Tamil Nadu" },
+      { "label": "B", "text": "Kerala" },
+      { "label": "C", "text": "Karnataka" },
+      { "label": "D", "text": "Maharashtra" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q118"
+  },
+  {
+    "id": "rrb2022_q9",
+    "chapterRef": "Economics",
+    "questionText": "The Marginal Propensity to Consume (MPC) is related to ____________.\n(सीमांत उपभोग प्रवृत्ति (एम.पी.सी.) __________ से संबंधित होती है।)",
+    "options": [
+      { "label": "A", "text": "Change in income per unit change in savings" },
+      { "label": "B", "text": "Income consumed per unit" },
+      { "label": "C", "text": "Income saved per unit" },
+      { "label": "D", "text": "The rate of change in consumption with change in income" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q85"
+  },
+  {
+    "id": "rrb2022_q10",
+    "chapterRef": "General Awareness",
+    "questionText": "Valeria Luiselli was awarded the International Dublin Literary Award 2021 for which of her novels?\n(वेलेरिया लुइसेली (Valeria Luiselli) को उनके किस उपन्यास के लिए अंतरराष्ट्रीय डबलिन साहित्य पुरस्कार 2021 प्रदान किया गया?)",
+    "options": [
+      { "label": "A", "text": "Lost Children Archive" },
+      { "label": "B", "text": "The Story of My Teeth" },
+      { "label": "C", "text": "Faces in the Crowd" },
+      { "label": "D", "text": "Sidewalks" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q91"
+  },
+  {
+    "id": "rrb2022_q11",
+    "chapterRef": "Science",
+    "questionText": "According to the modern periodic table, which of the following elements has atomic number 30?\n(आधुनिक आवर्त सारणी के अनुसार, निम्न में से किस तत्व का परमाणु क्रमांक 30 है?)",
+    "options": [
+      { "label": "A", "text": "Co" },
+      { "label": "B", "text": "Ni" },
+      { "label": "C", "text": "Zn" },
+      { "label": "D", "text": "Fe" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q103"
+  },
+  {
+    "id": "rrb2022_q12",
+    "chapterRef": "History",
+    "questionText": "A women's magazine, 'Vamabodhini Patrika', was edited by ______.\n(महिलाओं की एक पत्रिका, 'वामबोधिनी पत्रिका' के संपादक ______ थे।)",
+    "options": [
+      { "label": "A", "text": "Raja Ram Mohan Roy" },
+      { "label": "B", "text": "Debendranath Tagore" },
+      { "label": "C", "text": "Swami Vivekananda" },
+      { "label": "D", "text": "Umeshchandra Dutta" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q105"
+  },
+  {
+    "id": "rrb2022_q13",
+    "chapterRef": "General Awareness",
+    "questionText": "The river Nile was referred to as the backbone of which of the following countries?\n(नील नदी को निम्न में से किस देश की रीढ़ की हड्डी कहा जाता था?)",
+    "options": [
+      { "label": "A", "text": "Saudi Arabia" },
+      { "label": "B", "text": "Sudan" },
+      { "label": "C", "text": "Morocco" },
+      { "label": "D", "text": "Egypt" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q109"
+  },
+  {
+    "id": "rrb2022_q14",
+    "chapterRef": "General Awareness",
+    "questionText": "As per India's 2011 census, how many \"million-plus cities\" (cities with a population of over one million) were there in India?\n(भारत की 2011 की जनगणना के अनुसार, भारत में \"दस-लाख से अधिक जनसंख्या वाले शहर\" कितने थे?)",
+    "options": [
+      { "label": "A", "text": "40" },
+      { "label": "B", "text": "53" },
+      { "label": "C", "text": "47" },
+      { "label": "D", "text": "58" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q36"
+  },
+  {
+    "id": "rrb2022_q15",
+    "chapterRef": "General Awareness",
+    "questionText": "The Bodo language is mainly spoken in which state of India?\n(भारत में बोडो भाषा मुख्यतः किस राज्य में बोली जाती है?)",
+    "options": [
+      { "label": "A", "text": "Jharkhand" },
+      { "label": "B", "text": "Himachal Pradesh" },
+      { "label": "C", "text": "Karnataka" },
+      { "label": "D", "text": "Assam" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q37"
+  },
+  {
+    "id": "rrb2022_q16",
+    "chapterRef": "General Awareness",
+    "questionText": "According to the Human Development Index (2020) rankings, which of the following countries has the highest life expectancy at birth (years)?\n(मानव विकास सूचकांक रैंकिंग (2020) के अनुसार, निम्न में से किस देश में जन्म के समय जीवन प्रत्याशा (वर्ष) उच्चतम है?)",
+    "options": [
+      { "label": "A", "text": "Norway" },
+      { "label": "B", "text": "Denmark" },
+      { "label": "C", "text": "France" },
+      { "label": "D", "text": "Hong Kong, China (SAR)" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q38"
+  },
+  {
+    "id": "rrb2022_q17",
+    "chapterRef": "General Awareness",
+    "questionText": "As per OECD 2020 data, which country has the highest total expenditure on health per capita?\n(आर्थिक सहयोग और विकास संगठन (OECD) के वर्ष 2020 के आंकड़ों के अनुसार, किस देश में स्वास्थ्य पर प्रति व्यक्ति कुल व्यय सर्वाधिक है?)",
+    "options": [
+      { "label": "A", "text": "Russia" },
+      { "label": "B", "text": "Canada" },
+      { "label": "C", "text": "Germany" },
+      { "label": "D", "text": "USA" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q41"
+  },
+  {
+    "id": "rrb2022_q18",
+    "chapterRef": "Polity",
+    "questionText": "__________ was when the Constituent Assembly formed a Drafting Committee for the Constitution of India under the chairmanship of Dr. B.R. Ambedkar.\n(__________ को संविधान सभा ने भारत के लिए संविधान का मसौदा तैयार करने के लिए डॉ. बी.आर. अंबेडकर की अध्यक्षता में एक मसौदा समिति का गठन किया।)",
+    "options": [
+      { "label": "A", "text": "18 August 1947" },
+      { "label": "B", "text": "20 August 1947" },
+      { "label": "C", "text": "29 August 1947" },
+      { "label": "D", "text": "25 August 1947" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q42"
+  },
+  {
+    "id": "rrb2022_q19",
+    "chapterRef": "General Awareness",
+    "questionText": "Padma Shri Minati Mishra was an Indian classical dancer and actress. She is renowned for her expertise in which of the following Indian classical dance forms?\n(पद्म श्री मिनाती मिश्रा भारत की एक शास्त्रीय नर्तकी और अभिनेत्री थीं, उन्हें निम्नलिखित में से किस भारतीय शास्त्रीय नृत्य स्वरूप में निपुणता के लिए ख्याति प्राप्त है?)",
+    "options": [
+      { "label": "A", "text": "Odissi" },
+      { "label": "B", "text": "Kathak" },
+      { "label": "C", "text": "Bharatanatyam" },
+      { "label": "D", "text": "Kathakali" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q45"
+  },
+  {
+    "id": "rrb2022_q20",
+    "chapterRef": "General Awareness",
+    "questionText": "Allah Rakha Qureshi, popularly known by the name Alla Rakha, is an Indian ____________ player.\n(अल्ला रक्खा के नाम से लोकप्रिय अल्लारक्खा कुरैशी, एक भारतीय ____________ वादक हैं।)",
+    "options": [
+      { "label": "A", "text": "Veena" },
+      { "label": "B", "text": "Sitar" },
+      { "label": "C", "text": "Dholak" },
+      { "label": "D", "text": "Tabla" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q47"
+  },
+  {
+    "id": "rrb2022_q21",
+    "chapterRef": "General Awareness",
+    "questionText": "Which ritual folk dance of Puducherry, performed at the Villianur temple, is associated with the Hindu epic Ramayana?\n(पुदुचेरी के विल्लियानूर मंदिर में किया जाने वाला पुदुचेरी का कौन-सा अनुष्ठानिक लोक नृत्य हिंदू महाकाव्य रामायण से संबंधित है?)",
+    "options": [
+      { "label": "A", "text": "Garadi" },
+      { "label": "B", "text": "Dalkhai" },
+      { "label": "C", "text": "Hulivesha" },
+      { "label": "D", "text": "Tippani" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q48"
+  },
+  {
+    "id": "rrb2022_q22",
+    "chapterRef": "Science",
+    "questionText": "In 2021, which satellite was launched by PSLV-C51 for DRDO to enhance India's surveillance capability in the Indian Ocean Region (IOR)?\n(वर्ष 2021 में, डी.आर.डी.ओ. (DRDO) द्वारा हिंद महासागर क्षेत्र (IOR) में भारत की निगरानी क्षमता को बढ़ाने के लिए PSLV-C51 द्वारा किस उपग्रह का प्रक्षेपण किया गया?)",
+    "options": [
+      { "label": "A", "text": "Sindhu Durg satellite" },
+      { "label": "B", "text": "Satish Dhawan satellite" },
+      { "label": "C", "text": "Sindhu Netra satellite" },
+      { "label": "D", "text": "Shri Shakti satellite" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q52"
+  },
+  {
+    "id": "rrb2022_q23",
+    "chapterRef": "General Awareness",
+    "questionText": "As per information available up to December 2021, what is the total number of nuclear power plants/stations in India?\n(दिसंबर 2021 तक प्राप्त जानकारी के अनुसार, भारत में नाभिकीय ऊर्जा संयंत्रों की कुल संख्या कितनी है?)",
+    "options": [
+      { "label": "A", "text": "10" },
+      { "label": "B", "text": "7" },
+      { "label": "C", "text": "6" },
+      { "label": "D", "text": "9" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q53"
+  },
+  {
+    "id": "rrb2022_q24",
+    "chapterRef": "Science",
+    "questionText": "Which of the following has a four-chambered heart?",
+    "options": [
+      { "label": "A", "text": "Frog" },
+      { "label": "B", "text": "Peacock" },
+      { "label": "C", "text": "Fish" },
+      { "label": "D", "text": "Sea horse" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q55"
+  },
+  {
+    "id": "rrb2022_q25",
+    "chapterRef": "Polity",
+    "questionText": "Fundamental Duties were added to the Indian Constitution in the year ____________.\n(मौलिक कर्तव्यों को भारतीय संविधान में वर्ष ____________ में शामिल किया गया था।)",
+    "options": [
+      { "label": "A", "text": "1996" },
+      { "label": "B", "text": "1986" },
+      { "label": "C", "text": "1976" },
+      { "label": "D", "text": "1966" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q56"
+  },
+  {
+    "id": "rrb2022_q26",
+    "chapterRef": "Economics",
+    "questionText": "A consumer's optimal bundle is located at the point of tangency between the budget line and the __________.\n(उपभोक्ता का इष्टतम बंडल, बजट रेखा और __________ के बीच स्पर्शज्यात्व बिंदु पर स्थित होता है।)",
+    "options": [
+      { "label": "A", "text": "monotonicity" },
+      { "label": "B", "text": "income effect" },
+      { "label": "C", "text": "law of demand" },
+      { "label": "D", "text": "indifference curve" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q65"
+  },
+  {
+    "id": "rrb2022_q27",
+    "chapterRef": "General Awareness",
+    "questionText": "The Central Pollution Control Board was established by the government in the year ____.\n(केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना सरकार द्वारा वर्ष ____ में की गई थी।)",
+    "options": [
+      { "label": "A", "text": "1947" },
+      { "label": "B", "text": "1974" },
+      { "label": "C", "text": "1956" },
+      { "label": "D", "text": "1965" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q66"
+  },
+  {
+    "id": "rrb2022_q28",
+    "chapterRef": "Science",
+    "questionText": "Which of the following internet protocols allows us to access data on the World Wide Web?\n(निम्न में से कौन सा इंटरनेट प्रोटोकॉल हमें वर्ल्ड वाइड वेब पर डेटा एक्सेस करने की अनुमति देता है?)",
+    "options": [
+      { "label": "A", "text": "HTTP" },
+      { "label": "B", "text": "FTP" },
+      { "label": "C", "text": "DNS" },
+      { "label": "D", "text": "SNMP" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q67"
+  },
+  {
+    "id": "rrb2022_q29",
+    "chapterRef": "History",
+    "questionText": "Who defeated Mahmud Khilji at Chittorgarh and erected the Vijay Stambh (Tower of Victory)?\n(______ ने चित्तौड़गढ़ में महमूद खिलजी को पराजित किया और विजय स्तंभ स्थापित किया।)",
+    "options": [
+      { "label": "A", "text": "Rana Sangram Singh" },
+      { "label": "B", "text": "Rana Kumbha" },
+      { "label": "C", "text": "Jai Chand Gadhwak" },
+      { "label": "D", "text": "Prithviraj Chauhan" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q68"
+  },
+  {
+    "id": "rrb2022_q30",
+    "chapterRef": "Science",
+    "questionText": "Which of the following symbols is used in MS-Excel to create an absolute address?\n(निम्न में से किस वर्ण का उपयोग एम.एस.-एक्सेल (MS-Excel) में निरपेक्ष एड्रेस (absolute address) बनाने के लिए किया जाता है?)",
+    "options": [
+      { "label": "A", "text": "Ampersand (&)" },
+      { "label": "B", "text": "Dollar ($)" },
+      { "label": "C", "text": "Hash (#)" },
+      { "label": "D", "text": "Percent (%)" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q72"
+  },
+  {
+    "id": "rrb2022_q31",
+    "chapterRef": "General Awareness",
+    "questionText": "The festival of Lhabab Duechen in Sikkim is celebrated to mark the descent of ___________ from heaven to earth.\n(सिक्किम में लहबाब दुचेन (Lhabab Dhuechen) नामक पर्व, ___________ के स्वर्ग से पृथ्वी पर अवतरण के उपलक्ष्य में मनाया जाता है।)",
+    "options": [
+      { "label": "A", "text": "Lord Buddha" },
+      { "label": "B", "text": "Lord Vishnu" },
+      { "label": "C", "text": "Lord Shiva" },
+      { "label": "D", "text": "Lord Mahavira" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q74"
+  },
+  {
+    "id": "rrb2022_q32",
+    "chapterRef": "General Awareness",
+    "questionText": "Which Indian shooter won two Paralympic medals in a single edition of the Paralympics, as of 3 September 2021?\n(3 सितंबर 2021 को किस भारतीय निशानेबाज ने पैरालंपिक के एकल संस्करण में दो पैरालंपिक पदक जीते?)",
+    "options": [
+      { "label": "A", "text": "Singhraj Adhana" },
+      { "label": "B", "text": "Manish Narwal" },
+      { "label": "C", "text": "Naresh Sharma" },
+      { "label": "D", "text": "Avani Lekhara" }
+    ],
+    "correctAnswer": "D",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q76"
+  },
+  {
+    "id": "rrb2022_q33",
+    "chapterRef": "Polity",
+    "questionText": "____ is an order issued by a superior court to a subordinate court, tribunal or public authority to perform its duty when it has failed to do so.\n(____ एक वरिष्ठ (प्रवर) न्यायालय द्वारा एक अधीनस्थ न्यायालय या न्यायाधिकरण या लोक प्राधिकरण को दिया गया हुक्म या आदेश है कि यदि वह अपने कर्तव्य का निर्वहन नहीं कर रहा है, तो करे।)",
+    "options": [
+      { "label": "A", "text": "Certiorari" },
+      { "label": "B", "text": "Habeas Corpus" },
+      { "label": "C", "text": "Mandamus" },
+      { "label": "D", "text": "Quo Warranto" }
+    ],
+    "correctAnswer": "C",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q78"
+  },
+  {
+    "id": "rrb2022_q34",
+    "chapterRef": "General Awareness",
+    "questionText": "Which institution was honoured with the Africa Food Prize 2021 for the Tropical Legumes Project, which improved income and food production in Sub-Saharan Africa?\n(उप-सहारा अफ्रीका में आय और खाद्य उत्पादन में सुधार करने वाले ट्रॉपिकल लेग्यूम्स प्रोजेक्ट के लिए किस संस्थान को अफ्रीका खाद्य पुरस्कार 2021 से सम्मानित किया गया था?)",
+    "options": [
+      { "label": "A", "text": "Indian Institute of Sugarcane Research (IISR)" },
+      { "label": "B", "text": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT)" },
+      { "label": "C", "text": "Central Arid Zone Research Institute (CAZRI)" },
+      { "label": "D", "text": "National Rice Research Institute (NRRI)" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q79"
+  },
+  {
+    "id": "rrb2022_q35",
+    "chapterRef": "General Awareness",
+    "questionText": "Who is among the first Indian officers to be honoured, in February 2021, with the UN Asia Environmental Enforcement Award under the 'Gender Leadership and Impact' category?\n(भारत के वे पहले अधिकारी कौन हैं, जिन्हें जेंडर लीडरशिप एंड इम्पैक्ट (लैंगिक नेतृत्वकर्ता और प्रभाव) श्रेणी के तहत फरवरी 2021 में संयुक्त राष्ट्र एशिया पर्यावरण प्रवर्तन पुरस्कार से सम्मानित किया गया?)",
+    "options": [
+      { "label": "A", "text": "Sasmita Lenka" },
+      { "label": "B", "text": "Birendra Singh Jauhari" },
+      { "label": "C", "text": "Namita Gokhale" },
+      { "label": "D", "text": "Sudarshan Panthi" }
+    ],
+    "correctAnswer": "A",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q95"
+  },
+  {
+    "id": "rrb2022_q36",
+    "chapterRef": "General Awareness",
+    "questionText": "On 12 March __________, the Sahitya Akademi was formally inaugurated by the Government of India.\n(12 मार्च __________ को भारत सरकार द्वारा, साहित्य अकादमी का औपचारिक उद्घाटन किया गया।)",
+    "options": [
+      { "label": "A", "text": "1952" },
+      { "label": "B", "text": "1954" },
+      { "label": "C", "text": "1958" },
+      { "label": "D", "text": "1956" }
+    ],
+    "correctAnswer": "B",
+    "source": "RRB NTPC CBT 1 2022, 09 May 2022 Shift 1, Q97"
+  }
+]

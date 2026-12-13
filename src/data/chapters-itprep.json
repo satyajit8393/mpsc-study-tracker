@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "it_0001",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-1",
+    "title": "Two-pointer technique basics",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0002",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-1/8",
+    "title": "OOP principles recap (encapsulation, inheritance, polymorphism, abstraction)",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_0003",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-2",
+    "title": "Sliding window -- fixed size",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0004",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-2/8",
+    "title": "JVM memory model & garbage collection (G1, ZGC)",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_0005",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-3",
+    "title": "Sliding window -- variable size",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0006",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-3/8",
+    "title": "Collections internals -- hashCode/equals contract, HashMap/ArrayList internals",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_0007",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-4",
+    "title": "Prefix sum techniques",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0008",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-4/8",
+    "title": "Concurrency basics -- threads, synchronized, volatile, Java Memory Model",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_0009",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-5",
+    "title": "String manipulation (reverse/palindrome checks)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000a",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-5/8",
+    "title": "Concurrency advanced -- ExecutorService, CompletableFuture, thread pool sizing",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_000b",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W1-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000c",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-6/8",
+    "title": "Java 8+ features -- streams, lambdas, Optional, functional interfaces",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_000d",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w1_q1",
+    "title": "Tell me about yourself.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_000e",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w1_q2",
+    "title": "Why do you want to leave your current company?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_000f",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-1",
+    "title": "Frequency counting basics",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000g",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-7/8",
+    "title": "Design patterns & SOLID principles (Factory, Strategy, Observer, Builder)",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_000h",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-2",
+    "title": "Group Anagrams-style grouping",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000i",
+    "subject": "Core Java & Concurrency",
+    "book": "IT Interview Prep",
+    "chapterNo": "Core-8/8",
+    "title": "JVM tuning & performance troubleshooting + rapid-fire mock Q&A",
+    "marker": "G",
+    "paperType": "Core Java & Concurrency",
+    "pageCount": null
+  },
+  {
+    "id": "it_000j",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-3",
+    "title": "Subarray sum = K (prefix sum + hashmap)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000k",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-1/8",
+    "title": "Spring Core basics -- IoC, DI, @Component/@Autowired, bean scopes",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000l",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-4",
+    "title": "Longest consecutive sequence",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000m",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-2/8",
+    "title": "Spring Boot basics -- auto-configuration, starters, REST controllers",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000n",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-5",
+    "title": "Two-sum variants with hashmap",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000o",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-3/8",
+    "title": "Spring Data JPA basics -- repositories, entity mapping, basic queries",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000p",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W2-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000q",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-4/8",
+    "title": "Spring Data JPA advanced -- N+1 problem, lazy vs eager fetch, query optimization",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000r",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w2_q1",
+    "title": "Describe a conflict with a teammate and how you resolved it.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_000s",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w2_q2",
+    "title": "Tell me about a time you missed a deadline. Why did it slip and what were the repercussions?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_000t",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-1",
+    "title": "Reverse a linked list (iterative & recursive)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000u",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-5/8",
+    "title": "Spring transactions -- @Transactional, propagation types, isolation levels",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000v",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-2",
+    "title": "Detect cycle (Floyd's algorithm)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000w",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-6/8",
+    "title": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000x",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-3",
+    "title": "Merge two sorted lists",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_000y",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-7/8",
+    "title": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_000z",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-4",
+    "title": "Remove Nth node from end",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0010",
+    "subject": "Spring / Spring Boot / Spring Data",
+    "book": "IT Interview Prep",
+    "chapterNo": "Spring-8/8",
+    "title": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+    "marker": "G",
+    "paperType": "Spring / Spring Boot / Spring Data",
+    "pageCount": null
+  },
+  {
+    "id": "it_0011",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-5",
+    "title": "Reorder list / palindrome check",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0012",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-1/8",
+    "title": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_0013",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W3-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0014",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-2/8",
+    "title": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_0015",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w3_q1",
+    "title": "How do you handle disagreement with your manager's technical decision?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_0016",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w3_q2",
+    "title": "Describe a time you mentored a junior engineer.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_0017",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-1",
+    "title": "Valid parentheses / stack basics",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0018",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-3/8",
+    "title": "API Gateway & service discovery patterns",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_0019",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-2",
+    "title": "Next greater element (monotonic stack)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001a",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-4/8",
+    "title": "Kafka fundamentals -- topics, partitions, consumer groups, offsets",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_001b",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-3",
+    "title": "Binary search basics",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001c",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-5/8",
+    "title": "Resilience patterns -- circuit breaker, retry, bulkhead",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_001d",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-4",
+    "title": "Binary search on rotated sorted array",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001e",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-6/8",
+    "title": "Idempotency & delivery semantics -- exactly-once vs at-least-once",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_001f",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-5",
+    "title": "Min stack / queue using stacks",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001g",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-7/8",
+    "title": "Containerization basics -- Docker images, containers, Dockerfile",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_001h",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W4-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001i",
+    "subject": "Microservices & Messaging",
+    "book": "IT Interview Prep",
+    "chapterNo": "Microservices-8/8",
+    "title": "Kubernetes concepts -- pods, deployments, services + rapid-fire mock Q&A",
+    "marker": "G",
+    "paperType": "Microservices & Messaging",
+    "pageCount": null
+  },
+  {
+    "id": "it_001j",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w4_q1",
+    "title": "How do you prioritize tasks under pressure with multiple deadlines?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_001k",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w4_q2",
+    "title": "Tell me about a production outage you handled.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_001l",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-1",
+    "title": "BST insert/search/delete",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001m",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-1/8",
+    "title": "SQL basics recap -- joins, queries, normalization",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001n",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-2",
+    "title": "Tree traversals -- inorder/preorder/postorder (iterative)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001o",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-2/8",
+    "title": "Indexing fundamentals -- B-tree, composite index, covering index",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001p",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-3",
+    "title": "Level order traversal (BFS)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001q",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-3/8",
+    "title": "Transactions & isolation levels, deadlocks",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001r",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-4",
+    "title": "Height & balanced tree check",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001s",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-4/8",
+    "title": "Locking strategies -- optimistic vs pessimistic",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001t",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-5",
+    "title": "Lowest common ancestor",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001u",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-5/8",
+    "title": "NoSQL basics -- Redis as a cache, key-value patterns",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001v",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W5-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_001w",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-6/8",
+    "title": "MongoDB basics -- document modeling",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_001x",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w5_q1",
+    "title": "Describe a time you had to give difficult feedback to a team member.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_001y",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w5_q2",
+    "title": "How do you handle an underperforming team member?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_001z",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-1",
+    "title": "Graph representation + BFS",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0020",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-7/8",
+    "title": "Scaling databases -- replication, sharding",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_0021",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-2",
+    "title": "DFS + connected components",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0022",
+    "subject": "Databases",
+    "book": "IT Interview Prep",
+    "chapterNo": "Databases-8/8",
+    "title": "Query optimization & execution plans + rapid-fire mock Q&A",
+    "marker": "G",
+    "paperType": "Databases",
+    "pageCount": null
+  },
+  {
+    "id": "it_0023",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-3",
+    "title": "Topological sort (Kahn's / DFS)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0024",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-1/8",
+    "title": "Basics -- client-server model, HTTP, what happens when you hit a URL",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_0025",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-4",
+    "title": "Cycle detection in a graph",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0026",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-2/8",
+    "title": "Scalability -- vertical vs horizontal scaling, load balancers",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_0027",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-5",
+    "title": "Shortest path (Dijkstra basics)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0028",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-3/8",
+    "title": "Caching strategies -- cache-aside, write-through, CDN",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_0029",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W6-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002a",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-4/8",
+    "title": "Database scaling & CAP theorem (applied)",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_002b",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w6_q1",
+    "title": "Tell me about your proudest technical achievement.",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_002c",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w6_q2",
+    "title": "Tell me about a time you failed. What did you learn?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_002d",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-1",
+    "title": "Fibonacci / climbing stairs (1D DP intro)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002e",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-5/8",
+    "title": "Design a URL shortener (full mock design)",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_002f",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-2",
+    "title": "House robber / maximum subarray",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002g",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-6/8",
+    "title": "Design a rate limiter",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_002h",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-3",
+    "title": "0/1 Knapsack",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002i",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-7/8",
+    "title": "Design a notification system / e-commerce order system",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_002j",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-4",
+    "title": "Longest common subsequence",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002k",
+    "subject": "System Design",
+    "book": "IT Interview Prep",
+    "chapterNo": "System-8/8",
+    "title": "Full mock system design round + rapid-fire wrap-up",
+    "marker": "G",
+    "paperType": "System Design",
+    "pageCount": null
+  },
+  {
+    "id": "it_002l",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-5",
+    "title": "Longest increasing subsequence",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002m",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-1/8",
+    "title": "Cloud computing basics -- IaaS/PaaS/SaaS, why cloud, AWS vs Azure overview",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002n",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W7-6",
+    "title": "Mixed timed revision (2 problems)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002o",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-2/8",
+    "title": "AWS core compute -- EC2 basics, auto-scaling, load balancers (ELB)",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002p",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w7_q1",
+    "title": "Why should we hire you over other candidates?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_002q",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w7_q2",
+    "title": "How do you handle ambiguity in requirements?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_002r",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-1",
+    "title": "Full mock #1 (arrays + trees, timed)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002s",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-3/8",
+    "title": "AWS storage & database -- S3, RDS basics, DynamoDB overview",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002t",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-2",
+    "title": "Full mock #2 (DP + graph, timed)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002u",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-4/8",
+    "title": "AWS deployment -- Elastic Beanstalk/ECS basics, IAM roles & security groups",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002v",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-3",
+    "title": "Full mock #3 (linked list + stack, timed)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002w",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-5/8",
+    "title": "Azure core services -- App Service, Azure VMs basics",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002x",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-4",
+    "title": "Weak-spot review (based on earlier weeks)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_002y",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-6/8",
+    "title": "Azure storage & database -- Blob Storage, Azure SQL, Cosmos DB overview",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_002z",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-5",
+    "title": "Final speed round (3 easy problems, timed)",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0030",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-7/8",
+    "title": "CI/CD on cloud -- basic pipeline concepts, environment variables & secrets management",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_0031",
+    "subject": "DSA",
+    "book": "DSA Practice",
+    "chapterNo": "DSA-W8-6",
+    "title": "Full mock interview day (tech + HR), apply to companies",
+    "marker": "G",
+    "paperType": "DSA",
+    "pageCount": null
+  },
+  {
+    "id": "it_0032",
+    "subject": "Cloud Basics (AWS / Azure)",
+    "book": "IT Interview Prep",
+    "chapterNo": "Cloud-8/8",
+    "title": "Cloud deployment mock Q&A + wrap-up (what interviewers ask about cloud exposure)",
+    "marker": "G",
+    "paperType": "Cloud Basics (AWS / Azure)",
+    "pageCount": null
+  },
+  {
+    "id": "it_0033",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w8_q1",
+    "title": "What are your salary expectations?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  },
+  {
+    "id": "it_0034",
+    "subject": "Managerial & Behavioral",
+    "book": "Behavioral Prep",
+    "chapterNo": "beh_w8_q2",
+    "title": "Why do you want to work remotely / fully WFH permanently?",
+    "marker": "G",
+    "paperType": "Behavioral",
+    "pageCount": null
+  }
+]

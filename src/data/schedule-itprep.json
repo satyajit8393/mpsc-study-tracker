@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "itd_1_monday",
+    "date": "2026-12-14",
+    "day": "Monday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: Two-pointer technique basics; Review: OOP principles recap (encapsulation, inheritance, polymorphism, abstraction)",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0001",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-1",
+        "title": "Two-pointer technique basics",
+        "marker": "G"
+      },
+      {
+        "id": "it_0002",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-1/8",
+        "title": "OOP principles recap (encapsulation, inheritance, polymorphism, abstraction)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_tuesday",
+    "date": "2026-12-15",
+    "day": "Tuesday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: Sliding window -- fixed size; Review: JVM memory model & garbage collection (G1, ZGC)",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0003",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-2",
+        "title": "Sliding window -- fixed size",
+        "marker": "G"
+      },
+      {
+        "id": "it_0004",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-2/8",
+        "title": "JVM memory model & garbage collection (G1, ZGC)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_wednesday",
+    "date": "2026-12-16",
+    "day": "Wednesday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: Sliding window -- variable size; Review: Collections internals -- hashCode/equals contract, HashMap/ArrayList internals",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0005",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-3",
+        "title": "Sliding window -- variable size",
+        "marker": "G"
+      },
+      {
+        "id": "it_0006",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-3/8",
+        "title": "Collections internals -- hashCode/equals contract, HashMap/ArrayList internals",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_thursday",
+    "date": "2026-12-17",
+    "day": "Thursday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: Prefix sum techniques; Review: Concurrency basics -- threads, synchronized, volatile, Java Memory Model",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0007",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-4",
+        "title": "Prefix sum techniques",
+        "marker": "G"
+      },
+      {
+        "id": "it_0008",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-4/8",
+        "title": "Concurrency basics -- threads, synchronized, volatile, Java Memory Model",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_friday",
+    "date": "2026-12-18",
+    "day": "Friday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: String manipulation (reverse/palindrome checks); Review: Concurrency advanced -- ExecutorService, CompletableFuture, thread pool sizing",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0009",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-5",
+        "title": "String manipulation (reverse/palindrome checks)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000a",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-5/8",
+        "title": "Concurrency advanced -- ExecutorService, CompletableFuture, thread pool sizing",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_saturday",
+    "date": "2026-12-19",
+    "day": "Saturday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (Arrays & Strings)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: Java 8+ features -- streams, lambdas, Optional, functional interfaces; Behavioral: Tell me about yourself. / Why do you want to leave your current company?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000b",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W1-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000c",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-6/8",
+        "title": "Java 8+ features -- streams, lambdas, Optional, functional interfaces",
+        "marker": "G"
+      },
+      {
+        "id": "it_000d",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w1_q1",
+        "title": "Tell me about yourself.",
+        "marker": "G"
+      },
+      {
+        "id": "it_000e",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w1_q2",
+        "title": "Why do you want to leave your current company?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_1_sun",
+    "date": "2026-12-20",
+    "day": "Sunday",
+    "week": "Week 1",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 1's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_2_monday",
+    "date": "2026-12-21",
+    "day": "Monday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (HashMap / Set)",
+    "task": "DSA: Frequency counting basics; Review: Design patterns & SOLID principles (Factory, Strategy, Observer, Builder)",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000f",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-1",
+        "title": "Frequency counting basics",
+        "marker": "G"
+      },
+      {
+        "id": "it_000g",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-7/8",
+        "title": "Design patterns & SOLID principles (Factory, Strategy, Observer, Builder)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_tuesday",
+    "date": "2026-12-22",
+    "day": "Tuesday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Core Java & Concurrency + DSA (HashMap / Set)",
+    "task": "DSA: Group Anagrams-style grouping; Review: JVM tuning & performance troubleshooting + rapid-fire mock Q&A",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000h",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-2",
+        "title": "Group Anagrams-style grouping",
+        "marker": "G"
+      },
+      {
+        "id": "it_000i",
+        "book": "IT Interview Prep",
+        "chapterNo": "Core-8/8",
+        "title": "JVM tuning & performance troubleshooting + rapid-fire mock Q&A",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_wednesday",
+    "date": "2026-12-23",
+    "day": "Wednesday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (HashMap / Set)",
+    "task": "DSA: Subarray sum = K (prefix sum + hashmap); Review: Spring Core basics -- IoC, DI, @Component/@Autowired, bean scopes",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000j",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-3",
+        "title": "Subarray sum = K (prefix sum + hashmap)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000k",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-1/8",
+        "title": "Spring Core basics -- IoC, DI, @Component/@Autowired, bean scopes",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_thursday",
+    "date": "2026-12-24",
+    "day": "Thursday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (HashMap / Set)",
+    "task": "DSA: Longest consecutive sequence; Review: Spring Boot basics -- auto-configuration, starters, REST controllers",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000l",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-4",
+        "title": "Longest consecutive sequence",
+        "marker": "G"
+      },
+      {
+        "id": "it_000m",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-2/8",
+        "title": "Spring Boot basics -- auto-configuration, starters, REST controllers",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_friday",
+    "date": "2026-12-25",
+    "day": "Friday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (HashMap / Set)",
+    "task": "DSA: Two-sum variants with hashmap; Review: Spring Data JPA basics -- repositories, entity mapping, basic queries",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000n",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-5",
+        "title": "Two-sum variants with hashmap",
+        "marker": "G"
+      },
+      {
+        "id": "it_000o",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-3/8",
+        "title": "Spring Data JPA basics -- repositories, entity mapping, basic queries",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_saturday",
+    "date": "2026-12-26",
+    "day": "Saturday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (HashMap / Set)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: Spring Data JPA advanced -- N+1 problem, lazy vs eager fetch, query optimization; Behavioral: Describe a conflict with a teammate and how you resolved it. / Tell me about a time you missed a deadline. Why did it slip and what were the repercussions?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000p",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W2-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000q",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-4/8",
+        "title": "Spring Data JPA advanced -- N+1 problem, lazy vs eager fetch, query optimization",
+        "marker": "G"
+      },
+      {
+        "id": "it_000r",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w2_q1",
+        "title": "Describe a conflict with a teammate and how you resolved it.",
+        "marker": "G"
+      },
+      {
+        "id": "it_000s",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w2_q2",
+        "title": "Tell me about a time you missed a deadline. Why did it slip and what were the repercussions?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_2_sun",
+    "date": "2026-12-27",
+    "day": "Sunday",
+    "week": "Week 2",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 2's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_3_monday",
+    "date": "2026-12-28",
+    "day": "Monday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (Linked Lists)",
+    "task": "DSA: Reverse a linked list (iterative & recursive); Review: Spring transactions -- @Transactional, propagation types, isolation levels",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000t",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-1",
+        "title": "Reverse a linked list (iterative & recursive)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000u",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-5/8",
+        "title": "Spring transactions -- @Transactional, propagation types, isolation levels",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_tuesday",
+    "date": "2026-12-29",
+    "day": "Tuesday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (Linked Lists)",
+    "task": "DSA: Detect cycle (Floyd's algorithm); Review: Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000v",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-2",
+        "title": "Detect cycle (Floyd's algorithm)",
+        "marker": "G"
+      },
+      {
+        "id": "it_000w",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-6/8",
+        "title": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_wednesday",
+    "date": "2026-12-30",
+    "day": "Wednesday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (Linked Lists)",
+    "task": "DSA: Merge two sorted lists; Review: Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000x",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-3",
+        "title": "Merge two sorted lists",
+        "marker": "G"
+      },
+      {
+        "id": "it_000y",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-7/8",
+        "title": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_thursday",
+    "date": "2026-12-31",
+    "day": "Thursday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Spring / Spring Boot / Spring Data + DSA (Linked Lists)",
+    "task": "DSA: Remove Nth node from end; Review: Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_000z",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-4",
+        "title": "Remove Nth node from end",
+        "marker": "G"
+      },
+      {
+        "id": "it_0010",
+        "book": "IT Interview Prep",
+        "chapterNo": "Spring-8/8",
+        "title": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_friday",
+    "date": "2027-01-01",
+    "day": "Friday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Linked Lists)",
+    "task": "DSA: Reorder list / palindrome check; Review: Microservices fundamentals -- monolith vs microservices, service boundaries",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0011",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-5",
+        "title": "Reorder list / palindrome check",
+        "marker": "G"
+      },
+      {
+        "id": "it_0012",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-1/8",
+        "title": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_saturday",
+    "date": "2027-01-02",
+    "day": "Saturday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Linked Lists)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: Inter-service communication -- REST vs gRPC, sync vs async basics; Behavioral: How do you handle disagreement with your manager's technical decision? / Describe a time you mentored a junior engineer.",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0013",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W3-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_0014",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-2/8",
+        "title": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+        "marker": "G"
+      },
+      {
+        "id": "it_0015",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w3_q1",
+        "title": "How do you handle disagreement with your manager's technical decision?",
+        "marker": "G"
+      },
+      {
+        "id": "it_0016",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w3_q2",
+        "title": "Describe a time you mentored a junior engineer.",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_3_sun",
+    "date": "2027-01-03",
+    "day": "Sunday",
+    "week": "Week 3",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 3's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_4_monday",
+    "date": "2027-01-04",
+    "day": "Monday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Valid parentheses / stack basics; Review: API Gateway & service discovery patterns",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0017",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-1",
+        "title": "Valid parentheses / stack basics",
+        "marker": "G"
+      },
+      {
+        "id": "it_0018",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-3/8",
+        "title": "API Gateway & service discovery patterns",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_tuesday",
+    "date": "2027-01-05",
+    "day": "Tuesday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Next greater element (monotonic stack); Review: Kafka fundamentals -- topics, partitions, consumer groups, offsets",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0019",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-2",
+        "title": "Next greater element (monotonic stack)",
+        "marker": "G"
+      },
+      {
+        "id": "it_001a",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-4/8",
+        "title": "Kafka fundamentals -- topics, partitions, consumer groups, offsets",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_wednesday",
+    "date": "2027-01-06",
+    "day": "Wednesday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Binary search basics; Review: Resilience patterns -- circuit breaker, retry, bulkhead",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001b",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-3",
+        "title": "Binary search basics",
+        "marker": "G"
+      },
+      {
+        "id": "it_001c",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-5/8",
+        "title": "Resilience patterns -- circuit breaker, retry, bulkhead",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_thursday",
+    "date": "2027-01-07",
+    "day": "Thursday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Binary search on rotated sorted array; Review: Idempotency & delivery semantics -- exactly-once vs at-least-once",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001d",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-4",
+        "title": "Binary search on rotated sorted array",
+        "marker": "G"
+      },
+      {
+        "id": "it_001e",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-6/8",
+        "title": "Idempotency & delivery semantics -- exactly-once vs at-least-once",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_friday",
+    "date": "2027-01-08",
+    "day": "Friday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Min stack / queue using stacks; Review: Containerization basics -- Docker images, containers, Dockerfile",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001f",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-5",
+        "title": "Min stack / queue using stacks",
+        "marker": "G"
+      },
+      {
+        "id": "it_001g",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-7/8",
+        "title": "Containerization basics -- Docker images, containers, Dockerfile",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_saturday",
+    "date": "2027-01-09",
+    "day": "Saturday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Microservices & Messaging + DSA (Stack/Queue + Binary Search)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: Kubernetes concepts -- pods, deployments, services + rapid-fire mock Q&A; Behavioral: How do you prioritize tasks under pressure with multiple deadlines? / Tell me about a production outage you handled.",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001h",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W4-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_001i",
+        "book": "IT Interview Prep",
+        "chapterNo": "Microservices-8/8",
+        "title": "Kubernetes concepts -- pods, deployments, services + rapid-fire mock Q&A",
+        "marker": "G"
+      },
+      {
+        "id": "it_001j",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w4_q1",
+        "title": "How do you prioritize tasks under pressure with multiple deadlines?",
+        "marker": "G"
+      },
+      {
+        "id": "it_001k",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w4_q2",
+        "title": "Tell me about a production outage you handled.",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_4_sun",
+    "date": "2027-01-10",
+    "day": "Sunday",
+    "week": "Week 4",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 4's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_5_monday",
+    "date": "2027-01-11",
+    "day": "Monday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: BST insert/search/delete; Review: SQL basics recap -- joins, queries, normalization",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001l",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-1",
+        "title": "BST insert/search/delete",
+        "marker": "G"
+      },
+      {
+        "id": "it_001m",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-1/8",
+        "title": "SQL basics recap -- joins, queries, normalization",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_tuesday",
+    "date": "2027-01-12",
+    "day": "Tuesday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: Tree traversals -- inorder/preorder/postorder (iterative); Review: Indexing fundamentals -- B-tree, composite index, covering index",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001n",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-2",
+        "title": "Tree traversals -- inorder/preorder/postorder (iterative)",
+        "marker": "G"
+      },
+      {
+        "id": "it_001o",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-2/8",
+        "title": "Indexing fundamentals -- B-tree, composite index, covering index",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_wednesday",
+    "date": "2027-01-13",
+    "day": "Wednesday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: Level order traversal (BFS); Review: Transactions & isolation levels, deadlocks",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001p",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-3",
+        "title": "Level order traversal (BFS)",
+        "marker": "G"
+      },
+      {
+        "id": "it_001q",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-3/8",
+        "title": "Transactions & isolation levels, deadlocks",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_thursday",
+    "date": "2027-01-14",
+    "day": "Thursday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: Height & balanced tree check; Review: Locking strategies -- optimistic vs pessimistic",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001r",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-4",
+        "title": "Height & balanced tree check",
+        "marker": "G"
+      },
+      {
+        "id": "it_001s",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-4/8",
+        "title": "Locking strategies -- optimistic vs pessimistic",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_friday",
+    "date": "2027-01-15",
+    "day": "Friday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: Lowest common ancestor; Review: NoSQL basics -- Redis as a cache, key-value patterns",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001t",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-5",
+        "title": "Lowest common ancestor",
+        "marker": "G"
+      },
+      {
+        "id": "it_001u",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-5/8",
+        "title": "NoSQL basics -- Redis as a cache, key-value patterns",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_saturday",
+    "date": "2027-01-16",
+    "day": "Saturday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Trees)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: MongoDB basics -- document modeling; Behavioral: Describe a time you had to give difficult feedback to a team member. / How do you handle an underperforming team member?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001v",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W5-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_001w",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-6/8",
+        "title": "MongoDB basics -- document modeling",
+        "marker": "G"
+      },
+      {
+        "id": "it_001x",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w5_q1",
+        "title": "Describe a time you had to give difficult feedback to a team member.",
+        "marker": "G"
+      },
+      {
+        "id": "it_001y",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w5_q2",
+        "title": "How do you handle an underperforming team member?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_5_sun",
+    "date": "2027-01-17",
+    "day": "Sunday",
+    "week": "Week 5",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 5's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_6_monday",
+    "date": "2027-01-18",
+    "day": "Monday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Graphs)",
+    "task": "DSA: Graph representation + BFS; Review: Scaling databases -- replication, sharding",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_001z",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-1",
+        "title": "Graph representation + BFS",
+        "marker": "G"
+      },
+      {
+        "id": "it_0020",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-7/8",
+        "title": "Scaling databases -- replication, sharding",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_tuesday",
+    "date": "2027-01-19",
+    "day": "Tuesday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Databases + DSA (Graphs)",
+    "task": "DSA: DFS + connected components; Review: Query optimization & execution plans + rapid-fire mock Q&A",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0021",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-2",
+        "title": "DFS + connected components",
+        "marker": "G"
+      },
+      {
+        "id": "it_0022",
+        "book": "IT Interview Prep",
+        "chapterNo": "Databases-8/8",
+        "title": "Query optimization & execution plans + rapid-fire mock Q&A",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_wednesday",
+    "date": "2027-01-20",
+    "day": "Wednesday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Graphs)",
+    "task": "DSA: Topological sort (Kahn's / DFS); Review: Basics -- client-server model, HTTP, what happens when you hit a URL",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0023",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-3",
+        "title": "Topological sort (Kahn's / DFS)",
+        "marker": "G"
+      },
+      {
+        "id": "it_0024",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-1/8",
+        "title": "Basics -- client-server model, HTTP, what happens when you hit a URL",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_thursday",
+    "date": "2027-01-21",
+    "day": "Thursday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Graphs)",
+    "task": "DSA: Cycle detection in a graph; Review: Scalability -- vertical vs horizontal scaling, load balancers",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0025",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-4",
+        "title": "Cycle detection in a graph",
+        "marker": "G"
+      },
+      {
+        "id": "it_0026",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-2/8",
+        "title": "Scalability -- vertical vs horizontal scaling, load balancers",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_friday",
+    "date": "2027-01-22",
+    "day": "Friday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Graphs)",
+    "task": "DSA: Shortest path (Dijkstra basics); Review: Caching strategies -- cache-aside, write-through, CDN",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0027",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-5",
+        "title": "Shortest path (Dijkstra basics)",
+        "marker": "G"
+      },
+      {
+        "id": "it_0028",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-3/8",
+        "title": "Caching strategies -- cache-aside, write-through, CDN",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_saturday",
+    "date": "2027-01-23",
+    "day": "Saturday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Graphs)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: Database scaling & CAP theorem (applied); Behavioral: Tell me about your proudest technical achievement. / Tell me about a time you failed. What did you learn?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0029",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W6-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002a",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-4/8",
+        "title": "Database scaling & CAP theorem (applied)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002b",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w6_q1",
+        "title": "Tell me about your proudest technical achievement.",
+        "marker": "G"
+      },
+      {
+        "id": "it_002c",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w6_q2",
+        "title": "Tell me about a time you failed. What did you learn?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_6_sun",
+    "date": "2027-01-24",
+    "day": "Sunday",
+    "week": "Week 6",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 6's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_7_monday",
+    "date": "2027-01-25",
+    "day": "Monday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Dynamic Programming)",
+    "task": "DSA: Fibonacci / climbing stairs (1D DP intro); Review: Design a URL shortener (full mock design)",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002d",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-1",
+        "title": "Fibonacci / climbing stairs (1D DP intro)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002e",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-5/8",
+        "title": "Design a URL shortener (full mock design)",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_tuesday",
+    "date": "2027-01-26",
+    "day": "Tuesday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Dynamic Programming)",
+    "task": "DSA: House robber / maximum subarray; Review: Design a rate limiter",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002f",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-2",
+        "title": "House robber / maximum subarray",
+        "marker": "G"
+      },
+      {
+        "id": "it_002g",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-6/8",
+        "title": "Design a rate limiter",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_wednesday",
+    "date": "2027-01-27",
+    "day": "Wednesday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Dynamic Programming)",
+    "task": "DSA: 0/1 Knapsack; Review: Design a notification system / e-commerce order system",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002h",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-3",
+        "title": "0/1 Knapsack",
+        "marker": "G"
+      },
+      {
+        "id": "it_002i",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-7/8",
+        "title": "Design a notification system / e-commerce order system",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_thursday",
+    "date": "2027-01-28",
+    "day": "Thursday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "System Design + DSA (Dynamic Programming)",
+    "task": "DSA: Longest common subsequence; Review: Full mock system design round + rapid-fire wrap-up",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002j",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-4",
+        "title": "Longest common subsequence",
+        "marker": "G"
+      },
+      {
+        "id": "it_002k",
+        "book": "IT Interview Prep",
+        "chapterNo": "System-8/8",
+        "title": "Full mock system design round + rapid-fire wrap-up",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_friday",
+    "date": "2027-01-29",
+    "day": "Friday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Dynamic Programming)",
+    "task": "DSA: Longest increasing subsequence; Review: Cloud computing basics -- IaaS/PaaS/SaaS, why cloud, AWS vs Azure overview",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002l",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-5",
+        "title": "Longest increasing subsequence",
+        "marker": "G"
+      },
+      {
+        "id": "it_002m",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-1/8",
+        "title": "Cloud computing basics -- IaaS/PaaS/SaaS, why cloud, AWS vs Azure overview",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_saturday",
+    "date": "2027-01-30",
+    "day": "Saturday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Dynamic Programming)",
+    "task": "DSA: Mixed timed revision (2 problems); Review: AWS core compute -- EC2 basics, auto-scaling, load balancers (ELB); Behavioral: Why should we hire you over other candidates? / How do you handle ambiguity in requirements?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002n",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W7-6",
+        "title": "Mixed timed revision (2 problems)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002o",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-2/8",
+        "title": "AWS core compute -- EC2 basics, auto-scaling, load balancers (ELB)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002p",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w7_q1",
+        "title": "Why should we hire you over other candidates?",
+        "marker": "G"
+      },
+      {
+        "id": "it_002q",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w7_q2",
+        "title": "How do you handle ambiguity in requirements?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_7_sun",
+    "date": "2027-01-31",
+    "day": "Sunday",
+    "week": "Week 7",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 7's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "itd_8_monday",
+    "date": "2027-02-01",
+    "day": "Monday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Full mock #1 (arrays + trees, timed); Review: AWS storage & database -- S3, RDS basics, DynamoDB overview",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002r",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-1",
+        "title": "Full mock #1 (arrays + trees, timed)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002s",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-3/8",
+        "title": "AWS storage & database -- S3, RDS basics, DynamoDB overview",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_tuesday",
+    "date": "2027-02-02",
+    "day": "Tuesday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Full mock #2 (DP + graph, timed); Review: AWS deployment -- Elastic Beanstalk/ECS basics, IAM roles & security groups",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002t",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-2",
+        "title": "Full mock #2 (DP + graph, timed)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002u",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-4/8",
+        "title": "AWS deployment -- Elastic Beanstalk/ECS basics, IAM roles & security groups",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_wednesday",
+    "date": "2027-02-03",
+    "day": "Wednesday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Full mock #3 (linked list + stack, timed); Review: Azure core services -- App Service, Azure VMs basics",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002v",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-3",
+        "title": "Full mock #3 (linked list + stack, timed)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002w",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-5/8",
+        "title": "Azure core services -- App Service, Azure VMs basics",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_thursday",
+    "date": "2027-02-04",
+    "day": "Thursday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Weak-spot review (based on earlier weeks); Review: Azure storage & database -- Blob Storage, Azure SQL, Cosmos DB overview",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002x",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-4",
+        "title": "Weak-spot review (based on earlier weeks)",
+        "marker": "G"
+      },
+      {
+        "id": "it_002y",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-6/8",
+        "title": "Azure storage & database -- Blob Storage, Azure SQL, Cosmos DB overview",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_friday",
+    "date": "2027-02-05",
+    "day": "Friday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Final speed round (3 easy problems, timed); Review: CI/CD on cloud -- basic pipeline concepts, environment variables & secrets management",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_002z",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-5",
+        "title": "Final speed round (3 easy problems, timed)",
+        "marker": "G"
+      },
+      {
+        "id": "it_0030",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-7/8",
+        "title": "CI/CD on cloud -- basic pipeline concepts, environment variables & secrets management",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_saturday",
+    "date": "2027-02-06",
+    "day": "Saturday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Cloud Basics (AWS / Azure) + DSA (Mixed Mock Revision)",
+    "task": "DSA: Full mock interview day (tech + HR), apply to companies; Review: Cloud deployment mock Q&A + wrap-up (what interviewers ask about cloud exposure); Behavioral: What are your salary expectations? / Why do you want to work remotely / fully WFH permanently?",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "it_0031",
+        "book": "DSA Practice",
+        "chapterNo": "DSA-W8-6",
+        "title": "Full mock interview day (tech + HR), apply to companies",
+        "marker": "G"
+      },
+      {
+        "id": "it_0032",
+        "book": "IT Interview Prep",
+        "chapterNo": "Cloud-8/8",
+        "title": "Cloud deployment mock Q&A + wrap-up (what interviewers ask about cloud exposure)",
+        "marker": "G"
+      },
+      {
+        "id": "it_0033",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w8_q1",
+        "title": "What are your salary expectations?",
+        "marker": "G"
+      },
+      {
+        "id": "it_0034",
+        "book": "Behavioral Prep",
+        "chapterNo": "beh_w8_q2",
+        "title": "Why do you want to work remotely / fully WFH permanently?",
+        "marker": "G"
+      }
+    ]
+  },
+  {
+    "id": "itd_8_sun",
+    "date": "2027-02-07",
+    "day": "Sunday",
+    "week": "Week 8",
+    "phase": "IT INTERVIEW PREP -- JAVA BACKEND (7 YOE)",
+    "subject": "Weekly Revision Test",
+    "task": "Sunday Revision: 50 MCQs + 2 coding problems covering Week 8's topics",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  }
+]

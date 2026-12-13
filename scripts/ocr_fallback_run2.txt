@@ -1,0 +1,34 @@
+C:\Users\Satyajit\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+OCR'ing ('Geography', 'Cl.11-IPE') for 1 missing chapter(s)...
+  OCR'd Geography/geography-class11-india-physical-environment.pdf: 72 pages
+OCR'ing ('History', 'Cl.8') for 4 missing chapter(s)...
+  OCR'd History/history-ncert-class-8-social-science-our-past-3.pdf: 105 pages
+OCR'ing ('Maharashtra History & Civics', 'Maharashtra State Board') for 5 missing chapter(s)...
+  OCR'd Maharashtra State Board (Balbharati)/class8-history-civics.pdf: 100 pages
+  OCR'd Maharashtra State Board (Balbharati)/class9-history-political-science.pdf: 108 pages
+  OCR'd Maharashtra State Board (Balbharati)/class10-history-political-science.pdf: 112 pages
+OCR'ing ('Maharashtra Geography', 'Maharashtra State Board') for 2 missing chapter(s)...
+  OCR'd Maharashtra State Board (Balbharati)/class8-geography.pdf: 88 pages
+  OCR'd Maharashtra State Board (Balbharati)/class9-geography.pdf: 116 pages
+  OCR'd Maharashtra State Board (Balbharati)/class10-geography.pdf: 82 pages
+OCR'ing ('Maharashtra Polity / Local Self-Government', 'Maharashtra State Board') for 1 missing chapter(s)...
+  OCR'd Maharashtra State Board (Balbharati)/class8-history-civics.pdf: 100 pages
+  OCR'd Maharashtra State Board (Balbharati)/class9-history-political-science.pdf: 108 pages
+  OCR'd Maharashtra State Board (Balbharati)/class10-history-political-science.pdf: 112 pages
+
+OCR fallback filled in 0 more chapters.
+Still missing (13):
+    ('Geography', 'Cl.11-IPE') - Soils
+    ('History', 'Cl.8') - Tribals, Dikus and the Vision of a Golden Age
+    ('History', 'Cl.8') - When People Rebel - 1857 and After
+    ('History', 'Cl.8') - Weavers, Iron Smelters and Factory Owners
+    ('History', 'Cl.8') - Civilising the Native, Educating the Nation
+    ('Maharashtra History & Civics', 'Maharashtra State Board') - Maratha Administration: Ashtapradhan and Revenue System
+    ('Maharashtra History & Civics', 'Maharashtra State Board') - Peshwa Period and Expansion of Maratha Power
+    ('Maharashtra History & Civics', 'Maharashtra State Board') - British Conquest of Maharashtra (Anglo-Maratha Wars)
+    ('Maharashtra History & Civics', 'Maharashtra State Board') - Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade
+    ('Maharashtra History & Civics', 'Maharashtra State Board') - Freedom Movement in Maharashtra (Lokmanya Tilak and others)
+    ('Maharashtra Geography', 'Maharashtra State Board') - Irrigation Projects and Water Management in Maharashtra
+    ('Maharashtra Geography', 'Maharashtra State Board') - Administrative Divisions: Districts and Divisions of Maharashtra
+    ('Maharashtra Polity / Local Self-Government', 'Maharashtra State Board') - Urban Local Bodies: Municipal Corporations and Municipal Councils

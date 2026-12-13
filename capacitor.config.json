@@ -1,0 +1,9 @@
+{
+  "appId": "com.satyajit.mpscstudytracker",
+  "appName": "MPSC Study Tracker",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "cleartext": true
+  }
+}

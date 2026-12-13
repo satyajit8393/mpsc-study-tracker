@@ -1,0 +1,2192 @@
+[
+  {
+    "subject": "History",
+    "questions": [
+      {
+        "id": "history-q1",
+        "questionText": "Consider the following statements about the Harappan Civilisation:\na. The Great Bath has been found at Mohenjodaro.\nb. The Harappans had a well-planned grid pattern of streets with an elaborate drainage system.\nc. Lothal in Gujarat is known for its dockyard.\nd. The Harappan script has been fully deciphered by historians.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-TIH 1 Ch.1",
+        "options": [
+          {"label": "A", "text": "a, b and c only"},
+          {"label": "B", "text": "a and d only"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a, b, c and d"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "history-q2",
+        "questionText": "Which one of the following statements about Ashoka is not correct?",
+        "chapterRef": "Cl.6 Ch.8",
+        "options": [
+          {"label": "A", "text": "He embraced Buddhism after the Kalinga war"},
+          {"label": "B", "text": "His edicts were inscribed on rocks and pillars"},
+          {"label": "C", "text": "He belonged to the Gupta dynasty"},
+          {"label": "D", "text": "He sent missionaries to Sri Lanka to spread Buddhism"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q3",
+        "questionText": "Consider the following statements regarding the Delhi Sultanate:\na. Qutb-ud-din Aibak founded the Mamluk (Slave) dynasty.\nb. Alauddin Khalji introduced market control reforms.\nc. Muhammad bin Tughlaq shifted his capital from Delhi to Devagiri (Daulatabad).\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.7 Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "c only"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q4",
+        "questionText": "Consider the following statements about the Bhakti-Sufi traditions:\na. Sant Dnyaneshwar wrote a commentary on the Bhagavad Gita known as Dnyaneshwari.\nb. Sufi saints organised themselves into silsilas, each led by a khwaja or pir.\nc. The Varkari sect in Maharashtra is centred around the worship of Vitthal at Pandharpur.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-TIH 2 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a and c only"},
+          {"label": "D", "text": "a, b and c"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "history-q5",
+        "questionText": "Match the following rulers of the Vijayanagara Empire with their contributions:\nList I (Ruler)\nI. Harihara and Bukka\nII. Krishnadeva Raya\nIII. Devaraya II\nList II (Contribution)\n1. Patronised Telugu literature and defeated the Gajapati rulers\n2. Founded the Vijayanagara Empire in 1336\n3. Recruited large numbers of Muslim horsemen into his army\nSelect the correct code:",
+        "chapterRef": "Cl.12-TIH 2 Ch.3",
+        "options": [
+          {"label": "A", "text": "I-2, II-1, III-3"},
+          {"label": "B", "text": "I-1, II-2, III-3"},
+          {"label": "C", "text": "I-3, II-1, III-2"},
+          {"label": "D", "text": "I-2, II-3, III-1"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "history-q6",
+        "questionText": "Consider the following statements about Shivaji Maharaj's administration:\na. The Ashtapradhan was a council of eight ministers.\nb. The Peshwa was the head of the Ashtapradhan and equivalent to a Prime Minister.\nc. Chauth and Sardeshmukhi were revenue demands levied on neighbouring territories.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.2",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q7",
+        "questionText": "Which of the following statements regarding the Peshwa period is/are correct?\na. Balaji Vishwanath was the first Peshwa, appointed in 1713.\nb. The Maratha power expanded rapidly under Baji Rao I and Balaji Baji Rao.\nc. The Third Battle of Panipat (1761) was fought between the Marathas and the Afghan ruler Ahmad Shah Abdali.\nSelect the correct answer:",
+        "chapterRef": "Maharashtra State Board Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q8",
+        "questionText": "Arrange the following Anglo-Maratha Wars in chronological order:\na. Third Anglo-Maratha War\nb. First Anglo-Maratha War\nc. Second Anglo-Maratha War\nSelect the correct sequence:",
+        "chapterRef": "Maharashtra State Board Ch.4",
+        "options": [
+          {"label": "A", "text": "a, b, c"},
+          {"label": "B", "text": "b, c, a"},
+          {"label": "C", "text": "c, b, a"},
+          {"label": "D", "text": "b, a, c"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q9",
+        "questionText": "Consider the following statements about land revenue systems introduced by the British:\na. The Permanent Settlement (1793) fixed land revenue permanently and recognised zamindars as owners of land.\nb. The Ryotwari system settled revenue directly with the individual cultivator.\nc. The Mahalwari system was based on collective responsibility of the village (mahal).\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q10",
+        "questionText": "Which one of the following statements about the Revolt of 1857 is not correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.2",
+        "options": [
+          {"label": "A", "text": "Mangal Pandey's mutiny at Barrackpore is considered an early spark of the revolt"},
+          {"label": "B", "text": "Bahadur Shah Zafar was declared the symbolic leader of the revolt in Delhi"},
+          {"label": "C", "text": "The revolt began with the refusal to use cartridges greased with animal fat"},
+          {"label": "D", "text": "The revolt successfully ended Company rule and led to Dominion status for India"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "history-q11",
+        "questionText": "Consider the following statements about socio-religious reform movements:\na. Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.\nb. The Arya Samaj was founded by Swami Dayananda Saraswati with the slogan 'Back to the Vedas'.\nc. The Satyashodhak Samaj was founded by Jyotiba Phule in Maharashtra.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q12",
+        "questionText": "Consider the following statements about Mahatma Jyotiba Phule and Savitribai Phule:\na. They started one of the first schools for girls in India at Pune in 1848.\nb. Jyotiba Phule wrote the book 'Gulamgiri' highlighting caste oppression.\nc. Savitribai Phule is regarded as India's first woman teacher and headmistress.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q13",
+        "questionText": "Which of the following pairs of social reformer and their contribution is/are correctly matched?\na. Gopal Ganesh Agarkar - founded Deccan Education Society with Tilak\nb. M.G. Ranade - founded the Prarthana Samaj movement in Bombay\nc. Maharshi Karve - worked for widow remarriage and women's education\nSelect the correct answer:",
+        "chapterRef": "Maharashtra State Board Ch.6",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and b only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q14",
+        "questionText": "Consider the following statements about Dr. Babasaheb Ambedkar's contributions:\na. He led the Mahad Satyagraha (1927) to assert the right of Dalits to use public water tanks.\nb. He was the Chairman of the Drafting Committee of the Indian Constitution.\nc. He founded the Independent Labour Party.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q15",
+        "questionText": "Which of the following statements about the Indian National Congress is/are correct?\na. It was founded in 1885 with Womesh Chandra Bonnerjee as its first president.\nb. A.O. Hume, a retired British civil servant, played a key role in its formation.\nc. Its first session was held in Bombay.\nSelect the correct answer:",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q16",
+        "questionText": "Consider the following statements about the Partition of Bengal and the Swadeshi Movement:\na. Bengal was partitioned by Lord Curzon in 1905.\nb. The Swadeshi Movement called for the boycott of British goods and promotion of indigenous industries.\nc. The partition was annulled in 1911.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q17",
+        "questionText": "Consider the following statements about the Non-Cooperation Movement:\na. It was launched in 1920 under the leadership of Mahatma Gandhi.\nb. It was called off after the Chauri Chaura incident of 1922.\nc. It included the boycott of foreign cloth, courts and government schools.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q18",
+        "questionText": "Which one of the following statements about the Civil Disobedience Movement is not correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "It was launched with the Dandi March led by Gandhi in 1930"},
+          {"label": "B", "text": "It began with the breaking of the salt law"},
+          {"label": "C", "text": "It was launched immediately after the Jallianwala Bagh massacre in 1919"},
+          {"label": "D", "text": "The first Round Table Conference was held without Congress participation during this period"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q19",
+        "questionText": "Consider the following statements about the Quit India Movement:\na. It was launched in August 1942 following the failure of the Cripps Mission.\nb. Gandhi gave the call 'Do or Die' at the Gowalia Tank Maidan in Bombay.\nc. Most of the Congress leadership was arrested soon after the movement began.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q20",
+        "questionText": "Consider the following statements about revolutionary activities in the freedom struggle:\na. Bhagat Singh, Rajguru and Sukhdev were hanged in 1931 for the murder of J.P. Saunders.\nb. The Hindustan Socialist Republican Association (HSRA) was formed by revolutionary nationalists.\nc. Chandrashekhar Azad died at Alfred Park, Allahabad, in a gun battle with the police.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q21",
+        "questionText": "Match the following Acts with their key provisions:\nList I (Act)\nI. Indian Councils Act, 1909\nII. Government of India Act, 1919\nIII. Government of India Act, 1935\nList II (Provision)\n1. Introduced separate electorates for Muslims\n2. Introduced dyarchy in the provinces\n3. Provided for provincial autonomy and an All-India Federation (not implemented)\nSelect the correct code:",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.7",
+        "options": [
+          {"label": "A", "text": "I-1, II-2, III-3"},
+          {"label": "B", "text": "I-2, II-1, III-3"},
+          {"label": "C", "text": "I-1, II-3, III-2"},
+          {"label": "D", "text": "I-3, II-2, III-1"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "history-q22",
+        "questionText": "Consider the following statements about the Partition and Independence of India in 1947:\na. India was partitioned into India and Pakistan under the Mountbatten Plan.\nb. The Indian Independence Act, 1947 was passed by the British Parliament.\nc. Lord Mountbatten was the last Viceroy of British India.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Spectrum - A Brief History of Modern India Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q23",
+        "questionText": "Consider the following statements about the Samyukta Maharashtra Movement:\na. It demanded a separate Marathi-speaking state including Bombay.\nb. It was launched in response to the recommendations of the States Reorganisation Commission.\nc. The State of Maharashtra was formed on 1 May 1960.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q24",
+        "questionText": "Which one of the following statements about the formation of Maharashtra is correct?",
+        "chapterRef": "Maharashtra State Board Ch.11",
+        "options": [
+          {"label": "A", "text": "Maharashtra was formed by bifurcating the bilingual Bombay State into Maharashtra and Gujarat"},
+          {"label": "B", "text": "Maharashtra was formed before the States Reorganisation Act, 1956"},
+          {"label": "C", "text": "Mumbai was initially excluded from Maharashtra and merged with Gujarat"},
+          {"label": "D", "text": "Maharashtra was formed through a merger with the princely state of Hyderabad alone"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "history-q25",
+        "questionText": "Consider the following statements about the Cooperative Movement in Maharashtra:\na. Maharashtra was a pioneer in establishing cooperative sugar factories in India.\nb. Vitthalrao Vikhe Patil is associated with establishing the first cooperative sugar factory in the state.\nc. Cooperative credit societies have historically played an important role in rural Maharashtra's agricultural finance.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.12",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q26",
+        "questionText": "Consider the following statements about the framing of the Indian Constitution:\na. The Constituent Assembly was formed as per the Cabinet Mission Plan of 1946.\nb. Dr. Rajendra Prasad was the President of the Constituent Assembly.\nc. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-TIH 3 Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q27",
+        "questionText": "Consider the following statements about Nationalism in Europe:\na. The Treaty of Vienna (1815) was convened after the defeat of Napoleon.\nb. Giuseppe Garibaldi played a key role in the unification of Italy.\nc. Otto von Bismarck led the unification of Germany through a series of wars.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10-ICW 2 Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "history-q28",
+        "questionText": "Which one of the following statements about the Industrial Revolution is not correct?",
+        "chapterRef": "Cl.11-WH Ch.9",
+        "options": [
+          {"label": "A", "text": "It began in Britain in the second half of the eighteenth century"},
+          {"label": "B", "text": "The invention of the steam engine by James Watt was a key development"},
+          {"label": "C", "text": "The textile industry was among the first to be mechanised"},
+          {"label": "D", "text": "It originated first in France before spreading to Britain"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "history-q29",
+        "questionText": "Consider the following statements about the Vijayanagara Empire's capital city:\na. Hampi, on the banks of the river Tungabhadra, was the site of the capital Vijayanagara.\nb. The Virupaksha temple is one of the oldest structures surviving in Hampi.\nc. The city was visited by several foreign travellers including Abdur Razzaq and Domingo Paes.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-TIH 2 Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "history-q30",
+        "questionText": "Consider the following statements about the Mughal Empire under Akbar:\na. Akbar abolished the jizya tax on non-Muslims.\nb. He introduced the Mansabdari system to organise nobility and military.\nc. He founded a new religious order known as Din-i-Ilahi.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.7 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      }
+    ]
+  },
+  {
+    "subject": "Geography",
+    "questions": [
+      {
+        "id": "geography-q1",
+        "questionText": "Consider the following statements about latitudes and longitudes:\na. The Equator divides the Earth into the Northern and Southern Hemispheres.\nb. The Prime Meridian passes through Greenwich, London.\nc. All longitudes are of equal length.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.6 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q2",
+        "questionText": "Which one of the following statements about the motions of the Earth is not correct?",
+        "chapterRef": "Cl.6 Ch.3",
+        "options": [
+          {"label": "A", "text": "Rotation of the Earth on its axis causes day and night"},
+          {"label": "B", "text": "Revolution of the Earth around the Sun causes the seasons"},
+          {"label": "C", "text": "The Earth takes approximately 365.25 days to complete one rotation"},
+          {"label": "D", "text": "The axis of the Earth is tilted at about 23.5 degrees to the vertical"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "geography-q3",
+        "questionText": "Consider the following statements about the physical features of India:\na. The Himalayas are divided into three parallel ranges: Himadri, Himachal and Shiwaliks.\nb. The Northern Plains are formed by the alluvial deposits of the Indus, Ganga and Brahmaputra rivers.\nc. The Peninsular Plateau is one of the oldest landmasses and part of the Gondwana land.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q4",
+        "questionText": "Match the following rivers with the sea/ocean or river they ultimately drain into:\nList I (River)\nI. Narmada\nII. Godavari\nIII. Indus\nList II (Outlet)\n1. Bay of Bengal\n2. Arabian Sea (direct, forming an estuary)\n3. Arabian Sea (via delta into the Sindh coast)\nSelect the correct code:",
+        "chapterRef": "Cl.9 Ch.3",
+        "options": [
+          {"label": "A", "text": "I-2, II-1, III-3"},
+          {"label": "B", "text": "I-1, II-2, III-3"},
+          {"label": "C", "text": "I-3, II-2, III-1"},
+          {"label": "D", "text": "I-2, II-3, III-1"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q5",
+        "questionText": "Consider the following statements about the Indian monsoon:\na. The monsoon is caused by the differential heating of land and sea.\nb. The southwest monsoon enters India through the Kerala coast around the first week of June.\nc. The retreating monsoon causes rainfall in Tamil Nadu through the northeast monsoon.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q6",
+        "questionText": "Which one of the following statements about the physical divisions of Maharashtra is not correct?",
+        "chapterRef": "Maharashtra State Board Ch.1",
+        "options": [
+          {"label": "A", "text": "The Konkan is a narrow coastal plain lying west of the Sahyadri"},
+          {"label": "B", "text": "The Sahyadri (Western Ghats) run roughly parallel to the west coast"},
+          {"label": "C", "text": "The Desh (plateau) region lies to the east of the Sahyadri"},
+          {"label": "D", "text": "Vidarbha lies in the southwestern part of Maharashtra, bordering Goa"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "geography-q7",
+        "questionText": "Consider the following statements about river systems of Maharashtra:\na. The Godavari river originates near Trimbakeshwar in the Sahyadri range.\nb. The Krishna river basin covers parts of southern Maharashtra.\nc. The Tapi river flows from east to west and drains into the Arabian Sea.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q8",
+        "questionText": "Consider the following statements about soils of Maharashtra:\na. Regur or black cotton soil, derived from basalt rock, is well suited to cotton cultivation.\nb. Laterite soils are commonly found in the high-rainfall areas of the Konkan and Sahyadri.\nc. Black soil is found in the plateau region covering districts like Nagpur, Amravati and Nashik.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q9",
+        "questionText": "Which one of the following statements about the interior of the Earth is correct?",
+        "chapterRef": "Cl.11-FP G Ch.3",
+        "options": [
+          {"label": "A", "text": "The crust is the thickest layer of the Earth"},
+          {"label": "B", "text": "The mantle lies between the crust and the core"},
+          {"label": "C", "text": "The inner core is in a liquid state"},
+          {"label": "D", "text": "Seismic waves cannot be used to study the Earth's interior"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q10",
+        "questionText": "Consider the following statements about landforms and their evolution:\na. A delta is formed when a river deposits sediments at its mouth.\nb. A meander is a characteristic feature of a river in its lower/plain course.\nc. Waterfalls are typically associated with the upper course of a river.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-FP G Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q11",
+        "questionText": "Consider the following statements about atmospheric circulation:\na. The equatorial region has low pressure due to high temperatures.\nb. The sub-tropical high-pressure belts are located around 30 degrees North and South.\nc. The trade winds blow from the sub-tropical high-pressure belts towards the equatorial low.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-FP G Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q12",
+        "questionText": "Which one of the following statements about ocean currents is not correct?",
+        "chapterRef": "Cl.11-FP G Ch.14",
+        "options": [
+          {"label": "A", "text": "The Gulf Stream is a warm current in the North Atlantic Ocean"},
+          {"label": "B", "text": "The Labrador Current is a cold current"},
+          {"label": "C", "text": "Ocean currents have no effect on the climate of coastal regions"},
+          {"label": "D", "text": "The Peru (Humboldt) Current is a cold current along the coast of South America"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "geography-q13",
+        "questionText": "Consider the following statements about forest and wildlife resources of India:\na. The Western Ghats and the Himalayas are recognised as biodiversity hotspots.\nb. Reserved forests are permanently committed to forest and allied produce.\nc. Project Tiger was launched in 1973 to protect the tiger population in India.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q14",
+        "questionText": "Consider the following statements about minerals and energy resources of India:\na. Jharkhand, Odisha and Chhattisgarh are major iron ore producing states.\nb. Coal is classified as a non-conventional source of energy.\nc. Mumbai High is an important offshore oil field of India.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q15",
+        "questionText": "Arrange the following types of agriculture in order of the amount of capital investment typically required, from lowest to highest:\na. Intensive commercial farming\nb. Subsistence farming\nc. Plantation agriculture\nSelect the correct sequence:",
+        "chapterRef": "Cl.10 Ch.4",
+        "options": [
+          {"label": "A", "text": "b, a, c"},
+          {"label": "B", "text": "a, b, c"},
+          {"label": "C", "text": "c, b, a"},
+          {"label": "D", "text": "b, c, a"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q16",
+        "questionText": "Consider the following statements about manufacturing industries in India:\na. The Chotanagpur plateau region has emerged as a major hub of iron and steel industry due to availability of raw materials.\nb. The cotton textile industry is concentrated mainly in Maharashtra and Gujarat.\nc. TISCO at Jamshedpur was India's first iron and steel plant in the private sector.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q17",
+        "questionText": "Which one of the following statements about population geography is correct?",
+        "chapterRef": "Cl.12-FH G Ch.2",
+        "options": [
+          {"label": "A", "text": "Population density is defined as the number of people per unit of cultivable land only"},
+          {"label": "B", "text": "Population density is the number of persons living per unit area of land"},
+          {"label": "C", "text": "Sparse population always indicates a poor region"},
+          {"label": "D", "text": "Dense population always indicates a developed region"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q18",
+        "questionText": "Consider the following statements about human settlements:\na. A settlement is classified as rural or urban mainly on the basis of the predominant economic activity of its inhabitants.\nb. Compact settlements have houses clustered closely together.\nc. Dispersed settlements are typically found in hilly and forested areas.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-FH G Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q19",
+        "questionText": "Consider the following statements about irrigation in Maharashtra:\na. The Koyna project is one of the major hydroelectric and irrigation projects in Maharashtra.\nb. Maharashtra has the largest number of large and medium dams among Indian states.\nc. Canal irrigation is the predominant source of irrigation across all districts of Maharashtra.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q20",
+        "questionText": "Which one of the following is not an administrative division (revenue division) of Maharashtra?",
+        "chapterRef": "Maharashtra State Board Ch.8",
+        "options": [
+          {"label": "A", "text": "Konkan"},
+          {"label": "B", "text": "Nashik"},
+          {"label": "C", "text": "Amravati"},
+          {"label": "D", "text": "Telangana"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "geography-q21",
+        "questionText": "Consider the following statements about weathering and erosion:\na. Physical/mechanical weathering involves the breakdown of rocks without change in chemical composition.\nb. Chemical weathering involves decomposition of rocks through processes like oxidation and carbonation.\nc. Exfoliation is a type of chemical weathering caused mainly by temperature changes.\nWhich of the above statements is/are correct?",
+        "chapterRef": "G.C. Leong - Physical & Human Geography Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q22",
+        "questionText": "Which one of the following statements about coastal landforms is not correct?",
+        "chapterRef": "G.C. Leong - Physical & Human Geography Ch.6",
+        "options": [
+          {"label": "A", "text": "A spit is a narrow strip of sand or shingle projecting from the coast into the sea"},
+          {"label": "B", "text": "A lagoon is a shallow water body separated from the sea by a barrier such as a sand bar"},
+          {"label": "C", "text": "A headland is a low-lying depression formed by river deposition"},
+          {"label": "D", "text": "Sea caves and arches are formed by wave erosion on rocky coasts"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "geography-q23",
+        "questionText": "Consider the following statements about world climate types:\na. The equatorial climate is characterised by heavy rainfall throughout the year and no distinct dry season.\nb. The Mediterranean climate has dry, hot summers and mild, wet winters.\nc. The Tundra climate is found at high latitudes with very low temperatures and sparse vegetation.\nWhich of the above statements is/are correct?",
+        "chapterRef": "G.C. Leong - Physical & Human Geography Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q24",
+        "questionText": "Match the following biomes with their characteristic vegetation:\nList I (Biome)\nI. Tropical Rainforest\nII. Savanna\nIII. Taiga\nList II (Vegetation)\n1. Coniferous forests\n2. Tall grasses with scattered trees\n3. Dense multi-layered broadleaf evergreen trees\nSelect the correct code:",
+        "chapterRef": "G.C. Leong - Physical & Human Geography Ch.5",
+        "options": [
+          {"label": "A", "text": "I-3, II-2, III-1"},
+          {"label": "B", "text": "I-1, II-2, III-3"},
+          {"label": "C", "text": "I-2, II-3, III-1"},
+          {"label": "D", "text": "I-3, II-1, III-2"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q25",
+        "questionText": "Consider the following statements about agricultural geography:\na. Shifting cultivation is a form of subsistence farming practised in tropical forest regions.\nb. Mixed farming combines crop cultivation with animal husbandry on the same farm.\nc. Plantation agriculture typically involves monoculture of a single commercial crop.\nWhich of the above statements is/are correct?",
+        "chapterRef": "G.C. Leong - Physical & Human Geography Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q26",
+        "questionText": "Which one of the following statements about the distribution of oceans and continents is correct?",
+        "chapterRef": "Cl.11-FP G Ch.4",
+        "options": [
+          {"label": "A", "text": "The theory of Continental Drift was proposed by Alfred Wegener"},
+          {"label": "B", "text": "Pangaea refers to a single large ocean that once covered the Earth"},
+          {"label": "C", "text": "The Pacific Ocean is smaller in area than the Atlantic Ocean"},
+          {"label": "D", "text": "Plate tectonics theory contradicts the idea of continental movement"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q27",
+        "questionText": "Consider the following statements about India's drainage system:\na. The Himalayan rivers are perennial as they are fed by snowmelt as well as rainfall.\nb. The Peninsular rivers are mostly seasonal, depending largely on rainfall.\nc. The Narmada and Tapi are the only major Peninsular rivers flowing into the Arabian Sea through estuaries.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IPE Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q28",
+        "questionText": "Consider the following statements about natural hazards and disasters:\na. India's National Disaster Management Authority (NDMA) was constituted under the Disaster Management Act, 2005.\nb. Earthquakes are classified as geophysical hazards while floods are classified as hydrological hazards.\nc. The entire Himalayan region falls under seismic zone I, the lowest seismic hazard zone.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IPE Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "geography-q29",
+        "questionText": "Consider the following statements about tourism and heritage sites of Maharashtra:a. The Ajanta and Ellora caves are UNESCO World Heritage Sites located in Maharashtra.\nb. The hill forts built or renovated by Shivaji Maharaj, including Raigad and Shivneri, are important heritage sites of Maharashtra.\nc. Elephanta Island, near Mumbai, is known for its rock-cut cave temples.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.9",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "geography-q30",
+        "questionText": "Which one of the following statements about the composition and structure of the atmosphere is not correct?",
+        "chapterRef": "Cl.11-FP G Ch.8",
+        "options": [
+          {"label": "A", "text": "Nitrogen is the most abundant gas in the atmosphere by volume"},
+          {"label": "B", "text": "The troposphere is the layer closest to the Earth's surface where weather phenomena occur"},
+          {"label": "C", "text": "The ozone layer, which absorbs harmful UV radiation, is located in the stratosphere"},
+          {"label": "D", "text": "Oxygen is more abundant than nitrogen in the Earth's atmosphere"}
+        ],
+        "correctAnswer": "D"
+      }
+    ]
+  },
+  {
+    "subject": "Polity",
+    "questions": [
+      {
+        "id": "polity-q1",
+        "questionText": "Consider the following statements about the making of the Indian Constitution:\na. The Constituent Assembly was set up under the Cabinet Mission Plan of 1946.\nb. Dr. B.R. Ambedkar was the Chairman of the Drafting Committee.\nc. The Constitution of India was borrowed extensively from various countries' constitutions, including the UK, USA, Ireland and Canada.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q2",
+        "questionText": "Which one of the following statements about the Preamble to the Constitution is not correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.1",
+        "options": [
+          {"label": "A", "text": "The words 'Socialist' and 'Secular' were added by the 42nd Amendment Act, 1976"},
+          {"label": "B", "text": "The Preamble declares India to be a Sovereign, Socialist, Secular, Democratic Republic"},
+          {"label": "C", "text": "The Preamble is a part of the Constitution but it is non-justiciable"},
+          {"label": "D", "text": "The Preamble was part of the original Constitution and has never been amended"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "polity-q3",
+        "questionText": "Consider the following statements about Fundamental Rights:\na. The Right to Property is currently a Fundamental Right under Part III of the Constitution.\nb. Article 32 empowers the Supreme Court to issue writs for the enforcement of Fundamental Rights.\nc. Fundamental Rights can be suspended during a National Emergency, except Articles 20 and 21.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q4",
+        "questionText": "Match the following writs with their purpose:\nList I (Writ)\nI. Habeas Corpus\nII. Mandamus\nIII. Quo Warranto\nList II (Purpose)\n1. To command a public authority to perform a duty it has failed to perform\n2. To produce a person who has been detained, before the court\n3. To inquire into the legality of a person's claim to a public office\nSelect the correct code:",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.5",
+        "options": [
+          {"label": "A", "text": "I-2, II-1, III-3"},
+          {"label": "B", "text": "I-1, II-2, III-3"},
+          {"label": "C", "text": "I-3, II-1, III-2"},
+          {"label": "D", "text": "I-2, II-3, III-1"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q5",
+        "questionText": "Consider the following statements about the Directive Principles of State Policy (DPSP):\na. DPSPs are enumerated in Part IV of the Constitution.\nb. DPSPs are non-justiciable, meaning they cannot be enforced by courts.\nc. DPSPs aim to establish a welfare state by promoting social and economic democracy.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q6",
+        "questionText": "Which one of the following statements about Fundamental Duties is not correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.1",
+        "options": [
+          {"label": "A", "text": "Fundamental Duties were added to the Constitution by the 42nd Amendment Act, 1976"},
+          {"label": "B", "text": "They are enumerated in Article 51A of the Constitution"},
+          {"label": "C", "text": "They were part of the original Constitution adopted in 1949"},
+          {"label": "D", "text": "The Swaran Singh Committee recommended the inclusion of Fundamental Duties"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "polity-q7",
+        "questionText": "Consider the following statements about the President of India:\na. The President is elected by an electoral college consisting of elected members of both Houses of Parliament and elected members of State Legislative Assemblies.\nb. The minimum age to be eligible for the office of President is 35 years.\nc. The President can be removed from office only through impeachment.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.8",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a and c only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q8",
+        "questionText": "Consider the following statements about the Parliament of India:\na. The Rajya Sabha is a permanent body and is not subject to dissolution.\nb. One-third of the members of the Rajya Sabha retire every two years.\nc. Money Bills can be introduced only in the Lok Sabha.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q9",
+        "questionText": "Which one of the following statements about the Supreme Court of India is not correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.5",
+        "options": [
+          {"label": "A", "text": "The Supreme Court is the court of original jurisdiction in disputes between the Centre and the States"},
+          {"label": "B", "text": "Judges of the Supreme Court hold office till the age of 65 years"},
+          {"label": "C", "text": "The Supreme Court has no power of judicial review over constitutional amendments"},
+          {"label": "D", "text": "Article 141 makes the law declared by the Supreme Court binding on all courts in India"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "polity-q10",
+        "questionText": "Consider the following statements about Centre-State relations:\na. The Constitution of India establishes a federal system with a unitary bias.\nb. Residuary powers are vested with the States under the Seventh Schedule.\nc. Article 356 provides for the imposition of President's Rule in a State.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.2",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q11",
+        "questionText": "Consider the following statements about Panchayati Raj institutions:\na. The 73rd Constitutional Amendment Act, 1992 gave constitutional status to Panchayati Raj institutions.\nb. The three-tier structure consists of the Gram Panchayat, Panchayat Samiti and Zilla Parishad.\nc. One-third of the total seats in Panchayats are reserved for women.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q12",
+        "questionText": "Consider the following statements about Urban Local Bodies in Maharashtra:\na. Municipal Corporations are established for larger urban areas while Municipal Councils are for smaller towns.\nb. The 74th Constitutional Amendment Act, 1992 provides the constitutional basis for urban local bodies.\nc. The Mayor of a Municipal Corporation in Maharashtra is directly elected by the voters.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Maharashtra State Board Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q13",
+        "questionText": "Which one of the following statements about the State Election Commission is correct?",
+        "chapterRef": "Maharashtra State Board Ch.4",
+        "options": [
+          {"label": "A", "text": "It conducts elections to the Lok Sabha and Rajya Sabha"},
+          {"label": "B", "text": "It conducts elections to Panchayats and Municipalities within the State"},
+          {"label": "C", "text": "It is headed by the Chief Election Commissioner of India"},
+          {"label": "D", "text": "It was established by the Election Commission of India, not by the Constitution"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q14",
+        "questionText": "Consider the following statements about constitutional bodies:\na. The Election Commission of India is a constitutional body responsible for conducting elections.\nb. The Comptroller and Auditor General (CAG) audits the accounts of the Union and State governments.\nc. The Union Public Service Commission (UPSC) conducts examinations for recruitment to All-India and Central Services.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q15",
+        "questionText": "Which one of the following is not a constitutional body?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.10",
+        "options": [
+          {"label": "A", "text": "Election Commission of India"},
+          {"label": "B", "text": "Finance Commission"},
+          {"label": "C", "text": "NITI Aayog"},
+          {"label": "D", "text": "Comptroller and Auditor General of India"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "polity-q16",
+        "questionText": "Consider the following statements about Understanding Secularism:\na. Secularism in India means the state maintains equal distance from all religions.\nb. The Indian state does not support any one religion as the official state religion.\nc. Secularism prohibits the State from intervening in religious practices under any circumstance.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q17",
+        "questionText": "Consider the following statements about the Indian Judiciary:\na. India has an integrated judicial system with the Supreme Court at the apex.\nb. High Courts are established for each state under Article 214.\nc. Judges of the High Court are appointed by the Governor of the respective state.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q18",
+        "questionText": "Which one of the following statements about federalism and power sharing is not correct?",
+        "chapterRef": "Cl.10 Ch.2",
+        "options": [
+          {"label": "A", "text": "In a federal system, power is divided between the central government and regional governments"},
+          {"label": "B", "text": "India adopted a federal system with a three-tier government after the 73rd and 74th amendments"},
+          {"label": "C", "text": "A federal system cannot have more than two levels of government"},
+          {"label": "D", "text": "Belgium is often cited as an example of accommodating linguistic diversity through federalism"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "polity-q19",
+        "questionText": "Consider the following statements about electoral politics in India:\na. India follows the First-Past-The-Post (FPTP) system for Lok Sabha and Assembly elections.\nb. The Election Commission of India is responsible for the conduct of free and fair elections.\nc. The Model Code of Conduct comes into force from the date of announcement of election schedule.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q20",
+        "questionText": "Consider the following statements about political parties in India:\na. India has a multi-party system.\nb. A party must be registered with the Election Commission of India to contest elections.\nc. A party is recognised as a 'National Party' based on certain criteria related to votes and seats won across states.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q21",
+        "questionText": "Match the following institutions with their primary function:\nList I (Institution)\nI. Lok Sabha\nII. Rajya Sabha\nIII. Election Commission\nList II (Function)\n1. Represents the States and Union Territories\n2. Conducts free and fair elections\n3. Directly represents the people and can remove the government through a no-confidence motion\nSelect the correct code:",
+        "chapterRef": "Cl.9 Ch.4",
+        "options": [
+          {"label": "A", "text": "I-3, II-1, III-2"},
+          {"label": "B", "text": "I-1, II-3, III-2"},
+          {"label": "C", "text": "I-2, II-1, III-3"},
+          {"label": "D", "text": "I-3, II-2, III-1"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q22",
+        "questionText": "Consider the following statements about Democratic Rights:\na. The Right to Constitutional Remedies allows citizens to approach courts if their Fundamental Rights are violated.\nb. Rights always come with no corresponding duties or responsibilities.\nc. Fundamental Rights are protected and guaranteed by the Constitution.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q23",
+        "questionText": "Consider the following statements about Non-Constitutional Bodies:\na. NITI Aayog replaced the Planning Commission in 2015.\nb. NITI Aayog is a statutory body established by an Act of Parliament.\nc. The Prime Minister serves as the Chairperson of NITI Aayog.\nWhich of the above statements is/are correct?",
+        "chapterRef": "M. Laxmikanth - Indian Polity Ch.10",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q24",
+        "questionText": "Which one of the following statements about the Maharashtra State Legislature is not correct?",
+        "chapterRef": "Maharashtra State Board Ch.1",
+        "options": [
+          {"label": "A", "text": "Maharashtra has a bicameral legislature comprising the Vidhan Sabha and Vidhan Parishad"},
+          {"label": "B", "text": "The Vidhan Sabha is directly elected by the people of the State"},
+          {"label": "C", "text": "Members of the Vidhan Parishad are directly elected by the general public"},
+          {"label": "D", "text": "The Chief Minister is usually the leader of the majority party or coalition in the Vidhan Sabha"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "polity-q25",
+        "questionText": "Consider the following statements about the Cold War era:\na. The Cold War refers to the rivalry between the USA-led Western bloc and the USSR-led Eastern bloc.\nb. The Non-Aligned Movement (NAM) emerged as a group of nations choosing not to formally align with either bloc.\nc. The Cold War ended with the disintegration of the Soviet Union in 1991.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-CW P Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q26",
+        "questionText": "Consider the following statements about International Organisations:\na. The United Nations was established in 1945 after the Second World War.\nb. The UN Security Council has five permanent members with veto power.\nc. India is one of the permanent members of the UN Security Council.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-CW P Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q27",
+        "questionText": "Which one of the following statements about the Challenges of Nation Building after Independence is correct?",
+        "chapterRef": "Cl.12-PII Ch.1",
+        "options": [
+          {"label": "A", "text": "The integration of princely states into the Indian Union was carried out by Sardar Vallabhbhai Patel"},
+          {"label": "B", "text": "The Partition of India had no impact on the task of nation building"},
+          {"label": "C", "text": "The Constitution was adopted before India became independent"},
+          {"label": "D", "text": "The States Reorganisation took place before the first general elections of 1952"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q28",
+        "questionText": "Consider the following statements about the Era of One-Party Dominance:\na. The Indian National Congress won a majority in the first three general elections after independence.\nb. This period is sometimes referred to as the 'Congress System'.\nc. Opposition parties had no political presence or role during this period.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-PII Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "polity-q29",
+        "questionText": "Consider the following statements about Rights in the Indian Constitution:\na. The Right to Education was made a Fundamental Right through the 86th Constitutional Amendment Act.\nb. Article 21A guarantees free and compulsory education to children between 6 and 14 years.\nc. The Right to Equality prohibits discrimination on grounds of religion, race, caste, sex or place of birth.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-ICW Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "polity-q30",
+        "questionText": "Which one of the following statements about the Executive in India is not correct?",
+        "chapterRef": "Cl.11-ICW Ch.4",
+        "options": [
+          {"label": "A", "text": "The Council of Ministers is collectively responsible to the Lok Sabha"},
+          {"label": "B", "text": "The Prime Minister is appointed by the President"},
+          {"label": "C", "text": "The President of India exercises most executive powers independently without ministerial advice"},
+          {"label": "D", "text": "The real executive authority in India's parliamentary system rests with the Council of Ministers"}
+        ],
+        "correctAnswer": "C"
+      }
+    ]
+  },
+  {
+    "subject": "Economics",
+    "questions": [
+      {
+        "id": "economics-q1",
+        "questionText": "Consider the following statements about the concept of development:\na. Development goals can differ for different people and sections of society.\nb. Per capita income is the sole criterion used by the World Bank to classify countries.\nc. The Human Development Index (HDI) considers income, education and health indicators.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.1",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q2",
+        "questionText": "Consider the following statements about the sectors of the Indian economy:\na. The primary sector includes agriculture, forestry, fishing and mining.\nb. The tertiary sector is also known as the service sector.\nc. In recent decades, the share of the tertiary sector in India's GDP has grown considerably.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q3",
+        "questionText": "Which one of the following statements about money and credit is not correct?",
+        "chapterRef": "Cl.10 Ch.3",
+        "options": [
+          {"label": "A", "text": "Money acts as a medium of exchange, removing the need for a double coincidence of wants"},
+          {"label": "B", "text": "The Reserve Bank of India supervises the functioning of formal sources of credit"},
+          {"label": "C", "text": "Collateral is an asset the borrower owns and uses as a guarantee to a lender until the loan is repaid"},
+          {"label": "D", "text": "Informal sources of credit in India charge lower interest rates than formal sources"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "economics-q4",
+        "questionText": "Consider the following statements about globalisation and the Indian economy:\na. Liberalisation refers to the removal of restrictions imposed by the government on economic activities.\nb. Trade and investment flows between countries have increased rapidly due to globalisation.\nc. The World Trade Organisation (WTO) aims to establish rules for international trade.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q5",
+        "questionText": "Consider the following statements about the Indian economy on the eve of independence:\na. The British colonial policies turned India into a net exporter of manufactured goods.\nb. Agriculture remained the predominant occupation for a large section of the workforce.\nc. India's handicraft industries declined significantly during British rule.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.1",
+        "options": [
+          {"label": "A", "text": "b and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "a and b only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q6",
+        "questionText": "Which one of the following statements about the Indian economy from 1950 to 1990 is not correct?",
+        "chapterRef": "Cl.11-IED Ch.2",
+        "options": [
+          {"label": "A", "text": "India adopted a mixed economy model with both public and private sectors"},
+          {"label": "B", "text": "Five-Year Plans were introduced starting in 1951 under the Planning Commission"},
+          {"label": "C", "text": "The Industrial Policy Resolution of 1956 gave the public sector a strategic role in the economy"},
+          {"label": "D", "text": "India had fully liberalised its economy and removed the licensing system by 1980"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "economics-q7",
+        "questionText": "Consider the following statements about Liberalisation, Privatisation and Globalisation (LPG reforms):\na. The LPG reforms were introduced in India in 1991 amid a balance of payments crisis.\nb. Privatisation involves the transfer of ownership or management of public sector undertakings to private players.\nc. Disinvestment refers to the sale of government equity in public sector enterprises.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q8",
+        "questionText": "Consider the following statements about poverty in India:\na. Poverty line estimation in India is based on a minimum calorie requirement approach, among other criteria.\nb. The incidence of poverty is generally higher in rural areas than urban areas in India, though this gap has narrowed over time.\nc. The NITI Aayog is currently responsible for estimating the poverty line in India.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q9",
+        "questionText": "Which one of the following statements about human capital formation in India is not correct?",
+        "chapterRef": "Cl.11-IED Ch.5",
+        "options": [
+          {"label": "A", "text": "Human capital refers to the stock of skills and productive knowledge embodied in people"},
+          {"label": "B", "text": "Investment in education and health contributes to human capital formation"},
+          {"label": "C", "text": "Human capital formation has no relationship with economic growth"},
+          {"label": "D", "text": "The Sarva Shiksha Abhiyan was launched to promote universal elementary education"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "economics-q10",
+        "questionText": "Consider the following statements about rural development:\na. Rural development includes measures to improve agricultural productivity, diversify livelihoods and provide rural infrastructure.\nb. Institutional credit through cooperative societies and rural banks is important for rural development.\nc. Organic farming has no relevance to sustainable rural development.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q11",
+        "questionText": "Consider the following statements about employment in India:\na. Disguised unemployment is commonly found in the agricultural sector.\nb. The informal sector in India accounts for a large share of total employment.\nc. Underemployment refers to a situation where a person works fewer hours than they wish or are capable of.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.7",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q12",
+        "questionText": "Consider the following statements about infrastructure in India:\na. Infrastructure includes both economic infrastructure like energy and transport, and social infrastructure like education and health.\nb. Energy is classified into commercial and non-commercial sources.\nc. Renewable sources of energy such as solar and wind are categorised as commercial energy sources in India's energy mix statistics.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.8",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q13",
+        "questionText": "Which one of the following statements about environment and sustainable development is not correct?",
+        "chapterRef": "Cl.11-IED Ch.9",
+        "options": [
+          {"label": "A", "text": "Sustainable development means meeting present needs without compromising the ability of future generations to meet their own needs"},
+          {"label": "B", "text": "Renewable resources such as solar energy can be replenished naturally over time"},
+          {"label": "C", "text": "Non-renewable resources such as coal and petroleum can be used without any limit"},
+          {"label": "D", "text": "Afforestation and the use of non-conventional energy sources are strategies for sustainable development"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "economics-q14",
+        "questionText": "Consider the following statements about National Income Accounting:\na. Gross Domestic Product (GDP) measures the market value of all final goods and services produced within a country's domestic territory in a given period.\nb. Gross National Product (GNP) equals GDP plus net factor income from abroad.\nc. Per capita income is obtained by dividing national income by the total population.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-Mac ro Ch.1",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q15",
+        "questionText": "Consider the following statements about Money and Banking:\na. The Reserve Bank of India is the central bank of India and was nationalised in 1949.\nb. The Cash Reserve Ratio (CRR) is the minimum percentage of deposits that banks must keep with the RBI.\nc. The Repo Rate is the rate at which the RBI lends short-term funds to commercial banks.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-Mac ro Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q16",
+        "questionText": "Which one of the following statements about the Government Budget is not correct?",
+        "chapterRef": "Cl.12-Mac ro Ch.4",
+        "options": [
+          {"label": "A", "text": "A fiscal deficit arises when total government expenditure exceeds total revenue excluding borrowings"},
+          {"label": "B", "text": "Revenue expenditure does not create any assets or reduce liabilities of the government"},
+          {"label": "C", "text": "Capital receipts include borrowings and disinvestment proceeds"},
+          {"label": "D", "text": "A balanced budget means that revenue deficit always equals the fiscal deficit"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "economics-q17",
+        "questionText": "Consider the following statements about Open Economy Macroeconomics:\na. The Balance of Payments records all economic transactions between residents of a country and the rest of the world.\nb. The Current Account of the Balance of Payments records trade in goods and services along with income flows.\nc. A depreciation of the domestic currency makes exports cheaper and imports costlier in foreign currency terms.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.12-Mac ro Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q18",
+        "questionText": "Consider the following statements about the Reserve Bank of India and monetary policy:\na. The RBI uses instruments like the Repo Rate, Reverse Repo Rate and CRR to control money supply.\nb. The Monetary Policy Committee (MPC) of the RBI is responsible for fixing the policy repo rate.\nc. The primary objective of monetary policy in India, as per the RBI Act, includes maintaining price stability.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q19",
+        "questionText": "Which one of the following statements about the sectors of the economy and industry is not correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.3",
+        "options": [
+          {"label": "A", "text": "The service sector currently contributes the largest share to India's GDP"},
+          {"label": "B", "text": "The Green Revolution significantly boosted food grain production in India from the mid-1960s"},
+          {"label": "C", "text": "The agriculture sector currently employs a smaller proportion of India's workforce than it did decades ago"},
+          {"label": "D", "text": "The share of agriculture in India's workforce is now lower than its share in GDP"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "economics-q20",
+        "questionText": "Consider the following statements about India's foreign trade and Balance of Payments:\na. India has traditionally run a trade deficit in merchandise goods for several years.\nb. Remittances from Indians working abroad are recorded in the current account of the Balance of Payments.\nc. Foreign Direct Investment (FDI) is recorded under the capital account.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q21",
+        "questionText": "Consider the following statements about Five-Year Plans and NITI Aayog:\na. The Planning Commission was set up in 1950 and prepared India's Five-Year Plans.\nb. NITI Aayog was constituted in 2015 to replace the Planning Commission.\nc. NITI Aayog follows a 'bottom-up' approach involving states more actively in policy formulation compared to the Planning Commission.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q22",
+        "questionText": "Which one of the following statements about the Union Budget and fiscal policy is correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.5",
+        "options": [
+          {"label": "A", "text": "The Union Budget is presented to Parliament under Article 112 of the Constitution as the Annual Financial Statement"},
+          {"label": "B", "text": "Fiscal policy refers only to the RBI's management of money supply"},
+          {"label": "C", "text": "A revenue deficit occurs when capital expenditure exceeds capital receipts"},
+          {"label": "D", "text": "The Finance Commission is responsible for presenting the Union Budget every year"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q23",
+        "questionText": "Consider the following statements about poverty, food security and the Public Distribution System (PDS):\na. The National Food Security Act, 2013 provides for subsidised food grains to a large section of India's population.\nb. Buffer stocks of food grains are maintained by the Food Corporation of India (FCI).\nc. The PDS operates through a network of Fair Price Shops.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Ramesh Singh - Indian Economy Ch.6",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q24",
+        "questionText": "Consider the following statements about food security in India:\na. Buffer stock and the Public Distribution System are the two main components of India's food security policy.\nb. The Antyodaya Anna Yojana targets the poorest of the poor families.\nc. Food security depends on availability, accessibility and affordability of food.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q25",
+        "questionText": "Consider the following statements about people as a resource:\na. Investment in education and health helps convert the population into human capital.\nb. The 'activity rate' in economics refers to the percentage of the population that is economically active.\nc. Underutilisation of the educated workforce is referred to as educated unemployment.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q26",
+        "questionText": "Which one of the following statements about the Maharashtra Economy is not correct?",
+        "chapterRef": "St.Bd Ch.3",
+        "options": [
+          {"label": "A", "text": "The Maharashtra Industrial Development Corporation (MIDC) was established to develop industrial infrastructure in the state"},
+          {"label": "B", "text": "Maharashtra has traditionally been one of the leading industrialised states of India"},
+          {"label": "C", "text": "Mumbai and Pune are among the major industrial and financial centres of Maharashtra"},
+          {"label": "D", "text": "MIDC was established before India's independence in 1947"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "economics-q27",
+        "questionText": "Consider the following statements about cooperative institutions in Maharashtra's economy:\na. Maharashtra has a large network of cooperative sugar factories, particularly in western Maharashtra.\nb. Cooperative credit societies provide institutional credit to farmers at the village level.\nc. The cooperative sector in Maharashtra has had no influence on the state's rural political economy.\nWhich of the above statements is/are correct?",
+        "chapterRef": "St.Bd Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "economics-q28",
+        "questionText": "Consider the following statements about employment schemes in Maharashtra:\na. The Employment Guarantee Scheme (Rojgar Hami Yojana) of Maharashtra was one of the earliest state-level employment guarantee programmes in India.\nb. It later served as a model that influenced the design of the national MGNREGA scheme.\nc. The Mahatma Phule Jan Arogya Yojana is a health insurance scheme for economically weaker sections.\nWhich of the above statements is/are correct?",
+        "chapterRef": "St.Bd Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q29",
+        "questionText": "Consider the following statements about Consumer Rights:\na. The Consumer Protection Act provides a mechanism for redressal of consumer grievances through consumer courts.\nb. The right to safety protects consumers against the marketing of goods that are hazardous to health.\nc. The 'Jago Grahak Jago' campaign was launched to create consumer awareness in India.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "economics-q30",
+        "questionText": "Consider the following statements about the Comparative Development Experience of India and its Neighbours:\na. China initiated market-oriented economic reforms earlier than India, starting in 1978.\nb. Pakistan's economy has historically relied significantly on agriculture and remittances.\nc. All South Asian neighbours of India followed an identical model of economic development after independence.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.11-IED Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      }
+    ]
+  },
+  {
+    "subject": "Science & Environment",
+    "questions": [
+      {
+        "id": "science-q1",
+        "questionText": "Consider the following statements about components of food:\na. Carbohydrates and fats are the primary sources of energy in our diet.\nb. Proteins are often called 'body-building' nutrients.\nc. Vitamin C deficiency leads to the disease rickets.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.6 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q2",
+        "questionText": "Which one of the following statements about separation of substances is not correct?",
+        "chapterRef": "Cl.6 Ch.5",
+        "options": [
+          {"label": "A", "text": "Filtration is used to separate insoluble solids from a liquid"},
+          {"label": "B", "text": "Evaporation is used to separate a dissolved solid from a solution"},
+          {"label": "C", "text": "Winnowing is used to separate heavier and lighter components of a mixture using wind"},
+          {"label": "D", "text": "Sublimation cannot be used to separate a mixture of common salt and ammonium chloride"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "science-q3",
+        "questionText": "Consider the following statements about body movements:\na. The gliding joint found in the neck allows a wide range of rotational movement.\nb. The ball and socket joint, found in the shoulder, allows movement in almost all directions.\nc. The hinge joint, found in the knee, allows movement in one direction only.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.6 Ch.8",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "b and c only"},
+          {"label": "C", "text": "a, b and c"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q4",
+        "questionText": "Consider the following statements about acids, bases and salts:\na. Litmus is a natural dye that turns red in acidic solutions and blue in basic solutions.\nb. A neutral substance has a pH value of 7.\nc. Antacids used to treat acidity in the stomach are generally acidic in nature.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.7 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q5",
+        "questionText": "Which one of the following statements about respiration in organisms is not correct?",
+        "chapterRef": "Cl.7 Ch.10",
+        "options": [
+          {"label": "A", "text": "Aerobic respiration requires oxygen and releases a larger amount of energy"},
+          {"label": "B", "text": "Anaerobic respiration occurs in the absence of oxygen, for example in yeast during fermentation"},
+          {"label": "C", "text": "Glycolysis is a step common to both aerobic and anaerobic respiration"},
+          {"label": "D", "text": "Anaerobic respiration releases more energy per glucose molecule than aerobic respiration"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "science-q6",
+        "questionText": "Consider the following statements about the cell:\na. The cell was first discovered by Robert Hooke in 1665.\nb. The mitochondrion is often called the 'powerhouse of the cell'.\nc. Plant cells, unlike animal cells, possess a cell wall made of cellulose.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.8",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q7",
+        "questionText": "Consider the following statements about stars and the solar system:\na. The Sun is the nearest star to the Earth.\nb. Mercury is the planet closest to the Sun.\nc. A light year is a unit used to measure vast distances in space.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.17",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q8",
+        "questionText": "Which one of the following statements about atoms and molecules is correct?",
+        "chapterRef": "Cl.9 Ch.3",
+        "options": [
+          {"label": "A", "text": "An atom is always capable of independent existence"},
+          {"label": "B", "text": "A molecule of an element can consist of two or more similar atoms"},
+          {"label": "C", "text": "The atomic mass unit is based on the mass of a hydrogen atom"},
+          {"label": "D", "text": "A compound always contains only one type of element"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q9",
+        "questionText": "Consider the following statements about the structure of the atom:\na. Electrons are negatively charged particles revolving around the nucleus.\nb. Protons and neutrons are collectively called nucleons.\nc. The atomic number of an element is equal to the number of neutrons in its nucleus.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q10",
+        "questionText": "Consider the following statements about gravitation:\na. Newton's Universal Law of Gravitation states that every object in the universe attracts every other object.\nb. The force of gravitation between two objects is inversely proportional to the square of the distance between them.\nc. The value of 'g' (acceleration due to gravity) is the same at the poles and at the equator of the Earth.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.10",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q11",
+        "questionText": "Which one of the following statements about life processes is not correct?",
+        "chapterRef": "Cl.10 Ch.6",
+        "options": [
+          {"label": "A", "text": "Photosynthesis occurs in the chloroplasts of plant cells using sunlight, water and carbon dioxide"},
+          {"label": "B", "text": "The human heart is divided into four chambers"},
+          {"label": "C", "text": "Nephrons are the structural and functional units of the human kidney"},
+          {"label": "D", "text": "In human beings, digestion of starch begins in the stomach through the action of pepsin"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "science-q12",
+        "questionText": "Consider the following statements about heredity and evolution:\na. Genes, located on chromosomes, are the units of inheritance.\nb. Charles Darwin proposed the theory of evolution by natural selection.\nc. In human beings, the sex of a child is determined by the chromosome contributed by the mother.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.9",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q13",
+        "questionText": "Consider the following statements about carbon and its compounds:\na. Carbon has the unique property of catenation, forming long chains of carbon atoms.\nb. Diamond and graphite are both allotropes of carbon.\nc. Methane (CH4) is the simplest hydrocarbon.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q14",
+        "questionText": "Match the following with the correct pairing:\nList I (Element/Compound)\nI. Periodic Table\nII. Metals\nIII. Non-metals\nList II (Characteristic)\n1. Generally brittle and poor conductors of heat and electricity\n2. Arranged by Dmitri Mendeleev based on increasing atomic mass (modern version by atomic number)\n3. Generally malleable, ductile and good conductors of electricity\nSelect the correct code:",
+        "chapterRef": "Cl.10 Ch.5",
+        "options": [
+          {"label": "A", "text": "I-2, II-3, III-1"},
+          {"label": "B", "text": "I-1, II-2, III-3"},
+          {"label": "C", "text": "I-3, II-1, III-2"},
+          {"label": "D", "text": "I-2, II-1, III-3"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q15",
+        "questionText": "Which one of the following statements about light - reflection and refraction is not correct?",
+        "chapterRef": "Cl.10 Ch.10",
+        "options": [
+          {"label": "A", "text": "A concave mirror can form both real and virtual images depending on the object's position"},
+          {"label": "B", "text": "A convex lens is also known as a converging lens"},
+          {"label": "C", "text": "The refractive index of a medium is independent of the wavelength of light used"},
+          {"label": "D", "text": "The image formed by a plane mirror is always virtual and of the same size as the object"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "science-q16",
+        "questionText": "Consider the following statements about the human eye and the colourful world:\na. The power of accommodation refers to the eye's ability to adjust its focal length.\nb. Myopia (near-sightedness) can be corrected using a concave lens.\nc. Hypermetropia (far-sightedness) can be corrected using a concave lens.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.11",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q17",
+        "questionText": "Consider the following statements about magnetic effects of electric current:\na. A current-carrying conductor produces a magnetic field around it.\nb. An electric generator converts mechanical energy into electrical energy using electromagnetic induction.\nc. A fuse in an electrical circuit is designed to work on the heating effect of current.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.13",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q18",
+        "questionText": "Consider the following statements about sources of energy:\na. Fossil fuels such as coal, petroleum and natural gas are non-renewable sources of energy.\nb. Hydropower and wind energy are considered renewable sources of energy.\nc. Nuclear energy is produced through the process of nuclear fission or fusion.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.14",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q19",
+        "questionText": "Consider the following statements about ecosystems and food chains:\na. Producers, consumers and decomposers are the three major components of an ecosystem.\nb. Energy flow in an ecosystem is unidirectional, from producers to consumers.\nc. The amount of energy decreases at each successive trophic level of a food chain.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.15",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q20",
+        "questionText": "Consider the following statements about biodiversity and protected areas:\na. India is one of the recognised mega-biodiversity countries of the world.\nb. A biosphere reserve is a protected area that focuses exclusively on tourism development.\nc. Wildlife sanctuaries generally allow certain restricted human activities, unlike national parks.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.1",
+        "options": [
+          {"label": "A", "text": "a and c only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q21",
+        "questionText": "Which one of the following statements about ecology and ecosystems is not correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.2",
+        "options": [
+          {"label": "A", "text": "An ecosystem includes both biotic and abiotic components"},
+          {"label": "B", "text": "Ecological succession is the process of gradual change in the species composition of an area over time"},
+          {"label": "C", "text": "A food web represents interconnected food chains within an ecosystem"},
+          {"label": "D", "text": "Primary productivity refers to the rate of decomposition of dead organic matter"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "science-q22",
+        "questionText": "Consider the following statements about pollution:\na. Eutrophication is caused by excessive nutrient enrichment of water bodies, often due to fertiliser runoff.\nb. The Air (Prevention and Control of Pollution) Act was enacted in India in 1981.\nc. Biochemical Oxygen Demand (BOD) is an indicator of the level of organic pollution in water.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.3",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q23",
+        "questionText": "Consider the following statements about Ramsar Sites and Biosphere Reserves in India:\na. A Ramsar site is a wetland designated to be of international importance under the Ramsar Convention.\nb. India has multiple Ramsar sites spread across different states.\nc. The Sundarbans is both a Biosphere Reserve and a UNESCO World Heritage Site.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.4",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q24",
+        "questionText": "Consider the following statements about climate change and international conventions:\na. The United Nations Framework Convention on Climate Change (UNFCCC) was adopted at the Rio Earth Summit in 1992.\nb. The Kyoto Protocol set binding emission reduction targets for developed countries.\nc. The Paris Agreement (2015) aims to limit global temperature rise well below 2 degrees Celsius above pre-industrial levels.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q25",
+        "questionText": "Consider the following statements about microorganisms:\na. Bacteria, fungi, protozoa and some algae are examples of microorganisms.\nb. Lactobacillus bacteria are used in the formation of curd from milk.\nc. All microorganisms are harmful to human beings.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.2",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q26",
+        "questionText": "Consider the following statements about coal and petroleum:\na. Coal and petroleum are examples of fossil fuels formed from the remains of living organisms over millions of years.\nb. The process of refining crude petroleum to separate its various useful fractions is called fractional distillation.\nc. Coal and petroleum are inexhaustible natural resources.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.8 Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q27",
+        "questionText": "Which one of the following statements about force and pressure is not correct?",
+        "chapterRef": "Cl.8 Ch.11",
+        "options": [
+          {"label": "A", "text": "Pressure is defined as force acting per unit area"},
+          {"label": "B", "text": "A sharp knife cuts more effectively than a blunt one because it has a smaller area, exerting greater pressure"},
+          {"label": "C", "text": "Friction is a force that opposes relative motion between two surfaces in contact"},
+          {"label": "D", "text": "Atmospheric pressure has no role in the functioning of a drinking straw"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "science-q28",
+        "questionText": "Consider the following statements about natural resources and their conservation:\na. The 3R principle of waste management stands for Reduce, Reuse and Recycle.\nb. Over-exploitation of natural resources can lead to their depletion and degradation.\nc. Afforestation refers to the process of converting forest land into agricultural land.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.9 Ch.14",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "science-q29",
+        "questionText": "Consider the following statements about renewable energy and sustainability:\na. Solar photovoltaic cells convert sunlight directly into electricity.\nb. Biogas is produced through the anaerobic decomposition of organic waste.\nc. India has set targets for expanding its installed renewable energy capacity, including solar and wind power.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Shankar IAS - Environment Ch.5",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "science-q30",
+        "questionText": "Consider the following statements about management of natural resources:\na. The 'Chipko Movement' was a grassroots environmental movement against deforestation.\nb. Rainwater harvesting is a technique used to conserve and recharge groundwater.\nc. Sustainable management of resources involves considering the needs of both present and future generations.\nWhich of the above statements is/are correct?",
+        "chapterRef": "Cl.10 Ch.16",
+        "options": [
+          {"label": "A", "text": "a and b only"},
+          {"label": "B", "text": "a, b and c"},
+          {"label": "C", "text": "b and c only"},
+          {"label": "D", "text": "a only"}
+        ],
+        "correctAnswer": "B"
+      }
+    ]
+  },
+  {
+    "subject": "Maths/CSAT",
+    "questions": [
+      {
+        "id": "maths-q1",
+        "questionText": "If a : b = 3 : 4 and b : c = 5 : 6, find a : b : c.",
+        "chapterRef": "CSAT Ch.4",
+        "options": [
+          {"label": "A", "text": "15 : 20 : 24"},
+          {"label": "B", "text": "3 : 5 : 6"},
+          {"label": "C", "text": "12 : 16 : 20"},
+          {"label": "D", "text": "15 : 24 : 20"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q2",
+        "questionText": "Find the simple interest on a principal of Rs. 8,000 at a rate of 5% per annum for 3 years.",
+        "chapterRef": "CSAT Ch.5",
+        "options": [
+          {"label": "A", "text": "Rs. 800"},
+          {"label": "B", "text": "Rs. 1,000"},
+          {"label": "C", "text": "Rs. 1,200"},
+          {"label": "D", "text": "Rs. 1,400"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q3",
+        "questionText": "Find the compound interest on Rs. 10,000 at 10% per annum for 2 years, compounded annually.",
+        "chapterRef": "CSAT Ch.5",
+        "options": [
+          {"label": "A", "text": "Rs. 2,000"},
+          {"label": "B", "text": "Rs. 2,100"},
+          {"label": "C", "text": "Rs. 1,210"},
+          {"label": "D", "text": "Rs. 1,000"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q4",
+        "questionText": "A number is first increased by 20% and then the resulting number is decreased by 20%. What is the net percentage change in the original number?",
+        "chapterRef": "CSAT Ch.6",
+        "options": [
+          {"label": "A", "text": "No change"},
+          {"label": "B", "text": "4% decrease"},
+          {"label": "C", "text": "4% increase"},
+          {"label": "D", "text": "20% decrease"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q5",
+        "questionText": "A shopkeeper buys an article for Rs. 500 and sells it for Rs. 600. Find his profit percentage.",
+        "chapterRef": "CSAT Ch.6",
+        "options": [
+          {"label": "A", "text": "10%"},
+          {"label": "B", "text": "16.67%"},
+          {"label": "C", "text": "20%"},
+          {"label": "D", "text": "25%"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q6",
+        "questionText": "In how many different ways can the letters of the word 'MATHS' (all letters distinct) be arranged?",
+        "chapterRef": "CSAT Ch.7",
+        "options": [
+          {"label": "A", "text": "60"},
+          {"label": "B", "text": "100"},
+          {"label": "C", "text": "120"},
+          {"label": "D", "text": "24"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q7",
+        "questionText": "In how many ways can a committee of 3 persons be selected from a group of 7 persons?",
+        "chapterRef": "CSAT Ch.7",
+        "options": [
+          {"label": "A", "text": "21"},
+          {"label": "B", "text": "35"},
+          {"label": "C", "text": "42"},
+          {"label": "D", "text": "28"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q8",
+        "questionText": "Two dice are thrown together. What is the probability that the sum of the numbers obtained is 7?",
+        "chapterRef": "CSAT Ch.8",
+        "options": [
+          {"label": "A", "text": "1/6"},
+          {"label": "B", "text": "1/12"},
+          {"label": "C", "text": "1/36"},
+          {"label": "D", "text": "1/9"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q9",
+        "questionText": "The average (mean) of 5 numbers is 20. What is the sum of these 5 numbers?",
+        "chapterRef": "CSAT Ch.9",
+        "options": [
+          {"label": "A", "text": "80"},
+          {"label": "B", "text": "100"},
+          {"label": "C", "text": "120"},
+          {"label": "D", "text": "25"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q10",
+        "questionText": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+        "chapterRef": "CSAT Ch.10",
+        "options": [
+          {"label": "A", "text": "36"},
+          {"label": "B", "text": "40"},
+          {"label": "C", "text": "42"},
+          {"label": "D", "text": "48"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q11",
+        "questionText": "In the number 7,45,312 (Indian number system), what is the place value of the digit 4?",
+        "chapterRef": "Cl.6 Ch.1",
+        "options": [
+          {"label": "A", "text": "4"},
+          {"label": "B", "text": "400"},
+          {"label": "C", "text": "4,000"},
+          {"label": "D", "text": "40,000"}
+        ],
+        "correctAnswer": "D"
+      },
+      {
+        "id": "maths-q12",
+        "questionText": "Which of the following is the smallest whole number?",
+        "chapterRef": "Cl.6 Ch.2",
+        "options": [
+          {"label": "A", "text": "1"},
+          {"label": "B", "text": "0"},
+          {"label": "C", "text": "-1"},
+          {"label": "D", "text": "There is no smallest whole number"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q13",
+        "questionText": "What is the Lowest Common Multiple (LCM) of 12 and 18?",
+        "chapterRef": "Cl.6 Ch.3",
+        "options": [
+          {"label": "A", "text": "6"},
+          {"label": "B", "text": "24"},
+          {"label": "C", "text": "36"},
+          {"label": "D", "text": "72"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q14",
+        "questionText": "When two straight lines intersect each other at a point, how many pairs of vertically opposite angles are formed?",
+        "chapterRef": "Cl.6 Ch.4",
+        "options": [
+          {"label": "A", "text": "1"},
+          {"label": "B", "text": "2"},
+          {"label": "C", "text": "3"},
+          {"label": "D", "text": "4"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q15",
+        "questionText": "What is the sum of the interior angles of a pentagon (a five-sided polygon)?",
+        "chapterRef": "Cl.6 Ch.5",
+        "options": [
+          {"label": "A", "text": "360 degrees"},
+          {"label": "B", "text": "450 degrees"},
+          {"label": "C", "text": "540 degrees"},
+          {"label": "D", "text": "720 degrees"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q16",
+        "questionText": "Simplify: (-8) + (+5) - (-3)",
+        "chapterRef": "Cl.6 Ch.6",
+        "options": [
+          {"label": "A", "text": "0"},
+          {"label": "B", "text": "-6"},
+          {"label": "C", "text": "6"},
+          {"label": "D", "text": "-16"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q17",
+        "questionText": "Simplify: 3/4 + 2/3",
+        "chapterRef": "Cl.6 Ch.7",
+        "options": [
+          {"label": "A", "text": "5/7"},
+          {"label": "B", "text": "17/12"},
+          {"label": "C", "text": "1"},
+          {"label": "D", "text": "6/12"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q18",
+        "questionText": "What is the value of 12.5 × 0.4?",
+        "chapterRef": "Cl.6 Ch.8",
+        "options": [
+          {"label": "A", "text": "0.5"},
+          {"label": "B", "text": "5"},
+          {"label": "C", "text": "50"},
+          {"label": "D", "text": "500"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q19",
+        "questionText": "Find the median of the following set of numbers: 3, 7, 9, 5, 8.",
+        "chapterRef": "Cl.6 Ch.9",
+        "options": [
+          {"label": "A", "text": "5"},
+          {"label": "B", "text": "7"},
+          {"label": "C", "text": "8"},
+          {"label": "D", "text": "6.4"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q20",
+        "questionText": "Find the area of a rectangle with length 12 cm and breadth 5 cm.",
+        "chapterRef": "Cl.6 Ch.10",
+        "options": [
+          {"label": "A", "text": "34 sq. cm"},
+          {"label": "B", "text": "17 sq. cm"},
+          {"label": "C", "text": "60 sq. cm"},
+          {"label": "D", "text": "120 sq. cm"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q21",
+        "questionText": "Solve for x: 3x + 5 = 20.",
+        "chapterRef": "Cl.6 Ch.11",
+        "options": [
+          {"label": "A", "text": "x = 3"},
+          {"label": "B", "text": "x = 5"},
+          {"label": "C", "text": "x = 15"},
+          {"label": "D", "text": "x = 25/3"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q22",
+        "questionText": "If 5 workers can build a wall in 12 days, how many days will 10 workers (working at the same rate) take to build the same wall?",
+        "chapterRef": "Cl.6 Ch.12",
+        "options": [
+          {"label": "A", "text": "3 days"},
+          {"label": "B", "text": "6 days"},
+          {"label": "C", "text": "24 days"},
+          {"label": "D", "text": "20 days"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q23",
+        "questionText": "How many lines of symmetry does a regular hexagon have?",
+        "chapterRef": "Cl.6 Ch.13",
+        "options": [
+          {"label": "A", "text": "3"},
+          {"label": "B", "text": "4"},
+          {"label": "C", "text": "6"},
+          {"label": "D", "text": "12"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q24",
+        "questionText": "Simplify: -7/8 + 3/8",
+        "chapterRef": "Cl.7 Ch.9",
+        "options": [
+          {"label": "A", "text": "-1/2"},
+          {"label": "B", "text": "1/2"},
+          {"label": "C", "text": "-4/8"},
+          {"label": "D", "text": "-10/8"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q25",
+        "questionText": "Two angles are called complementary angles if their sum is equal to:",
+        "chapterRef": "Cl.7 Ch.5",
+        "options": [
+          {"label": "A", "text": "90 degrees"},
+          {"label": "B", "text": "180 degrees"},
+          {"label": "C", "text": "360 degrees"},
+          {"label": "D", "text": "45 degrees"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q26",
+        "questionText": "According to the triangle inequality property, the sum of the lengths of any two sides of a triangle must be:",
+        "chapterRef": "Cl.7 Ch.6",
+        "options": [
+          {"label": "A", "text": "Equal to the third side"},
+          {"label": "B", "text": "Less than the third side"},
+          {"label": "C", "text": "Greater than the third side"},
+          {"label": "D", "text": "Less than or equal to the third side"}
+        ],
+        "correctAnswer": "C"
+      },
+      {
+        "id": "maths-q27",
+        "questionText": "Which congruence criterion for triangles uses two sides and the included angle between them?",
+        "chapterRef": "Cl.7 Ch.7",
+        "options": [
+          {"label": "A", "text": "SSS (Side-Side-Side)"},
+          {"label": "B", "text": "SAS (Side-Angle-Side)"},
+          {"label": "C", "text": "ASA (Angle-Side-Angle)"},
+          {"label": "D", "text": "RHS (Right angle-Hypotenuse-Side)"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q28",
+        "questionText": "A shopkeeper marks an item at Rs. 500 and offers a discount of 10%. What is the selling price of the item?",
+        "chapterRef": "Cl.8 Ch.8",
+        "options": [
+          {"label": "A", "text": "Rs. 450"},
+          {"label": "B", "text": "Rs. 480"},
+          {"label": "C", "text": "Rs. 490"},
+          {"label": "D", "text": "Rs. 550"}
+        ],
+        "correctAnswer": "A"
+      },
+      {
+        "id": "maths-q29",
+        "questionText": "What is the value of the square root of 225?",
+        "chapterRef": "Cl.8 Ch.6",
+        "options": [
+          {"label": "A", "text": "12"},
+          {"label": "B", "text": "15"},
+          {"label": "C", "text": "25"},
+          {"label": "D", "text": "45"}
+        ],
+        "correctAnswer": "B"
+      },
+      {
+        "id": "maths-q30",
+        "questionText": "Simplify: 2^3 x 2^4",
+        "chapterRef": "Cl.8 Ch.12",
+        "options": [
+          {"label": "A", "text": "2^7 = 128"},
+          {"label": "B", "text": "2^12 = 4096"},
+          {"label": "C", "text": "4^7"},
+          {"label": "D", "text": "2^1 = 2"}
+        ],
+        "correctAnswer": "A"
+      }
+    ]
+  }
+]

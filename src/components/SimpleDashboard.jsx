@@ -1,0 +1,267 @@
+import React, { useMemo } from 'react'
+import { usePersistentState, localDateISO } from '../store.js'
+import PacingProjection, { computeProjection, fmtDate } from './PacingProjection.jsx'
+
+// B.Ed CET / Group C has no NCERT-vs-reference-book split -- one bucket
+// covering every scheduled topic, same expected/actual pacing math as 2027.
+const SINGLE_BUCKET = [{ label: 'All Topics', test: () => true }]
+
+function todayISO() {
+  return localDateISO()
+}
+
+function computeStreak(schedule, dayDone) {
+  const byDate = {}
+  for (const row of schedule) {
+    if (!byDate[row.date]) byDate[row.date] = []
+    byDate[row.date].push(row.id)
+  }
+  let streak = 0
+  let cursor = new Date()
+  for (let i = 0; i < 400; i++) {
+    const iso = localDateISO(cursor)
+    const ids = byDate[iso]
+    if (!ids) { cursor.setDate(cursor.getDate() - 1); continue }
+    const anyDone = ids.some((id) => dayDone[id])
+    if (!anyDone) break
+    streak++
+    cursor.setDate(cursor.getDate() - 1)
+  }
+  return streak
+}
+
+// A lighter-weight sibling of Dashboard.jsx for exam sections that don't have
+// the Rajyaseva-specific NCERT-vs-reference-book pacing split (B.Ed CET /
+// Group C is a flat topic-wise syllabus, not graded textbooks) -- same
+// stats/today's-agenda/progress-by-subject layout, no Pacing Projection.
+export default function SimpleDashboard({ schedule, progress, setProgress, chapters, storagePrefix, title }) {
+  const today = todayISO()
+
+  const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_dashboard_marker_sel`, { G: true, O: true, S: false })
+  const toggleMarker = (m) => setMarkerSel((prev) => ({ ...prev, [m]: !prev[m] }))
+
+  const scheduledChapterIds = useMemo(() => {
+    const ids = new Set()
+    for (const row of schedule) {
+      for (const ref of row.chapterRefs || []) ids.add(ref.id)
+    }
+    return ids
+  }, [schedule])
+
+  const bySubject = useMemo(() => {
+    const map = {}
+    for (const c of chapters) {
+      if (!scheduledChapterIds.has(c.id)) continue
+      if (!map[c.subject]) map[c.subject] = []
+      map[c.subject].push(c)
+    }
+    return map
+  }, [chapters, scheduledChapterIds])
+
+  const filteredChapters = useMemo(
+    () => chapters.filter((c) => !c.marker || markerSel[c.marker]),
+    [chapters, markerSel]
+  )
+  const totalChapters = filteredChapters.length
+  const readChapters = filteredChapters.filter((c) => progress.chapterRead[c.id]).length
+
+  const totalDays = schedule.length
+  const doneDays = schedule.filter((r) => progress.dayDone[r.id]).length
+
+  const streak = useMemo(() => computeStreak(schedule, progress.dayDone), [schedule, progress.dayDone])
+
+  const todaysAgenda = schedule.filter((r) => r.date === today)
+  const dateRange = schedule.length
+    ? [schedule[0].date, schedule[schedule.length - 1].date]
+    : null
+  const inRange = dateRange && today >= dateRange[0] && today <= dateRange[1]
+
+  const markerLabel = (m) => (m === 'G' ? 'Green (must-read)' : m === 'O' ? 'Orange (if time permits)' : 'Skip')
+
+  const timeline = useMemo(
+    () => computeProjection(schedule, progress, markerSel, chapters, SINGLE_BUCKET),
+    [schedule, progress, markerSel, chapters]
+  )
+
+  return (
+    <div>
+      <div className="card">
+        <h2>{title}</h2>
+        <div className="toolbar">
+          {['G', 'O', 'S'].map((m) => (
+            <button
+              key={m}
+              type="button"
+              className={markerSel[m] ? '' : 'secondary'}
+              onClick={() => toggleMarker(m)}
+              title={markerLabel(m)}
+            >
+              {markerLabel(m)}
+            </button>
+          ))}
+          {(!markerSel.G || !markerSel.O || markerSel.S) && (
+            <button type="button" className="secondary" onClick={() => setMarkerSel({ G: true, O: true, S: false })}>
+              Clear Filters
+            </button>
+          )}
+        </div>
+      </div>
+
+      <div className="grid-stats">
+        <div className="stat-box">
+          <div className="num">{readChapters}/{totalChapters}</div>
+          <div className="label">Topics read overall</div>
+        </div>
+        <div className="stat-box">
+          <div className="num">{doneDays}/{totalDays}</div>
+          <div className="label">Scheduled days completed</div>
+        </div>
+        <div className="stat-box">
+          <div className="num">{streak}</div>
+          <div className="label">Current day streak</div>
+        </div>
+      </div>
+
+      <div className="card">
+        <h2>Today's Agenda — {today}</h2>
+        {!inRange && (
+          <p className="empty-hint">
+            Today's date falls outside this plan's date range
+            {dateRange ? ` (${dateRange[0]} to ${dateRange[1]})` : ''}.
+          </p>
+        )}
+        {inRange && todaysAgenda.length === 0 && (
+          <p className="empty-hint">No scheduled task found for today in this plan.</p>
+        )}
+        {todaysAgenda.map((r) => {
+          const refs = r.chapterRefs || []
+          const filteredRefs = refs.filter((ref) => !ref.marker || markerSel[ref.marker])
+          const hasChapters = refs.length > 0
+          const allRead = hasChapters && refs.every((ref) => progress.chapterRead[ref.id])
+          const toggleDay = () => {
+            if (hasChapters) {
+              setProgress((prev) => {
+                const next = { ...prev.chapterRead }
+                for (const ref of refs) next[ref.id] = !allRead
+                return { ...prev, chapterRead: next }
+              })
+            } else {
+              setProgress((prev) => ({
+                ...prev,
+                dayDone: { ...prev.dayDone, [r.id]: !prev.dayDone[r.id] },
+              }))
+            }
+          }
+          return (
+            <div className="day-row" key={r.id}>
+              <input type="checkbox" checked={hasChapters ? allRead : !!progress.dayDone[r.id]} onChange={toggleDay} />
+              <div className="task">
+                <strong>{r.subject}</strong>
+                {hasChapters ? (
+                  <div className="chapter-sublist">
+                    {filteredRefs.length === 0 && (
+                      <div className="empty-hint">No topics match the current priority filter.</div>
+                    )}
+                    {filteredRefs.map((ref) => (
+                      <label key={ref.id} className="chapter-sub-row">
+                        <input
+                          type="checkbox"
+                          checked={!!progress.chapterRead[ref.id]}
+                          onChange={() =>
+                            setProgress((prev) => ({
+                              ...prev,
+                              chapterRead: { ...prev.chapterRead, [ref.id]: !prev.chapterRead[ref.id] },
+                            }))
+                          }
+                        />
+                        <span>
+                          {ref.book ? `${ref.book} ` : ''}{ref.title}
+                          {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
+                        </span>
+                      </label>
+                    ))}
+                  </div>
+                ) : (
+                  <> — {r.task}</>
+                )}
+              </div>
+            </div>
+          )
+        })}
+      </div>
+
+      <div className="card">
+        <h2>Progress by Subject</h2>
+        {Object.entries(bySubject).map(([subject, fullList]) => {
+          const list = fullList.filter((c) => !c.marker || markerSel[c.marker])
+          if (list.length === 0) return null
+          const read = list.filter((c) => progress.chapterRead[c.id]).length
+          const pct = Math.round((read / list.length) * 100)
+          const green = list.filter((c) => c.marker === 'G').length
+          const orange = list.filter((c) => c.marker === 'O').length
+          const skip = list.filter((c) => c.marker === 'S').length
+          return (
+            <div key={subject} style={{ marginBottom: 12 }}>
+              <div className="subject-row">
+                <span>
+                  {subject}{' '}
+                  <span className="badge badge-G">{green}G</span>
+                  <span className="badge badge-O">{orange}O</span>
+                  <span className="badge badge-S">{skip}S</span>
+                </span>
+                <span>{read}/{list.length} ({pct}%)</span>
+              </div>
+              <div className="progress-bar-track">
+                <div className="progress-bar-fill" style={{ width: `${pct}%` }} />
+              </div>
+            </div>
+          )
+        })}
+      </div>
+
+      <PacingProjection schedule={schedule} progress={progress} markerSel={markerSel} chapters={chapters} buckets={SINGLE_BUCKET} />
+
+      <div className="card">
+        <h2>Expected vs. Current Timeline</h2>
+        {!timeline && <p className="empty-hint">No schedule data for this plan.</p>}
+        {timeline && (
+          <table className="timeline-table">
+            <thead>
+              <tr>
+                <th>Target</th>
+                <th>Expected Completion</th>
+                <th>Current Projected Completion</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {timeline.map((r) => {
+                const label = r.label
+                if (r.status === 'none') return null
+                const expected = r.originalDeadline ? fmtDate(r.originalDeadline) : 'n/a'
+                let current = '—'
+                let status = 'Not enough data yet'
+                let statusClass = ''
+                if (r.status === 'ok') {
+                  current = fmtDate(r.projectedDeadline)
+                  const delta = Math.round((r.originalDeadline - r.projectedDeadline) / 86400000)
+                  if (delta > 0) { status = `${delta} day${delta === 1 ? '' : 's'} ahead`; statusClass = 'delta-ahead' }
+                  else if (delta < 0) { status = `${-delta} day${delta === -1 ? '' : 's'} behind`; statusClass = 'delta-behind' }
+                  else { status = 'On schedule' }
+                }
+                return (
+                  <tr key={label}>
+                    <td>{label} ({r.completed}/{r.total})</td>
+                    <td>{expected}</td>
+                    <td>{current}</td>
+                    <td className={statusClass}>{status}</td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </table>
+        )}
+      </div>
+    </div>
+  )
+}

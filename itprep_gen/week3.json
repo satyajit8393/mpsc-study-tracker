@@ -1,0 +1,1246 @@
+{
+  "weekId": "it_week3",
+  "weekLabel": "Week 3",
+  "startDate": "2026-12-28",
+  "endDate": "2027-01-02",
+  "revisionDate": "2027-01-03",
+  "chaptersCovered": [
+    "Reverse a linked list (iterative & recursive)",
+    "Detect cycle (Floyd's algorithm)",
+    "Merge two sorted lists",
+    "Remove Nth node from end",
+    "Reorder list / palindrome check",
+    "Spring transactions -- @Transactional, propagation types, isolation levels",
+    "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+    "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+    "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+    "Microservices fundamentals -- monolith vs microservices, service boundaries",
+    "Inter-service communication -- REST vs gRPC, sync vs async basics"
+  ],
+  "questions": [
+    {
+      "id": "it_w3_q1",
+      "questionText": "When reversing a singly linked list iteratively, which three pointers are typically maintained during traversal?",
+      "chapterRef": "Reverse a linked list (iterative & recursive)",
+      "options": [
+        {
+          "label": "A",
+          "text": "prev, curr, next"
+        },
+        {
+          "label": "B",
+          "text": "head, tail, mid"
+        },
+        {
+          "label": "C",
+          "text": "fast, slow, prev"
+        },
+        {
+          "label": "D",
+          "text": "left, right, pivot"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q2",
+      "questionText": "What is the time and space complexity of the iterative approach to reverse a linked list of n nodes?",
+      "chapterRef": "Reverse a linked list (iterative & recursive)",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n) time, O(n) space"
+        },
+        {
+          "label": "B",
+          "text": "O(n) time, O(1) space"
+        },
+        {
+          "label": "C",
+          "text": "O(n^2) time, O(1) space"
+        },
+        {
+          "label": "D",
+          "text": "O(log n) time, O(1) space"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "it_w3_q3",
+      "questionText": "In a recursive linked list reversal, what is the main risk with very long lists (e.g. 100,000+ nodes)?",
+      "chapterRef": "Reverse a linked list (iterative & recursive)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Integer overflow in node values"
+        },
+        {
+          "label": "B",
+          "text": "Stack overflow due to deep recursion"
+        },
+        {
+          "label": "C",
+          "text": "Infinite loop due to missing base case"
+        },
+        {
+          "label": "D",
+          "text": "Heap corruption from pointer reuse"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "it_w3_q4",
+      "questionText": "In the recursive reversal function `ListNode reverse(ListNode head)`, what is the correct base case?",
+      "chapterRef": "Reverse a linked list (iterative & recursive)",
+      "options": [
+        {
+          "label": "A",
+          "text": "if (head == null) return null;"
+        },
+        {
+          "label": "B",
+          "text": "if (head == null || head.next == null) return head;"
+        },
+        {
+          "label": "C",
+          "text": "if (head.next == null) return null;"
+        },
+        {
+          "label": "D",
+          "text": "if (head.val == 0) return head;"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "it_w3_q5",
+      "questionText": "Which algorithm is the standard O(1) extra-space technique for detecting a cycle in a linked list?",
+      "chapterRef": "Detect cycle (Floyd's algorithm)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Floyd's tortoise and hare algorithm"
+        },
+        {
+          "label": "B",
+          "text": "Dijkstra's algorithm"
+        },
+        {
+          "label": "C",
+          "text": "Kruskal's algorithm"
+        },
+        {
+          "label": "D",
+          "text": "Union-Find with path compression"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q6",
+      "questionText": "In Floyd's cycle detection, the slow pointer moves one step and the fast pointer moves how many steps per iteration?",
+      "chapterRef": "Detect cycle (Floyd's algorithm)",
+      "options": [
+        {
+          "label": "A",
+          "text": "One step"
+        },
+        {
+          "label": "B",
+          "text": "Two steps"
+        },
+        {
+          "label": "C",
+          "text": "Three steps"
+        },
+        {
+          "label": "D",
+          "text": "A variable number of steps based on node value"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "it_w3_q7",
+      "questionText": "If a linked list has no cycle, what happens to the fast pointer in Floyd's algorithm?",
+      "chapterRef": "Detect cycle (Floyd's algorithm)",
+      "options": [
+        {
+          "label": "A",
+          "text": "It eventually reaches null, terminating the loop"
+        },
+        {
+          "label": "B",
+          "text": "It enters an infinite loop"
+        },
+        {
+          "label": "C",
+          "text": "It throws a NullPointerException always"
+        },
+        {
+          "label": "D",
+          "text": "It becomes equal to the slow pointer immediately"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q8",
+      "questionText": "Once Floyd's algorithm detects that slow and fast pointers meet inside a cycle, how do you find the cycle's starting node?",
+      "chapterRef": "Detect cycle (Floyd's algorithm)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Reset slow to head, move both one step at a time until they meet again"
+        },
+        {
+          "label": "B",
+          "text": "The meeting point is always the start of the cycle"
+        },
+        {
+          "label": "C",
+          "text": "Restart fast from head and keep it moving two steps"
+        },
+        {
+          "label": "D",
+          "text": "Count total nodes and divide by two"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q9",
+      "questionText": "When merging two sorted linked lists into one sorted list, what is the typical time complexity for lists of size m and n?",
+      "chapterRef": "Merge two sorted lists",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(m + n)"
+        },
+        {
+          "label": "B",
+          "text": "O(m * n)"
+        },
+        {
+          "label": "C",
+          "text": "O(log(m + n))"
+        },
+        {
+          "label": "D",
+          "text": "O((m + n)^2)"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q10",
+      "questionText": "What technique simplifies merging two sorted lists by avoiding special-casing the first node of the result?",
+      "chapterRef": "Merge two sorted lists",
+      "options": [
+        {
+          "label": "A",
+          "text": "Using a dummy/sentinel head node"
+        },
+        {
+          "label": "B",
+          "text": "Sorting both lists again after merging"
+        },
+        {
+          "label": "C",
+          "text": "Converting both lists to arrays first"
+        },
+        {
+          "label": "D",
+          "text": "Using recursion only, never iteration"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q11",
+      "questionText": "When one of the two sorted lists is exhausted while merging, what should happen?",
+      "chapterRef": "Merge two sorted lists",
+      "options": [
+        {
+          "label": "A",
+          "text": "Append the remainder of the other list as-is"
+        },
+        {
+          "label": "B",
+          "text": "Discard the remaining nodes"
+        },
+        {
+          "label": "C",
+          "text": "Reverse the remaining list before appending"
+        },
+        {
+          "label": "D",
+          "text": "Throw an exception"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q12",
+      "questionText": "What is the extra space complexity of an iterative merge of two sorted linked lists (not counting the output list itself)?",
+      "chapterRef": "Merge two sorted lists",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)"
+        },
+        {
+          "label": "B",
+          "text": "O(1)"
+        },
+        {
+          "label": "C",
+          "text": "O(log n)"
+        },
+        {
+          "label": "D",
+          "text": "O(n^2)"
+        }
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "it_w3_q13",
+      "questionText": "What is the most common one-pass technique to remove the Nth node from the end of a linked list?",
+      "chapterRef": "Remove Nth node from end",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two pointers with the first advanced N steps ahead, then move both together"
+        },
+        {
+          "label": "B",
+          "text": "Reverse the list, remove the Nth node from the front, reverse again"
+        },
+        {
+          "label": "C",
+          "text": "Binary search on node positions"
+        },
+        {
+          "label": "D",
+          "text": "Recursively delete the head until N reaches zero"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q14",
+      "questionText": "Why is a dummy node placed before the head commonly used when removing the Nth node from the end?",
+      "chapterRef": "Remove Nth node from end",
+      "options": [
+        {
+          "label": "A",
+          "text": "It simplifies handling the edge case where the head itself must be removed"
+        },
+        {
+          "label": "B",
+          "text": "It speeds up traversal to O(log n)"
+        },
+        {
+          "label": "C",
+          "text": "It is required by the Java language"
+        },
+        {
+          "label": "D",
+          "text": "It prevents the list from being circular"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q15",
+      "questionText": "Using the two-pointer technique, if the list has L nodes and you must remove the Nth from the end, how many steps should the fast pointer move ahead of the slow pointer before they move together?",
+      "chapterRef": "Remove Nth node from end",
+      "options": [
+        {
+          "label": "A",
+          "text": "N steps"
+        },
+        {
+          "label": "B",
+          "text": "N-1 steps"
+        },
+        {
+          "label": "C",
+          "text": "L-N steps"
+        },
+        {
+          "label": "D",
+          "text": "L steps"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q16",
+      "questionText": "What is the time complexity of the two-pointer approach to remove the Nth node from the end of a list of length L?",
+      "chapterRef": "Remove Nth node from end",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(L)"
+        },
+        {
+          "label": "B",
+          "text": "O(L^2)"
+        },
+        {
+          "label": "C",
+          "text": "O(N)"
+        },
+        {
+          "label": "D",
+          "text": "O(log L)"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q17",
+      "questionText": "To reorder a list L0->L1->...->Ln-1->Ln into L0->Ln->L1->Ln-1->..., which three steps are typically combined?",
+      "chapterRef": "Reorder list / palindrome check",
+      "options": [
+        {
+          "label": "A",
+          "text": "Find the middle, reverse the second half, merge the two halves alternately"
+        },
+        {
+          "label": "B",
+          "text": "Sort the list, then split into two halves"
+        },
+        {
+          "label": "C",
+          "text": "Convert to an array, shuffle, convert back"
+        },
+        {
+          "label": "D",
+          "text": "Reverse the whole list once"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q18",
+      "questionText": "What is an efficient O(n) time, O(1) extra space approach to check if a linked list is a palindrome?",
+      "chapterRef": "Reorder list / palindrome check",
+      "options": [
+        {
+          "label": "A",
+          "text": "Find the middle with slow/fast pointers, reverse the second half, then compare halves"
+        },
+        {
+          "label": "B",
+          "text": "Copy the list into an array and sort it"
+        },
+        {
+          "label": "C",
+          "text": "Use recursion with O(n) extra stack space only"
+        },
+        {
+          "label": "D",
+          "text": "Compare the head and tail values only"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q19",
+      "questionText": "Which pointer technique is commonly used to find the middle node of a linked list in one pass?",
+      "chapterRef": "Reorder list / palindrome check",
+      "options": [
+        {
+          "label": "A",
+          "text": "Slow and fast pointers (slow moves 1 step, fast moves 2 steps)"
+        },
+        {
+          "label": "B",
+          "text": "Binary search on the list"
+        },
+        {
+          "label": "C",
+          "text": "Hashing each node's address"
+        },
+        {
+          "label": "D",
+          "text": "Counting nodes with recursion only"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q20",
+      "questionText": "In the palindrome-check approach that reverses the second half of the list, what should ideally be done after the comparison, for good practice?",
+      "chapterRef": "Reorder list / palindrome check",
+      "options": [
+        {
+          "label": "A",
+          "text": "Restore the list to its original order by reversing the second half back"
+        },
+        {
+          "label": "B",
+          "text": "Delete the second half entirely"
+        },
+        {
+          "label": "C",
+          "text": "Leave the list in whatever state it ends up in"
+        },
+        {
+          "label": "D",
+          "text": "Convert the list into a circular list"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q21",
+      "questionText": "When reordering a list in place (L0,Ln,L1,Ln-1,...), what is the overall time complexity?",
+      "chapterRef": "Reorder list / palindrome check",
+      "options": [
+        {
+          "label": "A",
+          "text": "O(n)"
+        },
+        {
+          "label": "B",
+          "text": "O(n log n)"
+        },
+        {
+          "label": "C",
+          "text": "O(n^2)"
+        },
+        {
+          "label": "D",
+          "text": "O(1)"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q22",
+      "questionText": "By default, if an unchecked exception propagates out of a method annotated with plain `@Transactional`, what happens to the transaction?",
+      "chapterRef": "Spring transactions -- @Transactional, propagation types, isolation levels",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is rolled back"
+        },
+        {
+          "label": "B",
+          "text": "It is committed anyway"
+        },
+        {
+          "label": "C",
+          "text": "Nothing happens; the transaction stays open"
+        },
+        {
+          "label": "D",
+          "text": "It is committed only if the exception is caught first"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q23",
+      "questionText": "What does `@Transactional(propagation = Propagation.REQUIRES_NEW)` do when called from within an existing transaction?",
+      "chapterRef": "Spring transactions -- @Transactional, propagation types, isolation levels",
+      "options": [
+        {
+          "label": "A",
+          "text": "Suspends the current transaction and starts a brand new, independent transaction"
+        },
+        {
+          "label": "B",
+          "text": "Joins the existing transaction"
+        },
+        {
+          "label": "C",
+          "text": "Throws an exception because nested transactions are not allowed"
+        },
+        {
+          "label": "D",
+          "text": "Runs without any transaction at all"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q24",
+      "questionText": "Which propagation type causes Spring to throw an exception if no existing transaction is present?",
+      "chapterRef": "Spring transactions -- @Transactional, propagation types, isolation levels",
+      "options": [
+        {
+          "label": "A",
+          "text": "MANDATORY"
+        },
+        {
+          "label": "B",
+          "text": "REQUIRED"
+        },
+        {
+          "label": "C",
+          "text": "SUPPORTS"
+        },
+        {
+          "label": "D",
+          "text": "NOT_SUPPORTED"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q25",
+      "questionText": "Which isolation level prevents both dirty reads and non-repeatable reads but still allows phantom reads?",
+      "chapterRef": "Spring transactions -- @Transactional, propagation types, isolation levels",
+      "options": [
+        {
+          "label": "A",
+          "text": "READ_UNCOMMITTED"
+        },
+        {
+          "label": "B",
+          "text": "READ_COMMITTED"
+        },
+        {
+          "label": "C",
+          "text": "REPEATABLE_READ"
+        },
+        {
+          "label": "D",
+          "text": "SERIALIZABLE"
+        }
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "it_w3_q26",
+      "questionText": "Why does calling a `@Transactional` method from another method within the same class (self-invocation) typically fail to start a new transaction?",
+      "chapterRef": "Spring transactions -- @Transactional, propagation types, isolation levels",
+      "options": [
+        {
+          "label": "A",
+          "text": "Spring's default proxy-based AOP does not intercept internal self-invocation calls"
+        },
+        {
+          "label": "B",
+          "text": "Java forbids calling annotated methods from the same class"
+        },
+        {
+          "label": "C",
+          "text": "The transaction manager caches all intra-class calls"
+        },
+        {
+          "label": "D",
+          "text": "It only fails when using JPA, not JDBC"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q27",
+      "questionText": "Which Spring Security component is primarily responsible for validating a JWT and populating the SecurityContext on each incoming request?",
+      "chapterRef": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+      "options": [
+        {
+          "label": "A",
+          "text": "A custom JWT authentication filter in the security filter chain"
+        },
+        {
+          "label": "B",
+          "text": "The DispatcherServlet"
+        },
+        {
+          "label": "C",
+          "text": "The @RestController annotation"
+        },
+        {
+          "label": "D",
+          "text": "The ObjectMapper"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q28",
+      "questionText": "In the OAuth2 Authorization Code flow, what does the client exchange the authorization code for?",
+      "chapterRef": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+      "options": [
+        {
+          "label": "A",
+          "text": "An access token (and often a refresh token)"
+        },
+        {
+          "label": "B",
+          "text": "A new client secret"
+        },
+        {
+          "label": "C",
+          "text": "The resource owner's password"
+        },
+        {
+          "label": "D",
+          "text": "A session cookie only"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q29",
+      "questionText": "Why are stateless REST APIs typically secured with JWTs rather than server-side HTTP sessions?",
+      "chapterRef": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+      "options": [
+        {
+          "label": "A",
+          "text": "JWTs carry claims in the token itself, avoiding server-side session storage and easing horizontal scaling"
+        },
+        {
+          "label": "B",
+          "text": "JWTs are encrypted by default and sessions are not"
+        },
+        {
+          "label": "C",
+          "text": "Sessions cannot be used over HTTPS"
+        },
+        {
+          "label": "D",
+          "text": "JWTs never expire, unlike sessions"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q30",
+      "questionText": "In Spring Security, which class is commonly extended/configured to disable CSRF protection and define authorization rules for stateless REST APIs using a SecurityFilterChain bean?",
+      "chapterRef": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+      "options": [
+        {
+          "label": "A",
+          "text": "HttpSecurity configuration (via a SecurityFilterChain bean)"
+        },
+        {
+          "label": "B",
+          "text": "RestTemplate"
+        },
+        {
+          "label": "C",
+          "text": "EntityManager"
+        },
+        {
+          "label": "D",
+          "text": "ApplicationContext"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q31",
+      "questionText": "What is a key structural difference between a JWT and an opaque OAuth2 access token?",
+      "chapterRef": "Spring Security -- JWT/OAuth2 basics, securing REST APIs",
+      "options": [
+        {
+          "label": "A",
+          "text": "A JWT is self-contained and can be decoded/verified locally; an opaque token requires introspection against the auth server"
+        },
+        {
+          "label": "B",
+          "text": "An opaque token is always longer than a JWT"
+        },
+        {
+          "label": "C",
+          "text": "A JWT cannot contain expiration information"
+        },
+        {
+          "label": "D",
+          "text": "There is no difference; both are the same format"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q32",
+      "questionText": "Which Spring Boot Actuator endpoint exposes application health status by default?",
+      "chapterRef": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+      "options": [
+        {
+          "label": "A",
+          "text": "/actuator/health"
+        },
+        {
+          "label": "B",
+          "text": "/actuator/beans"
+        },
+        {
+          "label": "C",
+          "text": "/actuator/env"
+        },
+        {
+          "label": "D",
+          "text": "/actuator/mappings"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q33",
+      "questionText": "In a Spring MVC test using MockMvc, which annotation is typically used alongside @AutoConfigureMockMvc to load a web-layer-focused test slice for a controller?",
+      "chapterRef": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+      "options": [
+        {
+          "label": "A",
+          "text": "@WebMvcTest"
+        },
+        {
+          "label": "B",
+          "text": "@DataJpaTest"
+        },
+        {
+          "label": "C",
+          "text": "@SpringBootApplication"
+        },
+        {
+          "label": "D",
+          "text": "@Configuration"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q34",
+      "questionText": "Which Spring Boot property file naming convention is used to define settings specific to a 'prod' profile?",
+      "chapterRef": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+      "options": [
+        {
+          "label": "A",
+          "text": "application-prod.properties (or .yml)"
+        },
+        {
+          "label": "B",
+          "text": "prod-application.properties"
+        },
+        {
+          "label": "C",
+          "text": "application.prod.config"
+        },
+        {
+          "label": "D",
+          "text": "profile-prod.properties"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q35",
+      "questionText": "What is the purpose of the `@MockBean` annotation in a Spring Boot test?",
+      "chapterRef": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+      "options": [
+        {
+          "label": "A",
+          "text": "It replaces a bean in the application context with a Mockito mock for the test"
+        },
+        {
+          "label": "B",
+          "text": "It permanently disables a bean in production"
+        },
+        {
+          "label": "C",
+          "text": "It creates a real database connection"
+        },
+        {
+          "label": "D",
+          "text": "It is used only for REST client testing"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q36",
+      "questionText": "How do you activate the 'dev' Spring profile when starting a Spring Boot application via command line?",
+      "chapterRef": "Spring Boot Actuator, testing (MockMvc/JUnit), profiles & config",
+      "options": [
+        {
+          "label": "A",
+          "text": "--spring.profiles.active=dev"
+        },
+        {
+          "label": "B",
+          "text": "--profile=dev"
+        },
+        {
+          "label": "C",
+          "text": "--active.profile=dev"
+        },
+        {
+          "label": "D",
+          "text": "--spring.active=dev"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q37",
+      "questionText": "What is the primary role of Spring Cloud Config Server in a microservices architecture?",
+      "chapterRef": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+      "options": [
+        {
+          "label": "A",
+          "text": "Centralizing externalized configuration for multiple services, often backed by a Git repository"
+        },
+        {
+          "label": "B",
+          "text": "Load balancing HTTP requests between service instances"
+        },
+        {
+          "label": "C",
+          "text": "Serializing and deserializing JSON payloads"
+        },
+        {
+          "label": "D",
+          "text": "Running database migrations"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q38",
+      "questionText": "What is a core responsibility of an API Gateway (e.g. Spring Cloud Gateway) in a microservices system?",
+      "chapterRef": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+      "options": [
+        {
+          "label": "A",
+          "text": "Routing client requests to the appropriate backend services, often with cross-cutting concerns like auth and rate limiting"
+        },
+        {
+          "label": "B",
+          "text": "Storing the primary relational database schema"
+        },
+        {
+          "label": "C",
+          "text": "Compiling Java bytecode"
+        },
+        {
+          "label": "D",
+          "text": "Managing JVM garbage collection"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q39",
+      "questionText": "Rapid-fire: What does Spring Cloud's service discovery (e.g. Eureka) primarily enable?",
+      "chapterRef": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+      "options": [
+        {
+          "label": "A",
+          "text": "Services locating and calling each other dynamically without hardcoded hostnames/ports"
+        },
+        {
+          "label": "B",
+          "text": "Automatic unit test generation"
+        },
+        {
+          "label": "C",
+          "text": "Compiling microservices into a single JAR"
+        },
+        {
+          "label": "D",
+          "text": "Encrypting all REST payloads"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q40",
+      "questionText": "Rapid-fire: In Spring Cloud Config, what's a common way clients refresh configuration at runtime without restarting?",
+      "chapterRef": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+      "options": [
+        {
+          "label": "A",
+          "text": "Using the /actuator/refresh endpoint with @RefreshScope beans"
+        },
+        {
+          "label": "B",
+          "text": "Restarting the entire cluster manually every time"
+        },
+        {
+          "label": "C",
+          "text": "Recompiling the application"
+        },
+        {
+          "label": "D",
+          "text": "Editing the JAR file directly in production"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q41",
+      "questionText": "Rapid-fire: Which pattern helps prevent cascading failures when a downstream microservice becomes slow or unavailable?",
+      "chapterRef": "Spring Cloud basics -- config server, API gateway + rapid-fire mock Q&A",
+      "options": [
+        {
+          "label": "A",
+          "text": "Circuit breaker pattern (e.g. Resilience4j)"
+        },
+        {
+          "label": "B",
+          "text": "Database sharding"
+        },
+        {
+          "label": "C",
+          "text": "Singleton pattern"
+        },
+        {
+          "label": "D",
+          "text": "Observer pattern"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q42",
+      "questionText": "What is the main architectural difference between a monolithic application and a microservices-based system?",
+      "chapterRef": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+      "options": [
+        {
+          "label": "A",
+          "text": "A monolith is deployed as a single unit; microservices are independently deployable, loosely coupled services"
+        },
+        {
+          "label": "B",
+          "text": "Monoliths cannot use databases"
+        },
+        {
+          "label": "C",
+          "text": "Microservices must all be written in the same programming language as each other"
+        },
+        {
+          "label": "D",
+          "text": "There is no real difference, only naming"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q43",
+      "questionText": "When defining service boundaries in a microservices architecture, which principle is most commonly used as a guide?",
+      "chapterRef": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+      "options": [
+        {
+          "label": "A",
+          "text": "Domain-Driven Design bounded contexts aligned to business capabilities"
+        },
+        {
+          "label": "B",
+          "text": "Splitting purely by programming language used"
+        },
+        {
+          "label": "C",
+          "text": "Splitting by the number of lines of code"
+        },
+        {
+          "label": "D",
+          "text": "Splitting alphabetically by class name"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q44",
+      "questionText": "What is a commonly cited downside of a microservices architecture compared to a monolith?",
+      "chapterRef": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+      "options": [
+        {
+          "label": "A",
+          "text": "Increased operational complexity (deployment, monitoring, distributed debugging)"
+        },
+        {
+          "label": "B",
+          "text": "It always runs slower on a single machine with no network"
+        },
+        {
+          "label": "C",
+          "text": "It eliminates the need for testing"
+        },
+        {
+          "label": "D",
+          "text": "It requires exactly one shared database for all services"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q45",
+      "questionText": "In microservices, what does 'database per service' typically mean?",
+      "chapterRef": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each service owns and controls its own data store, not shared directly with other services"
+        },
+        {
+          "label": "B",
+          "text": "All services must use the exact same physical database instance"
+        },
+        {
+          "label": "C",
+          "text": "Only one service in the whole system is allowed to use a database"
+        },
+        {
+          "label": "D",
+          "text": "Databases are forbidden in microservices"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q46",
+      "questionText": "Which scenario is a good candidate for extracting a new bounded microservice from a monolith?",
+      "chapterRef": "Microservices fundamentals -- monolith vs microservices, service boundaries",
+      "options": [
+        {
+          "label": "A",
+          "text": "A clearly separable business capability (e.g. billing) with its own data and scaling needs"
+        },
+        {
+          "label": "B",
+          "text": "A single utility class used by two unrelated features"
+        },
+        {
+          "label": "C",
+          "text": "A private helper method with no external callers"
+        },
+        {
+          "label": "D",
+          "text": "A static constant file"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q47",
+      "questionText": "What is a key difference between REST and gRPC for inter-service communication?",
+      "chapterRef": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+      "options": [
+        {
+          "label": "A",
+          "text": "gRPC uses HTTP/2 with binary Protobuf serialization, typically offering lower latency than JSON-over-HTTP REST"
+        },
+        {
+          "label": "B",
+          "text": "REST always runs faster than gRPC in every case"
+        },
+        {
+          "label": "C",
+          "text": "gRPC cannot support streaming of any kind"
+        },
+        {
+          "label": "D",
+          "text": "REST requires a .proto file to define its API"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q48",
+      "questionText": "What is a key characteristic of synchronous inter-service communication (e.g. REST call) compared to asynchronous messaging?",
+      "chapterRef": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+      "options": [
+        {
+          "label": "A",
+          "text": "The caller blocks and waits for an immediate response, coupling the caller's availability to the callee's"
+        },
+        {
+          "label": "B",
+          "text": "The caller never waits for any response"
+        },
+        {
+          "label": "C",
+          "text": "It guarantees eventual consistency automatically"
+        },
+        {
+          "label": "D",
+          "text": "It requires a message broker like Kafka by definition"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q49",
+      "questionText": "In asynchronous, message-based communication between microservices (e.g. via Kafka or RabbitMQ), what is a major benefit?",
+      "chapterRef": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+      "options": [
+        {
+          "label": "A",
+          "text": "Services are decoupled in time; the producer doesn't need the consumer to be available immediately"
+        },
+        {
+          "label": "B",
+          "text": "It guarantees zero latency"
+        },
+        {
+          "label": "C",
+          "text": "It removes the need for serialization"
+        },
+        {
+          "label": "D",
+          "text": "It eliminates the need for error handling entirely"
+        }
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "it_w3_q50",
+      "questionText": "Which scenario best fits using gRPC over REST for inter-service communication?",
+      "chapterRef": "Inter-service communication -- REST vs gRPC, sync vs async basics",
+      "options": [
+        {
+          "label": "A",
+          "text": "High-throughput, low-latency internal service-to-service calls with strongly typed contracts"
+        },
+        {
+          "label": "B",
+          "text": "A public-facing API consumed by arbitrary third-party browsers"
+        },
+        {
+          "label": "C",
+          "text": "A simple webhook callback to an external, unknown client"
+        },
+        {
+          "label": "D",
+          "text": "A one-off manual curl request for debugging"
+        }
+      ],
+      "correctAnswer": "A"
+    }
+  ],
+  "codingQuestions": [
+    {
+      "id": "it_w3_c1",
+      "title": "Reverse Linked List",
+      "companyTag": "Commonly asked in Java backend interviews",
+      "difficulty": "Medium",
+      "problemStatement": "Given the head of a singly linked list, reverse the list and return the new head. Implement both an iterative and a recursive solution.",
+      "exampleInput": "head = [1,2,3,4,5]",
+      "exampleOutput": "[5,4,3,2,1]",
+      "approachHint": "Iteratively, maintain prev, curr, and next pointers, re-pointing curr.next to prev as you walk the list. Recursively, reverse the rest of the list first, then fix the current node's next pointer and return the new head.",
+      "sampleSolution": "class ListNode {\n    int val;\n    ListNode next;\n    ListNode(int val) { this.val = val; }\n}\n\npublic class Solution {\n    // Iterative approach: O(n) time, O(1) space\n    public ListNode reverseIterative(ListNode head) {\n        ListNode prev = null;\n        ListNode curr = head;\n        while (curr != null) {\n            ListNode next = curr.next;\n            curr.next = prev;\n            prev = curr;\n            curr = next;\n        }\n        return prev;\n    }\n\n    // Recursive approach: O(n) time, O(n) space (call stack)\n    public ListNode reverseRecursive(ListNode head) {\n        if (head == null || head.next == null) {\n            return head;\n        }\n        ListNode newHead = reverseRecursive(head.next);\n        head.next.next = head;\n        head.next = null;\n        return newHead;\n    }\n}"
+    },
+    {
+      "id": "it_w3_c2",
+      "title": "Linked List Cycle",
+      "companyTag": "Commonly asked in Java backend interviews",
+      "difficulty": "Medium",
+      "problemStatement": "Given the head of a linked list, determine if the linked list has a cycle in it. Return true if there is a cycle, otherwise return false. Solve it using O(1) extra memory.",
+      "exampleInput": "head = [3,2,0,-4], with a cycle where the tail connects back to the node at index 1",
+      "exampleOutput": "true",
+      "approachHint": "Use Floyd's tortoise and hare algorithm: move a slow pointer one step and a fast pointer two steps at a time. If they ever meet, there is a cycle. If the fast pointer reaches null, there is no cycle.",
+      "sampleSolution": "class ListNode {\n    int val;\n    ListNode next;\n    ListNode(int val) { this.val = val; }\n}\n\npublic class Solution {\n    public boolean hasCycle(ListNode head) {\n        if (head == null) {\n            return false;\n        }\n        ListNode slow = head;\n        ListNode fast = head;\n        while (fast != null && fast.next != null) {\n            slow = slow.next;\n            fast = fast.next.next;\n            if (slow == fast) {\n                return true;\n            }\n        }\n        return false;\n    }\n}"
+    }
+  ]
+}
