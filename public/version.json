@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 28,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "Desktop only: the sidebar is now resizable -- drag its right edge to widen/narrow it (double-click the edge to reset to default width). Your chosen width is remembered next time you open the app. No change to the mobile/phone layout."
+  "notes": "New: progress now syncs between your phone and PC automatically over Wi-Fi (chapter ticks and notebook entries). New: a Mark-all-read checkbox on each class section in Books & Chapters. Fixed: iPhone notch/status-bar was covering the menu and bell icons. Fixed: an installed copy could get stuck showing an old version after an update -- it will now always pick up the latest build."
 }

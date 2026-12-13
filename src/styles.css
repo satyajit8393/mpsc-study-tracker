@@ -91,7 +91,10 @@ body {
 .hamburger-btn {
   display: none;
   position: fixed;
-  top: 12px;
+  /* env(safe-area-inset-top) is the iPhone notch/Dynamic Island height in an
+     installed PWA (requires viewport-fit=cover, already set) -- 0 everywhere
+     else, so this only ever pushes the button down on iOS. */
+  top: calc(12px + env(safe-area-inset-top));
   left: 12px;
   z-index: 70;
   width: 40px;
@@ -116,6 +119,7 @@ body {
     transition: transform 0.2s ease;
     width: 80vw;
     max-width: 280px;
+    padding-top: calc(16px + env(safe-area-inset-top));
   }
 
   .sidebar.open {
@@ -265,6 +269,17 @@ body {
   font-size: 18px;
 }
 
+.book-group { margin-bottom: 4px; }
+.book-group-heading {
+  margin: 14px 0 4px;
+  padding: 4px 6px;
+  font-size: 14px;
+  color: var(--navy);
+  background: #f3f5fa;
+  border-radius: 4px;
+}
+.book-group:first-of-type .book-group-heading { margin-top: 0; }
+
 .grid-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -335,6 +350,7 @@ body {
 
 .chapter-row, .day-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   gap: 10px;
   padding: 8px 6px;
@@ -342,12 +358,23 @@ body {
   font-size: 14px;
 }
 
+.day-row .day-links-panel {
+  flex: 1 0 100%;
+  margin: 4px 0 0 0;
+}
+
 .chapter-row.read, .day-row.done {
   background: #f6fbf6;
 }
 
 .chapter-row .title, .day-row .task { flex: 1; }
-.chapter-row .meta, .day-row .meta { color: #777; font-size: 12px; white-space: nowrap; }
+.chapter-row .meta, .day-row .meta { color: #777; font-size: 12px; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+
+.day-copy-btn {
+  font-size: 11px;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
 
 .day-row.revision { background: var(--tan); }
 .day-row.mock { background: #E3EEFF; }
@@ -408,6 +435,54 @@ body {
   margin: 18px 0 4px;
   font-size: 14px;
   font-weight: 600;
+}
+
+.week-links-btn {
+  flex-shrink: 0;
+  font-size: 12px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.week-links-panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  padding: 10px 12px;
+  margin: -4px 0 4px;
+}
+
+.week-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.week-link-row:last-of-type {
+  border-bottom: none;
+}
+
+.week-link-row a {
+  color: var(--navy-light);
+  word-break: break-all;
+}
+
+.week-link-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.week-link-form input {
+  flex: 1 1 180px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
 }
 
 .phase-heading {

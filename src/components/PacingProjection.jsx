@@ -7,6 +7,10 @@ const REF_BOOK_SUBJECTS = new Set([
   'G.C. Leong - Physical & Human Geography',
   'Shankar IAS - Environment',
   'Ramesh Singh - Indian Economy',
+  // Scheduled the same way as the 5 subjects above -- first introduced in
+  // Phase B/C as advanced/state-board material, never in Phase A's NCERT
+  // first reading -- so it belongs in this bucket too, not the NCERT one.
+  'Maharashtra Economy',
 ])
 
 // Default two-bucket split (NCERT vs reference books) is specific to the
@@ -14,7 +18,7 @@ const REF_BOOK_SUBJECTS = new Set([
 // their own single-bucket config since they have no such NCERT/ref split.
 const DEFAULT_BUCKETS = [
   { label: 'NCERT / State Board reading', test: (subject) => !REF_BOOK_SUBJECTS.has(subject) },
-  { label: 'Reference books (Laxmikanth, Spectrum, Leong, Shankar IAS, Ramesh Singh)', test: (subject) => REF_BOOK_SUBJECTS.has(subject) },
+  { label: 'Reference books (Laxmikanth, Spectrum, Leong, Shankar IAS, Ramesh Singh, Maharashtra Economy)', test: (subject) => REF_BOOK_SUBJECTS.has(subject) },
 ]
 
 function buildIndexes(chapters) {

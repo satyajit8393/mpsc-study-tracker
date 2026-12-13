@@ -2,4 +2,4 @@
 // installed app compares this baked-in number against public/version.json
 // (served live by the PC's dev server) to detect a new release -- see
 // UpdateChecker.jsx.
-export const APP_VERSION = 18
+export const APP_VERSION = 28

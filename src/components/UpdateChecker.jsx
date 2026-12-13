@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { Browser } from '@capacitor/browser'
+import { Capacitor } from '@capacitor/core'
 import { APP_VERSION } from '../version.js'
+import { PC_SERVER } from '../pcServer.js'
 
 // On the PC (running `npm run dev`/Start-StudyTracker.bat), public/version.json
 // is served live at the LAN IP below and always reflects the CURRENT release --
@@ -9,13 +11,18 @@ import { APP_VERSION } from '../version.js'
 // to on the network: a single version check, once per app open. If the PC is
 // off or unreachable, this silently does nothing -- the app works fully
 // offline either way.
-const VERSION_URL = 'http://192.168.1.2:5173/version.json'
+const VERSION_URL = `${PC_SERVER}/version.json`
 
 export default function UpdateChecker() {
   const [remote, setRemote] = useState(null)
   const [dismissed, setDismissed] = useState(false)
 
   useEffect(() => {
+    // This update check only makes sense for the installed (offline, bundled)
+    // Android app -- it points at the PC's LAN-only dev server. On the web
+    // build (GitHub Pages/PWA) that server isn't reachable, and HTTPS pages
+    // block the plain-HTTP request outright (mixed content), so skip it there.
+    if (!Capacitor.isNativePlatform()) return
     let cancelled = false
     const controller = new AbortController()
     const timeout = setTimeout(() => controller.abort(), 4000)

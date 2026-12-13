@@ -1,4 +1,4 @@
-import React, { useMemo, useRef } from 'react'
+import React, { useMemo, useRef, useState } from 'react'
 import PacingProjection, { fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
 
@@ -27,6 +27,48 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
   // Same priority filter as Books & Chapters: multi-select, persisted across reloads.
   const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_marker_sel`, { G: true, O: true, S: false })
   const toggleMarker = (m) => setMarkerSel((prev) => ({ ...prev, [m]: !prev[m] }))
+
+  // Per-week reference links (video / book links the user wants to attach to
+  // that week's study timeline), keyed by phase+week so the same week label
+  // in different phases doesn't collide.
+  const [weekLinks, setWeekLinks] = usePersistentState(`${storagePrefix}_week_links`, {})
+  const [openWeekKey, setOpenWeekKey] = useState(null)
+  const [linkDraft, setLinkDraft] = useState({ label: '', url: '' })
+
+  // Per-day reference links (video / book / channel links the user wants to
+  // attach to that specific day), keyed by the day row's own id.
+  const [dayLinks, setDayLinks] = usePersistentState(`${storagePrefix}_day_links`, {})
+  const [openDayId, setOpenDayId] = useState(null)
+  const [dayLinkDraft, setDayLinkDraft] = useState('')
+
+  const addDayLink = (rowId) => {
+    const url = dayLinkDraft.trim()
+    if (!url) return
+    setDayLinks((prev) => ({
+      ...prev,
+      [rowId]: [...(prev[rowId] || []), { id: `dl_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, url }],
+    }))
+    setDayLinkDraft('')
+  }
+
+  const removeDayLink = (rowId, id) => {
+    setDayLinks((prev) => ({ ...prev, [rowId]: (prev[rowId] || []).filter((l) => l.id !== id) }))
+  }
+
+  const addWeekLink = (weekKey) => {
+    const url = linkDraft.url.trim()
+    if (!url) return
+    const label = linkDraft.label.trim() || url
+    setWeekLinks((prev) => ({
+      ...prev,
+      [weekKey]: [...(prev[weekKey] || []), { id: `wl_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, label, url }],
+    }))
+    setLinkDraft({ label: '', url: '' })
+  }
+
+  const removeWeekLink = (weekKey, id) => {
+    setWeekLinks((prev) => ({ ...prev, [weekKey]: (prev[weekKey] || []).filter((l) => l.id !== id) }))
+  }
 
   const grouped = useMemo(() => {
     const phases = []
@@ -167,16 +209,56 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
             const weekRows = p.weeks[weekLabel]
             const weekStart = weekRows[0]?.date
             const weekEnd = weekRows[weekRows.length - 1]?.date
+            const weekKey = `${p.phase}::${weekLabel}`
+            const links = weekLinks[weekKey] || []
+            const panelOpen = openWeekKey === weekKey
             return (
             <div key={weekLabel}>
-              <div className="week-heading">
-                {weekLabel}
-                {weekStart && weekEnd && (
-                  <span style={{ fontWeight: 400, fontSize: 13 }}>
-                    {' '}({fmtDate(parseISO(weekStart))} - {fmtDate(parseISO(weekEnd))})
-                  </span>
-                )}
+              <div className="week-heading" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                <span>
+                  {weekLabel}
+                  {weekStart && weekEnd && (
+                    <span style={{ fontWeight: 400, fontSize: 13 }}>
+                      {' '}({fmtDate(parseISO(weekStart))} - {fmtDate(parseISO(weekEnd))})
+                    </span>
+                  )}
+                </span>
+                <button
+                  type="button"
+                  className="secondary week-links-btn"
+                  onClick={() => { setOpenWeekKey(panelOpen ? null : weekKey); setLinkDraft({ label: '', url: '' }) }}
+                  title="Weekly study timeline -- add video or book reference links for this week"
+                >
+                  {'\u{1F517}'} Weekly Study & Timeline{links.length > 0 ? ` (${links.length})` : ''}
+                </button>
               </div>
+              {panelOpen && (
+                <div className="week-links-panel">
+                  {links.length === 0 && <div className="empty-hint">No reference links added for this week yet.</div>}
+                  {links.map((l) => (
+                    <div key={l.id} className="week-link-row">
+                      <a href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>
+                      <button type="button" className="secondary" onClick={() => removeWeekLink(weekKey, l.id)}>Remove</button>
+                    </div>
+                  ))}
+                  <div className="week-link-form">
+                    <input
+                      type="text"
+                      placeholder="Label (e.g. Polity Ch.4 video)"
+                      value={linkDraft.label}
+                      onChange={(e) => setLinkDraft((d) => ({ ...d, label: e.target.value }))}
+                    />
+                    <input
+                      type="url"
+                      placeholder="https://... video or book link"
+                      value={linkDraft.url}
+                      onChange={(e) => setLinkDraft((d) => ({ ...d, url: e.target.value }))}
+                      onKeyDown={(e) => { if (e.key === 'Enter') addWeekLink(weekKey) }}
+                    />
+                    <button type="button" onClick={() => addWeekLink(weekKey)}>Add Link</button>
+                  </div>
+                </div>
+              )}
               {weekRows.map((row) => {
                 const isToday = row.date === today
                 const refs = row.chapterRefs || []
@@ -231,6 +313,14 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                       )}
                     </div>
                     <div className="meta">
+                      <button
+                        type="button"
+                        className="secondary day-copy-btn"
+                        onClick={() => { setOpenDayId(openDayId === row.id ? null : row.id); setDayLinkDraft('') }}
+                        title="Paste a video/book/channel reference link for this day"
+                      >
+                        {'\u{1F517}'} Link{(dayLinks[row.id] || []).length > 0 ? ` (${dayLinks[row.id].length})` : ''}
+                      </button>
                       <label>
                         <input
                           type="checkbox"
@@ -240,6 +330,30 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                         Rev
                       </label>
                     </div>
+                    {openDayId === row.id && (
+                      <div className="week-links-panel day-links-panel">
+                        {(dayLinks[row.id] || []).length === 0 && (
+                          <div className="empty-hint">No reference links added for this day yet.</div>
+                        )}
+                        {(dayLinks[row.id] || []).map((l) => (
+                          <div key={l.id} className="week-link-row">
+                            <a href={l.url} target="_blank" rel="noopener noreferrer">{l.url}</a>
+                            <button type="button" className="secondary" onClick={() => removeDayLink(row.id, l.id)}>Remove</button>
+                          </div>
+                        ))}
+                        <div className="week-link-form">
+                          <input
+                            type="url"
+                            placeholder="Paste a video / book / channel link and press Enter"
+                            value={dayLinkDraft}
+                            onChange={(e) => setDayLinkDraft(e.target.value)}
+                            onKeyDown={(e) => { if (e.key === 'Enter') addDayLink(row.id) }}
+                            autoFocus
+                          />
+                          <button type="button" onClick={() => addDayLink(row.id)}>Add Link</button>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )
               })}

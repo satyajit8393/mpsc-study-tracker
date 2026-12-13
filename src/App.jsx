@@ -19,8 +19,10 @@ import Chat from './components/Chat.jsx'
 import { usePersistentState, useProgress } from './store.js'
 import BackupRestore from './components/BackupRestore.jsx'
 import { ensureDailyBackup } from './backup.js'
+import { syncNow } from './sync.js'
 
 import schedule2027 from './data/schedule-2027.json'
+import schedule2027Fasttrack from './data/schedule-2027-fasttrack.json'
 import schedule2028 from './data/schedule-2028.json'
 import scheduleGroupC from './data/schedule-groupc.json'
 import chaptersGroupC from './data/chapters-groupc.json'
@@ -51,6 +53,16 @@ export default function App() {
   useEffect(() => {
     const first = setTimeout(ensureDailyBackup, 5000)
     const t = setInterval(ensureDailyBackup, 15 * 60 * 1000)
+    return () => { clearTimeout(first); clearInterval(t) }
+  }, [])
+
+  // Cross-device progress sync (chapter-read ticks, notebook entries) with
+  // the PC, whenever it's reachable on the same Wi-Fi -- a few seconds after
+  // opening, then every 2 min so it picks up as soon as you join the network,
+  // without needing to reopen the app.
+  useEffect(() => {
+    const first = setTimeout(syncNow, 3000)
+    const t = setInterval(syncNow, 2 * 60 * 1000)
     return () => { clearTimeout(first); clearInterval(t) }
   }, [])
 
@@ -89,6 +101,7 @@ export default function App() {
         onOpenOtherExams={() => setView('other-exams')}
         onOpenWeakTopics={() => setView('weak-topics')}
         onOpenChat={() => setView('chat')}
+        onOpenFasttrack={() => setView('fasttrack')}
         onOpenITPrepRevision={() => setView('itprep-revision')}
         onOpenBehavioral={() => setView('behavioral')}
         onOpenCompanies={() => setView('companies')}
@@ -125,6 +138,13 @@ export default function App() {
             schedule={schedule} progress={progress} setProgress={setProgress} planYear={plan}
             storagePrefix={isGroupC ? 'mst_groupc_timetable' : isITPrep ? 'mst_itprep_timetable' : 'mst_timetable'}
             showPacing={!isSimpleTrack}
+          />
+        )}
+        {view === 'fasttrack' && (
+          <Timetable
+            schedule={schedule2027Fasttrack} progress={progress2027} setProgress={setProgress2027} planYear="2027"
+            storagePrefix="mst_fasttrack_timetable"
+            showPacing={true}
           />
         )}
         {view === 'books' && (

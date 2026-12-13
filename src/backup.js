@@ -1,16 +1,18 @@
 import JSZip from 'jszip'
+import { PC_SERVER, isPhone } from './pcServer.js'
 
 // Backup & Restore. Everything the app saves lives in this device's browser storage under "mst_*" keys.
 // A backup is a .zip with data.json (used for restore) + readable .csv files. It is built here and saved by
 // the PC's dev server (backup-server.js, started by Start-StudyTracker.bat) into D:\MPSC\study-tracker-backups.
 // The installed phone app reaches the same PC over Wi-Fi (same address as the update check).
 export const BACKUP_FORMAT = 'mpsc-study-tracker-backup'
-const PC_SERVER = 'http://192.168.1.2:5173'
 // Never put secrets into backup files
 const EXCLUDE = new Set(['mst_claude_api_key'])
 
-export const isPhone = () => !!window.Capacitor?.isNativePlatform?.()
-const API = () => `${isPhone() ? PC_SERVER : ''}/api/backups`
+export { isPhone }
+// Always the full PC address, not a relative path -- this file also runs from
+// the phone (Android app, iPhone PWA), which isn't served by the PC at all.
+const API = () => `${PC_SERVER}/api/backups`
 const device = () => (isPhone() ? 'phone' : 'pc')
 
 const today = () => {

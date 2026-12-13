@@ -30,6 +30,17 @@ export function usePersistentState(key, initial) {
     }
   }, [key, value])
 
+  // A background progress sync (src/sync.js) writes straight to localStorage
+  // and announces it via this event, since a plain setItem() doesn't by
+  // itself re-render anything already mounted with the old value.
+  useEffect(() => {
+    function onSync(e) {
+      if (e.detail?.key === key) setValue(e.detail.value)
+    }
+    window.addEventListener('mst-sync-update', onSync)
+    return () => window.removeEventListener('mst-sync-update', onSync)
+  }, [key])
+
   return [value, setValue]
 }
 

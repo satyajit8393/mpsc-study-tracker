@@ -35,9 +35,10 @@ const TOOL_ICONS = {
   revision: { icon: '\u{1F501}', color: '#43AA8B' },
   behavioral: { icon: '\u{1F91D}', color: '#F4A259' },
   companies: { icon: '\u{1F3E2}', color: '#4D9DE0' },
+  fasttrack: { icon: '\u{26A1}', color: '#E63946' },
 }
 
-export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
+export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
   // On mobile the sidebar is an off-canvas drawer -- any navigation choice
   // should also close it, same as a normal mobile nav drawer behaves.
   const go = (fn) => { fn(); if (onClose) onClose() }
@@ -131,6 +132,16 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
               onClick={() => go(() => { setPlan(yr); onOpenRevision() })}
             >
               <span className="nav-icon">{TOOL_ICONS.revision.icon}</span>Subject Revision Test
+            </div>
+          )}
+          {yr === '2027' && (
+            <div
+              className={`nav-item ${view === 'fasttrack' ? 'active' : ''}`}
+              style={{ color: TOOL_ICONS.fasttrack.color }}
+              onClick={() => go(() => { setPlan(yr); onOpenFasttrack() })}
+              title="Same syllabus as Daily Timetable, compressed to finish by 28 Feb 2027"
+            >
+              <span className="nav-icon">{TOOL_ICONS.fasttrack.icon}</span>Fasttrack Batch
             </div>
           )}
         </div>

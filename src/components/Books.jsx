@@ -20,6 +20,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
   const [subjectFilter, setSubjectFilter] = usePersistentState(`${storagePrefix}_subject_filter`, 'ALL')
   const [search, setSearch] = usePersistentState(`${storagePrefix}_search`, '')
   const [collapsed, setCollapsed] = usePersistentState(`${storagePrefix}_collapsed`, {})
+  const [bookCollapsed, setBookCollapsed] = usePersistentState(`${storagePrefix}_book_collapsed`, {})
 
   const bySubject = useMemo(() => {
     const map = {}
@@ -39,11 +40,23 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
     }))
   }
 
+  const toggleAllRead = (chapters, markRead) => {
+    setProgress((prev) => {
+      const chapterRead = { ...prev.chapterRead }
+      for (const c of chapters) chapterRead[c.id] = markRead
+      return { ...prev, chapterRead }
+    })
+  }
+
   const toggleCollapsed = (subject) => {
     setCollapsed((prev) => {
       const current = prev[subject] === undefined ? true : prev[subject]
       return { ...prev, [subject]: !current }
     })
+  }
+
+  const toggleBookCollapsed = (key) => {
+    setBookCollapsed((prev) => ({ ...prev, [key]: !prev[key] }))
   }
 
   // Picking a specific subject in the filter auto-expands just that one, so the
@@ -155,28 +168,73 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                 {subjectKnownPages.length < list.length ? `, ${list.length - subjectKnownPages.length} unknown` : ''})
               </span>
             </h2>
-            {!isCollapsed && list.map((c) => (
-              <div
-                key={c.id}
-                className={`chapter-row ${progress.chapterRead[c.id] ? 'read' : ''}`}
-              >
-                <input
-                  type="checkbox"
-                  checked={!!progress.chapterRead[c.id]}
-                  onChange={() => toggleRead(c.id)}
-                />
-                <div className="title">
-                  {c.book ? `${c.book} ` : ''}
-                  {c.chapterNo ? `Ch.${c.chapterNo}: ` : ''}
-                  {c.title}
-                  <Badge marker={c.marker} />
-                  <span className="page-count-tag">
-                    {c.pageCount != null ? `${c.pageCount}p` : 'pages n/a'}
-                  </span>
-                </div>
-                <div className="meta">{c.paperType || ''}</div>
-              </div>
-            ))}
+            {!isCollapsed && list.length > 0 && (() => {
+              // Group this subject's chapters by class/book (e.g. Cl.6, Cl.7,
+              // MH, Cl.11-PT...) so classes don't run together in one long
+              // list -- each becomes its own collapsible sub-section.
+              const byBook = {}
+              const bookOrder = []
+              for (const c of list) {
+                const key = c.book || 'Other'
+                if (!byBook[key]) { byBook[key] = []; bookOrder.push(key) }
+                byBook[key].push(c)
+              }
+              return bookOrder.map((book) => {
+                const bookKey = `${subject}::${book}`
+                const bookList = byBook[book]
+                const bookRead = bookList.filter((c) => progress.chapterRead[c.id]).length
+                const bookAllRead = bookList.length > 0 && bookRead === bookList.length
+                const bookIsCollapsed = !!bookCollapsed[bookKey]
+                return (
+                  <div className="book-group" key={bookKey}>
+                    <h3
+                      className="book-group-heading"
+                      style={{ cursor: 'pointer', userSelect: 'none', display: 'flex', alignItems: 'center', gap: 6 }}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={bookAllRead}
+                        onChange={() => toggleAllRead(bookList, !bookAllRead)}
+                        onClick={(e) => e.stopPropagation()}
+                        title={bookAllRead ? `Mark all of ${book} unread` : `Mark all of ${book} read`}
+                      />
+                      <span
+                        onClick={() => toggleBookCollapsed(bookKey)}
+                        title={bookIsCollapsed ? 'Click to expand' : 'Click to collapse'}
+                        style={{ flex: 1 }}
+                      >
+                        <span style={{ display: 'inline-block', width: 16 }}>{bookIsCollapsed ? '▸' : '▾'}</span>
+                        {book}{' '}
+                        <span style={{ fontSize: 12, fontWeight: 400, color: '#666' }}>
+                          ({bookRead}/{bookList.length} read)
+                        </span>
+                      </span>
+                    </h3>
+                    {!bookIsCollapsed && bookList.map((c) => (
+                      <div
+                        key={c.id}
+                        className={`chapter-row ${progress.chapterRead[c.id] ? 'read' : ''}`}
+                      >
+                        <input
+                          type="checkbox"
+                          checked={!!progress.chapterRead[c.id]}
+                          onChange={() => toggleRead(c.id)}
+                        />
+                        <div className="title">
+                          {c.chapterNo ? `Ch.${c.chapterNo}: ` : ''}
+                          {c.title}
+                          <Badge marker={c.marker} />
+                          <span className="page-count-tag">
+                            {c.pageCount != null ? `${c.pageCount}p` : 'pages n/a'}
+                          </span>
+                        </div>
+                        <div className="meta">{c.paperType || ''}</div>
+                      </div>
+                    ))}
+                  </div>
+                )
+              })
+            })()}
             {!isCollapsed && list.length === 0 && (
               <p className="empty-hint">No chapters match the current filters.</p>
             )}

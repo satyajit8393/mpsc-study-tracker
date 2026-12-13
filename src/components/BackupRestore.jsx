@@ -3,6 +3,8 @@ import {
   applyState, backupFileName, buildBackupZip, collectState, downloadBlob, downloadUrl, fetchBackup, hasAnyData,
   isPhone, listBackups, readBackup, saveBackup,
 } from '../backup.js'
+import { syncNow } from '../sync.js'
+import { usePersistentState } from '../store.js'
 
 const PAGE_SIZE = 15
 const kb = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.ceil(n / 1024)} KB`)
@@ -34,6 +36,22 @@ export default function BackupRestore() {
   const [msg, setMsg] = useState(null)
   const [restore, setRestore] = useState(null)
   const phone = isPhone()
+  const [lastSynced, setLastSynced] = usePersistentState('mst_last_synced', null)
+  const [syncBusy, setSyncBusy] = useState(false)
+  const [syncMsg, setSyncMsg] = useState(null)
+
+  const syncNowClick = async () => {
+    setSyncBusy(true)
+    setSyncMsg(null)
+    const ok = await syncNow()
+    setSyncBusy(false)
+    if (ok) {
+      setLastSynced(new Date().toISOString())
+      setSyncMsg({ text: 'Synced with the PC -- chapter-read ticks and notebook entries are now merged across devices.' })
+    } else {
+      setSyncMsg({ text: "Couldn't reach the PC. Make sure it's on and this device is on the same Wi-Fi.", bad: true })
+    }
+  }
 
   const load = useCallback(() => {
     listBackups(page, PAGE_SIZE)
@@ -82,6 +100,20 @@ export default function BackupRestore() {
       </div>
 
       {msg && <div style={msgStyle(msg.bad)}>{msg.text}</div>}
+
+      <div className="card">
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'flex-start', justifyContent: 'space-between' }}>
+          <div style={{ flex: '1 1 320px' }}>
+            <h2>Progress Sync</h2>
+            <p className="empty-hint" style={{ margin: 0 }}>
+              Keeps chapter-read ticks and notebook entries the same across your phone and PC. Runs automatically in the background whenever this device and the PC are on the same Wi-Fi -- use the button for an immediate sync.
+            </p>
+            {lastSynced && <p className="empty-hint" style={{ margin: '4px 0 0' }}>Last synced: {when(lastSynced)}</p>}
+          </div>
+          <button onClick={syncNowClick} disabled={syncBusy}>{syncBusy ? 'Syncing…' : '🔄 Sync now'}</button>
+        </div>
+        {syncMsg && <div style={{ ...msgStyle(syncMsg.bad), marginTop: 12, marginBottom: 0 }}>{syncMsg.text}</div>}
+      </div>
 
       <div className="grid-stats">
         <div className="stat-box"><div className="num">{list ? list.total : '—'}</div><div className="label">Backups saved</div></div>

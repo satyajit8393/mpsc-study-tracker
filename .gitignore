@@ -1,7 +1,11 @@
 ﻿# Dependencies & builds
 node_modules/
 dist/
+dist-ghpages/
 *.log
+
+# Self-signed LAN sync certificate -- private key, never commit
+certs/
 
 # Release files (too large for GitHub; the APK in public/ also gets packed into the next APK)
 *.apk

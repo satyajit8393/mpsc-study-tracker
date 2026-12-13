@@ -1,0 +1,4576 @@
+[
+  {
+    "id": "ft_1f7b3340d56e",
+    "date": "2026-11-30",
+    "day": "Monday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.6 Ch.1: What, Where, How and When? [S]; Cl.6 Ch.2: On the Trail of the Earliest People [O]; Cl.6 Ch.3: From Hunting-Gathering to Growing Food [O]; Cl.6 Ch.4: In the Earliest Cities [S]; Cl.6 Ch.5: What Books and Burials Tell Us [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_34d4df371487",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "What, Where, How and When?",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_1b5ea3f9823a",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "On the Trail of the Earliest People",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_d97ff9b727ef",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "From Hunting-Gathering to Growing Food",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_e4bef6ac49ae",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "In the Earliest Cities",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6ff1ee9d0b69",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "What Books and Burials Tell Us",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_b5efb5bd7227",
+    "date": "2026-12-01",
+    "day": "Tuesday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.6 Ch.6: Kingdoms, Kings and an Early Republic [O]; Cl.6 Ch.7: New Questions and Ideas [O]; Cl.6 Ch.8: Ashoka, The Emperor Who Gave Up War [O]; Cl.6 Ch.9: Vital Villages, Thriving Towns [O]; Cl.6 Ch.10: Traders, Kings and Pilgrims [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_ebd61efac67e",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Kingdoms, Kings and an Early Republic",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_790e5b7981c7",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "New Questions and Ideas",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_2f719edbb950",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Ashoka, The Emperor Who Gave Up War",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_e45163455449",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Vital Villages, Thriving Towns",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_4fcadb2fa023",
+        "book": "Cl.6",
+        "chapterNo": "10",
+        "title": "Traders, Kings and Pilgrims",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_a776ce259cf9",
+    "date": "2026-12-02",
+    "day": "Wednesday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.6 Ch.11: New Empires and Kingdoms [S]; Cl.6 Ch.12: Buildings, Paintings and Books [O]; Cl.7 Ch.1: Tracing Changes Through a Thousand Years [S]; Cl.7 Ch.2: New Kings and Kingdoms [G]; Cl.7 Ch.3: The Delhi Sultans [G]; Cl.7 Ch.4: The Mughal Empire [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_4eac5fb1e31b",
+        "book": "Cl.6",
+        "chapterNo": "11",
+        "title": "New Empires and Kingdoms",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c4c24f671ac4",
+        "book": "Cl.6",
+        "chapterNo": "12",
+        "title": "Buildings, Paintings and Books",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_0f7c5312c119",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "Tracing Changes Through a Thousand Years",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_bf256d650451",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "New Kings and Kingdoms",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_77139999980d",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "The Delhi Sultans",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_04238483adab",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "The Mughal Empire",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_cced9f6bc1c1",
+    "date": "2026-12-03",
+    "day": "Thursday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.7 Ch.5: Rulers and Buildings [O]; Cl.7 Ch.6: Towns, Traders and Craftspersons [S]; Cl.7 Ch.7: Tribes, Nomads and Settled Communities [O]; Cl.7 Ch.8: Devotional Paths to the Divine [S]; Cl.7 Ch.9: The Making of Regional Cultures [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_50d472187771",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Rulers and Buildings",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_b51144578ab7",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "Towns, Traders and Craftspersons",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_afcc18753776",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Tribes, Nomads and Settled Communities",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_0486d3b16578",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Devotional Paths to the Divine",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_b29b9357ea12",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "The Making of Regional Cultures",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_fb1c649ac649",
+    "date": "2026-12-04",
+    "day": "Friday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.7 Ch.10: Eighteenth-Century Political Formations [S]; Cl.8 Ch.1: How, When and Where [S]; Cl.8 Ch.2: From Trade to Territory [G]; Cl.8 Ch.3: Ruling the Countryside [S]; Cl.8 Ch.4: Tribals, Dikus and the Vision of a Golden Age [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_cfadc50f6aef",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Eighteenth-Century Political Formations",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_e87b070150da",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "How, When and Where",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_5c5e762a5c75",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "From Trade to Territory",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_935c13da56af",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Ruling the Countryside",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6610797e7e65",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Tribals, Dikus and the Vision of a Golden Age",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_dea4d7aea75d",
+    "date": "2026-12-05",
+    "day": "Saturday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.8 Ch.5: When People Rebel - 1857 and After [G]; Cl.8 Ch.6: Weavers, Iron Smelters and Factory Owners [O]; Cl.8 Ch.7: Civilising the Native, Educating the Nation [S]; Cl.8 Ch.8: Women, Caste and Reform [G]; Cl.8 Ch.9: The Making of the National Movement 1870s-1947 [G]; Cl.8 Ch.10: India After Independence [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_cde0a25951df",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "When People Rebel - 1857 and After",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_804509960344",
+        "book": "Cl.8",
+        "chapterNo": "6",
+        "title": "Weavers, Iron Smelters and Factory Owners",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_16f3f4e4da89",
+        "book": "Cl.8",
+        "chapterNo": "7",
+        "title": "Civilising the Native, Educating the Nation",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_56cfcee5aadb",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Women, Caste and Reform",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_820bf7e934f3",
+        "book": "Cl.8",
+        "chapterNo": "9",
+        "title": "The Making of the National Movement 1870s-1947",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f2d4ac5b54c1",
+        "book": "Cl.8",
+        "chapterNo": "10",
+        "title": "India After Independence",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_e711dd1ed54f",
+    "date": "2026-12-06",
+    "day": "Sunday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_2a856528e64b",
+    "date": "2026-12-06",
+    "day": "Sunday",
+    "week": "Week 1",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_3eec678b4803",
+    "date": "2026-12-07",
+    "day": "Monday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: MH Ch.1: Modern Maharashtra: Social Reformers and Freedom Movement [G]; Cl.10-ICW 2 Ch.1: The Rise of Nationalism in Europe [O]; Cl.10-ICW 2 Ch.2: Nationalism in India [O]; Cl.10-ICW 2 Ch.3: The Making of a Global World [G]; Cl.10-ICW 2 Ch.4: The Age of Industrialisation [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_dcebcdb42c89",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Modern Maharashtra: Social Reformers and Freedom Movement",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_32449bfc74a9",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "1",
+        "title": "The Rise of Nationalism in Europe",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_0bee61ca6ee6",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "2",
+        "title": "Nationalism in India",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_1499a2a96826",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "3",
+        "title": "The Making of a Global World",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f29edb4631b6",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "4",
+        "title": "The Age of Industrialisation",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_740e6ad39d47",
+    "date": "2026-12-08",
+    "day": "Tuesday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.10-ICW 2 Ch.5: Print Culture and the Modern World [O]; Cl.11-WH Ch.1: From the Beginning of Time [G]; Cl.11-WH Ch.2: Writing and City Life [O]; Cl.11-WH Ch.3: An Empire Across Three Continents [S]; Cl.11-WH Ch.4: The Central Islamic Lands [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_72a15a367e55",
+        "book": "Cl.10-ICW 2",
+        "chapterNo": "5",
+        "title": "Print Culture and the Modern World",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_ad3cef1a0026",
+        "book": "Cl.11-WH",
+        "chapterNo": "1",
+        "title": "From the Beginning of Time",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_7ddb7e9bfd8a",
+        "book": "Cl.11-WH",
+        "chapterNo": "2",
+        "title": "Writing and City Life",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_84174492e190",
+        "book": "Cl.11-WH",
+        "chapterNo": "3",
+        "title": "An Empire Across Three Continents",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_7c6f5947bbb4",
+        "book": "Cl.11-WH",
+        "chapterNo": "4",
+        "title": "The Central Islamic Lands",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_686f0636702b",
+    "date": "2026-12-09",
+    "day": "Wednesday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.11-WH Ch.5: Nomadic Empires [S]; Cl.11-WH Ch.6: The Three Orders [O]; Cl.11-WH Ch.7: Changing Cultural Traditions [S]; Cl.11-WH Ch.8: Confrontation of Cultures [S]; Cl.11-WH Ch.9: The Industrial Revolution [G]; Cl.11-WH Ch.10: Displacing Indigenous Peoples [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d1f367b85ce1",
+        "book": "Cl.11-WH",
+        "chapterNo": "5",
+        "title": "Nomadic Empires",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_06afc6473aed",
+        "book": "Cl.11-WH",
+        "chapterNo": "6",
+        "title": "The Three Orders",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_f0de9c12d068",
+        "book": "Cl.11-WH",
+        "chapterNo": "7",
+        "title": "Changing Cultural Traditions",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6f715548f9a6",
+        "book": "Cl.11-WH",
+        "chapterNo": "8",
+        "title": "Confrontation of Cultures",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_873650497700",
+        "book": "Cl.11-WH",
+        "chapterNo": "9",
+        "title": "The Industrial Revolution",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d47f6cfd1608",
+        "book": "Cl.11-WH",
+        "chapterNo": "10",
+        "title": "Displacing Indigenous Peoples",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_d426061f510f",
+    "date": "2026-12-10",
+    "day": "Thursday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.11-WH Ch.11: Paths to Modernization [S]; Cl.12-TIH 1 Ch.1: Bricks, Beads and Bones: The Harappan Civilisation [S]; Cl.12-TIH 1 Ch.2: Kings, Farmers and Towns: Early States and Economies [S]; Cl.12-TIH 1 Ch.3: Kinship, Caste and Class: Early Societies [G]; Cl.12-TIH 1 Ch.4: Thinkers, Beliefs and Buildings: Cultural Developments [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_926ac89544bd",
+        "book": "Cl.11-WH",
+        "chapterNo": "11",
+        "title": "Paths to Modernization",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ecf028536080",
+        "book": "Cl.12-TIH 1",
+        "chapterNo": "1",
+        "title": "Bricks, Beads and Bones: The Harappan Civilisation",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_969999fd8c98",
+        "book": "Cl.12-TIH 1",
+        "chapterNo": "2",
+        "title": "Kings, Farmers and Towns: Early States and Economies",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_689264942234",
+        "book": "Cl.12-TIH 1",
+        "chapterNo": "3",
+        "title": "Kinship, Caste and Class: Early Societies",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d2cace56a2ee",
+        "book": "Cl.12-TIH 1",
+        "chapterNo": "4",
+        "title": "Thinkers, Beliefs and Buildings: Cultural Developments",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_5d76cfbc2c65",
+    "date": "2026-12-11",
+    "day": "Friday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.12-TIH 2 Ch.1: Through the Eyes of Travellers [S]; Cl.12-TIH 2 Ch.2: Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts [S]; Cl.12-TIH 2 Ch.3: An Imperial Capital: Vijayanagara [S]; Cl.12-TIH 2 Ch.4: Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire [S]; Cl.12-TIH 2 Ch.5: Kings and Chronicles: The Mughal Courts [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b5b6c16a2b30",
+        "book": "Cl.12-TIH 2",
+        "chapterNo": "1",
+        "title": "Through the Eyes of Travellers",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_b0f0ade70e41",
+        "book": "Cl.12-TIH 2",
+        "chapterNo": "2",
+        "title": "Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_128f7d614aee",
+        "book": "Cl.12-TIH 2",
+        "chapterNo": "3",
+        "title": "An Imperial Capital: Vijayanagara",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_aafb403063c3",
+        "book": "Cl.12-TIH 2",
+        "chapterNo": "4",
+        "title": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_56bdc4a3718d",
+        "book": "Cl.12-TIH 2",
+        "chapterNo": "5",
+        "title": "Kings and Chronicles: The Mughal Courts",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_dffb04417ccb",
+    "date": "2026-12-12",
+    "day": "Saturday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "History",
+    "task": "FASTTRACK R1: Cl.12-TIH 3 Ch.1: Colonialism and the Countryside [S]; Cl.12-TIH 3 Ch.2: Rebels and the Raj: 1857 Revolt [S]; Cl.12-TIH 3 Ch.3: Colonial Cities: Urbanisation, Planning and Architecture [O]; Cl.12-TIH 3 Ch.4: Mahatma Gandhi and the Nationalist Movement [O]; Cl.12-TIH 3 Ch.5: Understanding Partition [O]; Cl.12-TIH 3 Ch.6: Framing the Constitution [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_eeca85c43f99",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "1",
+        "title": "Colonialism and the Countryside",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_10bd7323aad4",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "2",
+        "title": "Rebels and the Raj: 1857 Revolt",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_b9b5e4188fc7",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "3",
+        "title": "Colonial Cities: Urbanisation, Planning and Architecture",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_41048ea5a8dd",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "4",
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_bb63157a86dc",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "5",
+        "title": "Understanding Partition",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_d25706424187",
+        "book": "Cl.12-TIH 3",
+        "chapterNo": "6",
+        "title": "Framing the Constitution",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_83af281f4377",
+    "date": "2026-12-13",
+    "day": "Sunday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_ae17cba24154",
+    "date": "2026-12-13",
+    "day": "Sunday",
+    "week": "Week 2",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_28f05cdd9707",
+    "date": "2026-12-14",
+    "day": "Monday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.6 Ch.1: The Earth in the Solar System [G]; Cl.6 Ch.2: Globe: Latitudes and Longitudes [S]; Cl.6 Ch.3: Motions of the Earth [S]; Cl.6 Ch.4: Maps [S]; Cl.6 Ch.5: Major Domains of the Earth [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_76c7bbc0603a",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "The Earth in the Solar System",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_3927d9447eff",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "Globe: Latitudes and Longitudes",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ce44b17e4dc3",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "Motions of the Earth",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_16c3334c3757",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "Maps",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_8e69e1f55729",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Major Domains of the Earth",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_66e008117c7b",
+    "date": "2026-12-15",
+    "day": "Tuesday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.6 Ch.6: Major Landforms of the Earth [G]; Cl.6 Ch.7: Our Country - India [G]; Cl.6 Ch.8: India: Climate, Vegetation and Wildlife [G]; Cl.7 Ch.1: Environment [G]; Cl.7 Ch.2: Inside Our Earth [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_994fa49ef60e",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Major Landforms of the Earth",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_81c1582d6ab8",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Our Country - India",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f7a678e29398",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "India: Climate, Vegetation and Wildlife",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_e0c276426d0f",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "Environment",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_5824dc49de74",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Inside Our Earth",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_4de07b9a663f",
+    "date": "2026-12-16",
+    "day": "Wednesday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.7 Ch.3: Our Changing Earth [O]; Cl.7 Ch.4: Air [G]; Cl.7 Ch.5: Water [G]; Cl.7 Ch.6: Natural Vegetation and Wildlife [G]; Cl.7 Ch.7: Human Environment - Settlement, Transport, Communication [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_50fd3d0826b6",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "Our Changing Earth",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_743af6781fec",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Air",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_36b605464d07",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Water",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9f1d2813cc76",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "Natural Vegetation and Wildlife",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_029779665beb",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Human Environment - Settlement, Transport, Communication",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_d1e7bb6b3701",
+    "date": "2026-12-17",
+    "day": "Thursday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.7 Ch.8: Human-Environment Interactions: Tropical/Sub-Tropical Regions [G]; Cl.7 Ch.9: Life in the Temperate Grasslands [S]; Cl.7 Ch.10: Life in the Deserts [O]; Cl.8 Ch.1: Resources [G]; Cl.8 Ch.2: Land, Soil, Water, Natural Vegetation and Wildlife Resources [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3dcaacbeb0ca",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Human-Environment Interactions: Tropical/Sub-Tropical Regions",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_a27ffd3eea99",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "Life in the Temperate Grasslands",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_08e7ced3b5ba",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Life in the Deserts",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_bad3c95d7589",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_97a07f66e074",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_b3f0aa927b2e",
+    "date": "2026-12-18",
+    "day": "Friday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.8 Ch.3: Agriculture [G]; Cl.8 Ch.4: Industries [O]; Cl.8 Ch.5: Human Resources [G]; Cl.9 Ch.1: India - Size and Location [G]; Cl.9 Ch.2: Physical Features of India [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a6595a13b07a",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Agriculture",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_85bd8d609e06",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Industries",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_5ea8f9f09ddc",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Human Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_8b43619eea28",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "India - Size and Location",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_a13bf5197fd6",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "Physical Features of India",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_6d35fe272662",
+    "date": "2026-12-19",
+    "day": "Saturday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.9 Ch.3: Drainage [O]; Cl.9 Ch.4: Climate [G]; Cl.9 Ch.5: Natural Vegetation and Wildlife [O]; Cl.9 Ch.6: Population [G]; Cl.10 Ch.1: Resources and Development [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3e88f2ebc441",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Drainage",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_935c371cd4cc",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Climate",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ddb7558633bb",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "Natural Vegetation and Wildlife",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_9b885106683a",
+        "book": "Cl.9",
+        "chapterNo": "6",
+        "title": "Population",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d585d37a7bbf",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Resources and Development",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_3c573b984e0a",
+    "date": "2026-12-20",
+    "day": "Sunday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_32efffec6d72",
+    "date": "2026-12-20",
+    "day": "Sunday",
+    "week": "Week 3",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_7d474ed36b98",
+    "date": "2026-12-21",
+    "day": "Monday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.10 Ch.2: Forest and Wildlife Resources [O]; Cl.10 Ch.3: Water Resources [G]; Cl.10 Ch.4: Agriculture [G]; Cl.10 Ch.5: Minerals and Energy Resources [O]; Cl.10 Ch.6: Manufacturing Industries [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_da3e0da1f88d",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Forest and Wildlife Resources",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_93d6c5c961f4",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Water Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_bb7a9e892765",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Agriculture",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_cf78e6722c05",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Minerals and Energy Resources",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_8bd36dfcdb52",
+        "book": "Cl.10",
+        "chapterNo": "6",
+        "title": "Manufacturing Industries",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_b328421390cd",
+    "date": "2026-12-22",
+    "day": "Tuesday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.10 Ch.7: Lifelines of National Economy [S]; MH Ch.1: Geography of Maharashtra: Regions, Rivers, Soil, Climate [G]; Cl.11-FP G Ch.1: Geography as a Discipline [S]; Cl.11-FP G Ch.2: The Origin and Evolution of the Earth [G]; Cl.11-FP G Ch.3: Interior of the Earth [O]; Cl.11-FP G Ch.4: Distribution of Oceans and Continents [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_2d446f09cfa2",
+        "book": "Cl.10",
+        "chapterNo": "7",
+        "title": "Lifelines of National Economy",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6946c5c8a9dd",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Geography of Maharashtra: Regions, Rivers, Soil, Climate",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ac421c944b32",
+        "book": "Cl.11-FP G",
+        "chapterNo": "1",
+        "title": "Geography as a Discipline",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_9a5d876475f1",
+        "book": "Cl.11-FP G",
+        "chapterNo": "2",
+        "title": "The Origin and Evolution of the Earth",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_1bb0fc6e81c1",
+        "book": "Cl.11-FP G",
+        "chapterNo": "3",
+        "title": "Interior of the Earth",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_83409407697a",
+        "book": "Cl.11-FP G",
+        "chapterNo": "4",
+        "title": "Distribution of Oceans and Continents",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_4cedbfb45a4b",
+    "date": "2026-12-23",
+    "day": "Wednesday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.11-FP G Ch.5: Minerals and Rocks [O]; Cl.11-FP G Ch.6: Geomorphic Processes [S]; Cl.11-FP G Ch.7: Landforms and their Evolution [O]; Cl.11-FP G Ch.8: Composition and Structure of Atmosphere [O]; Cl.11-FP G Ch.9: Solar Radiation, Heat Balance and Temperature [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a1960456f6a3",
+        "book": "Cl.11-FP G",
+        "chapterNo": "5",
+        "title": "Minerals and Rocks",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_181430fd67ce",
+        "book": "Cl.11-FP G",
+        "chapterNo": "6",
+        "title": "Geomorphic Processes",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_4a62ccf66b03",
+        "book": "Cl.11-FP G",
+        "chapterNo": "7",
+        "title": "Landforms and their Evolution",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_ad42e2307c82",
+        "book": "Cl.11-FP G",
+        "chapterNo": "8",
+        "title": "Composition and Structure of Atmosphere",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_28b04e52f770",
+        "book": "Cl.11-FP G",
+        "chapterNo": "9",
+        "title": "Solar Radiation, Heat Balance and Temperature",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_22b90644cdef",
+    "date": "2026-12-24",
+    "day": "Thursday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.11-FP G Ch.10: Atmospheric Circulation and Weather Systems [O]; Cl.11-FP G Ch.11: Water in the Atmosphere [G]; Cl.11-FP G Ch.12: World Climate and Climate Change [G]; Cl.11-FP G Ch.13: Water (Oceans) [G]; Cl.11-FP G Ch.14: Movements of Ocean Water [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b3bef23d1b27",
+        "book": "Cl.11-FP G",
+        "chapterNo": "10",
+        "title": "Atmospheric Circulation and Weather Systems",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_3aad0ea0ef7e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "11",
+        "title": "Water in the Atmosphere",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f76b87a16c0e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "12",
+        "title": "World Climate and Climate Change",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9923e314b26e",
+        "book": "Cl.11-FP G",
+        "chapterNo": "13",
+        "title": "Water (Oceans)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_de9e1e7ddc10",
+        "book": "Cl.11-FP G",
+        "chapterNo": "14",
+        "title": "Movements of Ocean Water",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_eaa268f2cb11",
+    "date": "2026-12-25",
+    "day": "Friday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.11-FP G Ch.15: Life on the Earth [G]; Cl.11-FP G Ch.16: Biodiversity and Conservation [G]; Cl.11-IPE Ch.1: India - Location [G]; Cl.11-IPE Ch.2: Structure and Physiography [S]; Cl.11-IPE Ch.3: Drainage System [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_abcee33a02a9",
+        "book": "Cl.11-FP G",
+        "chapterNo": "15",
+        "title": "Life on the Earth",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_cbad215d8add",
+        "book": "Cl.11-FP G",
+        "chapterNo": "16",
+        "title": "Biodiversity and Conservation",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_e5c37661267b",
+        "book": "Cl.11-IPE",
+        "chapterNo": "1",
+        "title": "India - Location",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d5dcc76a6b5a",
+        "book": "Cl.11-IPE",
+        "chapterNo": "2",
+        "title": "Structure and Physiography",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_0ba844851bbd",
+        "book": "Cl.11-IPE",
+        "chapterNo": "3",
+        "title": "Drainage System",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_cc2ad97ad3fe",
+    "date": "2026-12-26",
+    "day": "Saturday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.11-IPE Ch.4: Climate [G]; Cl.11-IPE Ch.5: Natural Vegetation [G]; Cl.11-IPE Ch.6: Soils [G]; Cl.11-IPE Ch.7: Natural Hazards and Disasters [S]; Cl.12-FH G Ch.1: Human Geography: Nature and Scope [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_1e5c4ddb4f4e",
+        "book": "Cl.11-IPE",
+        "chapterNo": "4",
+        "title": "Climate",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_1ee85f2a263c",
+        "book": "Cl.11-IPE",
+        "chapterNo": "5",
+        "title": "Natural Vegetation",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_33f10ac1b7db",
+        "book": "Cl.11-IPE",
+        "chapterNo": "6",
+        "title": "Soils",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_dc4f8b1c3811",
+        "book": "Cl.11-IPE",
+        "chapterNo": "7",
+        "title": "Natural Hazards and Disasters",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c11e98237065",
+        "book": "Cl.12-FH G",
+        "chapterNo": "1",
+        "title": "Human Geography: Nature and Scope",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_e0b3fc17d10f",
+    "date": "2026-12-27",
+    "day": "Sunday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_c8c4235b06d8",
+    "date": "2026-12-27",
+    "day": "Sunday",
+    "week": "Week 4",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_c6d6a85857a1",
+    "date": "2026-12-28",
+    "day": "Monday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.12-FH G Ch.2: The World Population: Distribution, Density and Growth [G]; Cl.12-FH G Ch.3: Population Composition [O]; Cl.12-FH G Ch.4: Human Development [G]; Cl.12-FH G Ch.5: Primary Activities [G]; Cl.12-FH G Ch.6: Secondary Activities [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3429771156bc",
+        "book": "Cl.12-FH G",
+        "chapterNo": "2",
+        "title": "The World Population: Distribution, Density and Growth",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_811f94f87349",
+        "book": "Cl.12-FH G",
+        "chapterNo": "3",
+        "title": "Population Composition",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_7a1a38116163",
+        "book": "Cl.12-FH G",
+        "chapterNo": "4",
+        "title": "Human Development",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_2e1c80e7f5b5",
+        "book": "Cl.12-FH G",
+        "chapterNo": "5",
+        "title": "Primary Activities",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d40f022b7824",
+        "book": "Cl.12-FH G",
+        "chapterNo": "6",
+        "title": "Secondary Activities",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_3f71dc21890a",
+    "date": "2026-12-29",
+    "day": "Tuesday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.12-FH G Ch.7: Tertiary and Quaternary Activities [S]; Cl.12-FH G Ch.8: Transport and Communication [O]; Cl.12-FH G Ch.9: International Trade [G]; Cl.12-FH G Ch.10: Human Settlements [G]; Cl.12-IPE co Ch.1: Population: Distribution, Density, Growth and Composition [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_9a87c7a88384",
+        "book": "Cl.12-FH G",
+        "chapterNo": "7",
+        "title": "Tertiary and Quaternary Activities",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_506366dceca7",
+        "book": "Cl.12-FH G",
+        "chapterNo": "8",
+        "title": "Transport and Communication",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_49f136fbb4a5",
+        "book": "Cl.12-FH G",
+        "chapterNo": "9",
+        "title": "International Trade",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_669bce92db5e",
+        "book": "Cl.12-FH G",
+        "chapterNo": "10",
+        "title": "Human Settlements",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_02d978d79f61",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "1",
+        "title": "Population: Distribution, Density, Growth and Composition",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_2b34b795004d",
+    "date": "2026-12-30",
+    "day": "Wednesday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.12-IPE co Ch.2: Migration: Types, Causes and Consequences [G]; Cl.12-IPE co Ch.3: Human Development [G]; Cl.12-IPE co Ch.4: Human Settlements [G]; Cl.12-IPE co Ch.5: Land Resources and Agriculture [G]; Cl.12-IPE co Ch.6: Water Resources [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a792c4e9df90",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "2",
+        "title": "Migration: Types, Causes and Consequences",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_31e83d2a5500",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "3",
+        "title": "Human Development",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_374848552a61",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "4",
+        "title": "Human Settlements",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_fce6efdda04f",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "5",
+        "title": "Land Resources and Agriculture",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_b7ecf186cd35",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "6",
+        "title": "Water Resources",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_8b1063604d53",
+    "date": "2026-12-31",
+    "day": "Thursday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Geography",
+    "task": "FASTTRACK R1: Cl.12-IPE co Ch.7: Mineral and Energy Resources [G]; Cl.12-IPE co Ch.8: Manufacturing Industries [S]; Cl.12-IPE co Ch.9: Planning and Sustainable Development in Indian Context [G]; Cl.12-IPE co Ch.10: Transport and Communication [O]; Cl.12-IPE co Ch.11: International Trade [G]; Cl.12-IPE co Ch.12: Geographical Perspective on Selected Issues and Problems [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d575413d69e8",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "7",
+        "title": "Mineral and Energy Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_a82a451fbf0f",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "8",
+        "title": "Manufacturing Industries",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_1a0d1571be64",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "9",
+        "title": "Planning and Sustainable Development in Indian Context",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ebf7325343cf",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "10",
+        "title": "Transport and Communication",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_6d44b866d0f7",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "11",
+        "title": "International Trade",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_047507c11ad2",
+        "book": "Cl.12-IPE co",
+        "chapterNo": "12",
+        "title": "Geographical Perspective on Selected Issues and Problems",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_a42a8f33c756",
+    "date": "2027-01-01",
+    "day": "Friday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.6 Ch.1: Understanding Diversity [S]; Cl.6 Ch.2: Diversity and Discrimination [G]; Cl.6 Ch.3: What is Government? [G]; Cl.6 Ch.4: Key Elements of a Democratic Government [O]; Cl.6 Ch.5: Panchayati Raj [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_c9cd7a852fee",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "Understanding Diversity",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_8e5aff2772f2",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "Diversity and Discrimination",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9dd9b7dfe961",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "What is Government?",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ef905ffd99e7",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "Key Elements of a Democratic Government",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_1fa002aff4c0",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Panchayati Raj",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_0be6a0a1c1aa",
+    "date": "2027-01-02",
+    "day": "Saturday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.6 Ch.6: Rural Administration [G]; Cl.6 Ch.7: Urban Administration [G]; Cl.6 Ch.8: Rural Livelihoods [G]; Cl.6 Ch.9: Urban Livelihoods [O]; Cl.7 Ch.1: On Equality [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_5e46709109b8",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Rural Administration",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_81298e44628a",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Urban Administration",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_b47f811a66b4",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Rural Livelihoods",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_4d34a2409f7b",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Urban Livelihoods",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_369a5725d81e",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "On Equality",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_f4d877181e32",
+    "date": "2027-01-03",
+    "day": "Sunday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_c80734d1a41f",
+    "date": "2027-01-03",
+    "day": "Sunday",
+    "week": "Week 5",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_d17680f6e99a",
+    "date": "2027-01-04",
+    "day": "Monday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.7 Ch.2: Role of the Government in Health [G]; Cl.7 Ch.3: How the State Government Works [G]; Cl.7 Ch.4: Growing up as Boys and Girls [O]; Cl.7 Ch.5: Women Change the World [G]; Cl.7 Ch.6: Understanding Media [S]; Cl.7 Ch.7: Understanding Advertising [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_db7d82cfdc5a",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Role of the Government in Health",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_01014bf621e3",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "How the State Government Works",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_57043dac123f",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Growing up as Boys and Girls",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_87bec8ef66b2",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Women Change the World",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_188833360b80",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "Understanding Media",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_8a1604457bf3",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Understanding Advertising",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_435cffa4a5b4",
+    "date": "2027-01-05",
+    "day": "Tuesday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.7 Ch.8: Markets Around Us [O]; Cl.7 Ch.9: A Shirt in the Market [S]; Cl.7 Ch.10: Struggles for Equality [O]; Cl.8 Ch.1: The Indian Constitution [G]; Cl.8 Ch.2: Understanding Secularism [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_e7df0d3f557e",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Markets Around Us",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_01096e723a61",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "A Shirt in the Market",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_2d7009a158cd",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Struggles for Equality",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_478cc82222e8",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "The Indian Constitution",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_955f70c697f9",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "Understanding Secularism",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_6338de33f529",
+    "date": "2027-01-06",
+    "day": "Wednesday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.8 Ch.3: Why Do We Need a Parliament? [G]; Cl.8 Ch.4: Understanding Laws [S]; Cl.8 Ch.5: Judiciary [G]; Cl.8 Ch.6: Understanding Our Criminal Justice System [S]; Cl.8 Ch.7: Understanding Marginalisation [S]; Cl.8 Ch.8: Confronting Marginalisation [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_8e1bc6290bad",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Why Do We Need a Parliament?",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_4dbf0d9957e3",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Understanding Laws",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_e01f0bdcba0c",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Judiciary",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ccd0098878d0",
+        "book": "Cl.8",
+        "chapterNo": "6",
+        "title": "Understanding Our Criminal Justice System",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_7bd33a56e26f",
+        "book": "Cl.8",
+        "chapterNo": "7",
+        "title": "Understanding Marginalisation",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_55aef3ff114f",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Confronting Marginalisation",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_c3aa8cec22be",
+    "date": "2027-01-07",
+    "day": "Thursday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.9 Ch.1: What is Democracy? Why Democracy? [G]; Cl.9 Ch.2: Constitutional Design [G]; Cl.9 Ch.3: Electoral Politics [O]; Cl.9 Ch.4: Working of Institutions [G]; Cl.9 Ch.5: Democratic Rights [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_7589fb1e2670",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "What is Democracy? Why Democracy?",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9b58c5bfe4fd",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "Constitutional Design",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f6f607b93ff1",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Electoral Politics",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_30f4464c1875",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Working of Institutions",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_02f0e3b6f722",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "Democratic Rights",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_341cc82fe94e",
+    "date": "2027-01-08",
+    "day": "Friday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.10 Ch.1: Power Sharing [S]; Cl.10 Ch.2: Federalism [G]; Cl.10 Ch.3: Democracy and Diversity [S]; Cl.10 Ch.4: Gender, Religion and Caste [G]; Cl.10 Ch.5: Popular Struggles and Movements [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_5ff810c3eca2",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Power Sharing",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_dc51e6c20859",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Federalism",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_b0815b7db961",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Democracy and Diversity",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_5c47e2879682",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Gender, Religion and Caste",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_a9e982047621",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Popular Struggles and Movements",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_de5ca91a9904",
+    "date": "2027-01-09",
+    "day": "Saturday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.10 Ch.6: Political Parties [G]; Cl.10 Ch.7: Outcomes of Democracy [G]; Cl.10 Ch.8: Challenges to Democracy [G]; MH Ch.1: Maharashtra State Legislature [G]; MH Ch.2: Panchayati Raj in Maharashtra [S]; MH Ch.3: Urban Local Bodies [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_554305be2629",
+        "book": "Cl.10",
+        "chapterNo": "6",
+        "title": "Political Parties",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_e6ba53f4faa5",
+        "book": "Cl.10",
+        "chapterNo": "7",
+        "title": "Outcomes of Democracy",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_e6d51ad42517",
+        "book": "Cl.10",
+        "chapterNo": "8",
+        "title": "Challenges to Democracy",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_80d3ec399f5f",
+        "book": "MH",
+        "chapterNo": "1",
+        "title": "Maharashtra State Legislature",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_12bac5ff92ed",
+        "book": "MH",
+        "chapterNo": "2",
+        "title": "Panchayati Raj in Maharashtra",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_593e85ad2602",
+        "book": "MH",
+        "chapterNo": "3",
+        "title": "Urban Local Bodies",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_0f80bfb4b453",
+    "date": "2027-01-10",
+    "day": "Sunday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_8ea5db622ae0",
+    "date": "2027-01-10",
+    "day": "Sunday",
+    "week": "Week 6",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_8911fc29f975",
+    "date": "2027-01-11",
+    "day": "Monday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: MH Ch.4: State Election Commission [G]; Cl.11-PT Ch.1: Political Theory: An Introduction [G]; Cl.11-PT Ch.2: Freedom [G]; Cl.11-PT Ch.3: Equality [G]; Cl.11-PT Ch.4: Social Justice [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_840bd1d450af",
+        "book": "MH",
+        "chapterNo": "4",
+        "title": "State Election Commission",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d251df1cebae",
+        "book": "Cl.11-PT",
+        "chapterNo": "1",
+        "title": "Political Theory: An Introduction",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_b92eba7a279b",
+        "book": "Cl.11-PT",
+        "chapterNo": "2",
+        "title": "Freedom",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_90136c014a15",
+        "book": "Cl.11-PT",
+        "chapterNo": "3",
+        "title": "Equality",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_abe0c0102ac9",
+        "book": "Cl.11-PT",
+        "chapterNo": "4",
+        "title": "Social Justice",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_a223cc5467be",
+    "date": "2027-01-12",
+    "day": "Tuesday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.11-PT Ch.5: Rights [G]; Cl.11-PT Ch.6: Citizenship [G]; Cl.11-PT Ch.7: Nationalism [O]; Cl.11-PT Ch.8: Secularism [O]; Cl.11-PT Ch.9: Peace [G]; Cl.11-PT Ch.10: Development [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_03d26f702be7",
+        "book": "Cl.11-PT",
+        "chapterNo": "5",
+        "title": "Rights",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_12302d8bb837",
+        "book": "Cl.11-PT",
+        "chapterNo": "6",
+        "title": "Citizenship",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9508f2102c2d",
+        "book": "Cl.11-PT",
+        "chapterNo": "7",
+        "title": "Nationalism",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_9f2dab553267",
+        "book": "Cl.11-PT",
+        "chapterNo": "8",
+        "title": "Secularism",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_1a94ea9eb09b",
+        "book": "Cl.11-PT",
+        "chapterNo": "9",
+        "title": "Peace",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9a1e4adb83fa",
+        "book": "Cl.11-PT",
+        "chapterNo": "10",
+        "title": "Development",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_c46100a78174",
+    "date": "2027-01-13",
+    "day": "Wednesday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.11-ICW Ch.1: Constitution: Why and How? [G]; Cl.11-ICW Ch.2: Rights in the Indian Constitution [G]; Cl.11-ICW Ch.3: Election and Representation [G]; Cl.11-ICW Ch.4: Executive [G]; Cl.11-ICW Ch.5: Legislature [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_8ed90de37882",
+        "book": "Cl.11-ICW",
+        "chapterNo": "1",
+        "title": "Constitution: Why and How?",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_84806b1c9e90",
+        "book": "Cl.11-ICW",
+        "chapterNo": "2",
+        "title": "Rights in the Indian Constitution",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_2005edb52d79",
+        "book": "Cl.11-ICW",
+        "chapterNo": "3",
+        "title": "Election and Representation",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_0ccda51da88b",
+        "book": "Cl.11-ICW",
+        "chapterNo": "4",
+        "title": "Executive",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_355c38c6cade",
+        "book": "Cl.11-ICW",
+        "chapterNo": "5",
+        "title": "Legislature",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_998dbd5d3c3d",
+    "date": "2027-01-14",
+    "day": "Thursday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.11-ICW Ch.6: Judiciary [G]; Cl.11-ICW Ch.7: Federalism [G]; Cl.11-ICW Ch.8: Local Governments [G]; Cl.11-ICW Ch.9: Constitution as a Living Document [O]; Cl.11-ICW Ch.10: The Philosophy of the Constitution [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_f4cda30bc4ee",
+        "book": "Cl.11-ICW",
+        "chapterNo": "6",
+        "title": "Judiciary",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_c898ed3fcc3b",
+        "book": "Cl.11-ICW",
+        "chapterNo": "7",
+        "title": "Federalism",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_01c2c92f7779",
+        "book": "Cl.11-ICW",
+        "chapterNo": "8",
+        "title": "Local Governments",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_4bcdcc9d8477",
+        "book": "Cl.11-ICW",
+        "chapterNo": "9",
+        "title": "Constitution as a Living Document",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_fd7edc9c7c17",
+        "book": "Cl.11-ICW",
+        "chapterNo": "10",
+        "title": "The Philosophy of the Constitution",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_96f3a27b78ae",
+    "date": "2027-01-15",
+    "day": "Friday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.12-CW P Ch.1: The Cold War Era [S]; Cl.12-CW P Ch.2: The End of Bipolarity [S]; Cl.12-CW P Ch.3: US Hegemony in World Politics [S]; Cl.12-CW P Ch.4: Alternative Centres of Power [S]; Cl.12-CW P Ch.5: Contemporary South Asia [S]; Cl.12-CW P Ch.6: International Organisations [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a39c4697c2d4",
+        "book": "Cl.12-CW P",
+        "chapterNo": "1",
+        "title": "The Cold War Era",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_b890f8b82d5a",
+        "book": "Cl.12-CW P",
+        "chapterNo": "2",
+        "title": "The End of Bipolarity",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c79df2e973b2",
+        "book": "Cl.12-CW P",
+        "chapterNo": "3",
+        "title": "US Hegemony in World Politics",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c2438fcdcd6a",
+        "book": "Cl.12-CW P",
+        "chapterNo": "4",
+        "title": "Alternative Centres of Power",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_a71da8c74e6e",
+        "book": "Cl.12-CW P",
+        "chapterNo": "5",
+        "title": "Contemporary South Asia",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_1f3b7f7c25f8",
+        "book": "Cl.12-CW P",
+        "chapterNo": "6",
+        "title": "International Organisations",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_9344aee0138b",
+    "date": "2027-01-16",
+    "day": "Saturday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.12-CW P Ch.7: Security in Contemporary World [S]; Cl.12-CW P Ch.8: Environment and Natural Resources [G]; Cl.12-CW P Ch.9: Globalisation [O]; Cl.12-PII Ch.1: Challenges of Nation Building [O]; Cl.12-PII Ch.2: Era of One-Party Dominance [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_678ae74c4b7b",
+        "book": "Cl.12-CW P",
+        "chapterNo": "7",
+        "title": "Security in Contemporary World",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_dce30527b149",
+        "book": "Cl.12-CW P",
+        "chapterNo": "8",
+        "title": "Environment and Natural Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_336325df495e",
+        "book": "Cl.12-CW P",
+        "chapterNo": "9",
+        "title": "Globalisation",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_4868f4e0729b",
+        "book": "Cl.12-PII",
+        "chapterNo": "1",
+        "title": "Challenges of Nation Building",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_79f5c4f16d52",
+        "book": "Cl.12-PII",
+        "chapterNo": "2",
+        "title": "Era of One-Party Dominance",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_cf45d21c4411",
+    "date": "2027-01-17",
+    "day": "Sunday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_2327d66a00b6",
+    "date": "2027-01-17",
+    "day": "Sunday",
+    "week": "Week 7",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_30b7cf5519a1",
+    "date": "2027-01-18",
+    "day": "Monday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Polity",
+    "task": "FASTTRACK R1: Cl.12-PII Ch.3: Politics of Planned Development [S]; Cl.12-PII Ch.4: India's External Relations [S]; Cl.12-PII Ch.5: Challenges to and Restoration of the Congress System [S]; Cl.12-PII Ch.6: The Crisis of Democratic Order [S]; Cl.12-PII Ch.7: Regional Aspirations [S]; Cl.12-PII Ch.8: Recent Developments in Indian Politics [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_c403486e0e5c",
+        "book": "Cl.12-PII",
+        "chapterNo": "3",
+        "title": "Politics of Planned Development",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_33126fd9666d",
+        "book": "Cl.12-PII",
+        "chapterNo": "4",
+        "title": "India's External Relations",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_a2479f2ac1b9",
+        "book": "Cl.12-PII",
+        "chapterNo": "5",
+        "title": "Challenges to and Restoration of the Congress System",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_0d0cdf398f18",
+        "book": "Cl.12-PII",
+        "chapterNo": "6",
+        "title": "The Crisis of Democratic Order",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_782a920e1f8e",
+        "book": "Cl.12-PII",
+        "chapterNo": "7",
+        "title": "Regional Aspirations",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ac96211036c0",
+        "book": "Cl.12-PII",
+        "chapterNo": "8",
+        "title": "Recent Developments in Indian Politics",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_be042817fd1c",
+    "date": "2027-01-19",
+    "day": "Tuesday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.6 Ch.1: Food: Where Does It Come From? [S]; Cl.6 Ch.2: Components of Food [S]; Cl.6 Ch.3: Fibre to Fabric [S]; Cl.6 Ch.4: Sorting Materials into Groups [S]; Cl.6 Ch.5: Separation of Substances [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_d46c34bbeccb",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "Food: Where Does It Come From?",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_1da776ee6a41",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "Components of Food",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_bb654679381e",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "Fibre to Fabric",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_4a094d626b85",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "Sorting Materials into Groups",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_95a4805ea58a",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Separation of Substances",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_f617e3dcfd1d",
+    "date": "2027-01-20",
+    "day": "Wednesday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.6 Ch.6: Changes Around Us [G]; Cl.6 Ch.7: Getting to Know Plants [G]; Cl.6 Ch.8: Body Movements [S]; Cl.6 Ch.9: The Living Organisms and Their Surroundings [S]; Cl.6 Ch.10: Motion and Measurement of Distances [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_0ca13c263a34",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Changes Around Us",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_f98aa2543707",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Getting to Know Plants",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_c190b1ecdac2",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Body Movements",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_edf91e45b6be",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "The Living Organisms and Their Surroundings",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_2e341c2a40b6",
+        "book": "Cl.6",
+        "chapterNo": "10",
+        "title": "Motion and Measurement of Distances",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_a4cefaab9ec8",
+    "date": "2027-01-21",
+    "day": "Thursday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.6 Ch.11: Light, Shadows and Reflections [S]; Cl.6 Ch.12: Electricity and Circuits [S]; Cl.6 Ch.13: Fun with Magnets [S]; Cl.6 Ch.14: Water [G]; Cl.6 Ch.15: Air Around Us [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_efc5a5b42fdf",
+        "book": "Cl.6",
+        "chapterNo": "11",
+        "title": "Light, Shadows and Reflections",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_e28dd7ccba89",
+        "book": "Cl.6",
+        "chapterNo": "12",
+        "title": "Electricity and Circuits",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_81bf40897a7f",
+        "book": "Cl.6",
+        "chapterNo": "13",
+        "title": "Fun with Magnets",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6e2e124142a8",
+        "book": "Cl.6",
+        "chapterNo": "14",
+        "title": "Water",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_081aa1176161",
+        "book": "Cl.6",
+        "chapterNo": "15",
+        "title": "Air Around Us",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_6d15b87b863d",
+    "date": "2027-01-22",
+    "day": "Friday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.6 Ch.16: Garbage In, Garbage Out [S]; Cl.7 Ch.1: Nutrition in Plants [S]; Cl.7 Ch.2: Nutrition in Animals [O]; Cl.7 Ch.3: Fibre to Fabric [S]; Cl.7 Ch.4: Heat [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_69d65167dbae",
+        "book": "Cl.6",
+        "chapterNo": "16",
+        "title": "Garbage In, Garbage Out",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_25fb807c4518",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "Nutrition in Plants",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_725cb931bac6",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Nutrition in Animals",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "u_cdfb94ce69c2",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "Fibre to Fabric",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_05156ee2de83",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Heat",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_66289e7425ae",
+    "date": "2027-01-23",
+    "day": "Saturday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.7 Ch.5: Acids, Bases and Salts [S]; Cl.7 Ch.6: Physical and Chemical Changes [O]; Cl.7 Ch.7: Weather, Climate and Adaptations of Animals [S]; Cl.7 Ch.8: Winds, Storms and Cyclones [S]; Cl.7 Ch.9: Soil [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_420d578af273",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Acids, Bases and Salts",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_f4ea9b6819c4",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "Physical and Chemical Changes",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_97a1065edf02",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Weather, Climate and Adaptations of Animals",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_5014c79161ec",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Winds, Storms and Cyclones",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_8be37161104b",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "Soil",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_32a1585d0106",
+    "date": "2027-01-24",
+    "day": "Sunday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_5a694827d6cd",
+    "date": "2027-01-24",
+    "day": "Sunday",
+    "week": "Week 8",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_ffffac074648",
+    "date": "2027-01-25",
+    "day": "Monday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.7 Ch.10: Respiration in Organisms [S]; Cl.7 Ch.11: Transportation in Animals and Plants [S]; Cl.7 Ch.12: Reproduction in Plants [O]; Cl.7 Ch.13: Motion and Time [G]; Cl.7 Ch.14: Electric Current and its Effects [G]; Cl.7 Ch.15: Light [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_bf81b2a01e84",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Respiration in Organisms",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_9054c38d563b",
+        "book": "Cl.7",
+        "chapterNo": "11",
+        "title": "Transportation in Animals and Plants",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_e1da960d7f4a",
+        "book": "Cl.7",
+        "chapterNo": "12",
+        "title": "Reproduction in Plants",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_96204b5118be",
+        "book": "Cl.7",
+        "chapterNo": "13",
+        "title": "Motion and Time",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_fd6a17ed84e4",
+        "book": "Cl.7",
+        "chapterNo": "14",
+        "title": "Electric Current and its Effects",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_7a3419756c71",
+        "book": "Cl.7",
+        "chapterNo": "15",
+        "title": "Light",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_2976869ccc5b",
+    "date": "2027-01-26",
+    "day": "Tuesday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.7 Ch.16: Water: A Precious Resource [S]; Cl.7 Ch.17: Forests: Our Lifeline [S]; Cl.7 Ch.18: Wastewater Story [S]; Cl.8 Ch.1: Crop Production and Management [O]; Cl.8 Ch.2: Microorganisms: Friend and Foe [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_5cc79081a331",
+        "book": "Cl.7",
+        "chapterNo": "16",
+        "title": "Water: A Precious Resource",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_cd3c0c45c8b0",
+        "book": "Cl.7",
+        "chapterNo": "17",
+        "title": "Forests: Our Lifeline",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_66c712263a4b",
+        "book": "Cl.7",
+        "chapterNo": "18",
+        "title": "Wastewater Story",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_8523bd1a5433",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "Crop Production and Management",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_92e73b0c0751",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "Microorganisms: Friend and Foe",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_e5263203fe8b",
+    "date": "2027-01-27",
+    "day": "Wednesday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.8 Ch.3: Synthetic Fibres and Plastics [S]; Cl.8 Ch.4: Materials: Metals and Non-Metals [S]; Cl.8 Ch.5: Coal and Petroleum [S]; Cl.8 Ch.6: Combustion and Flame [S]; Cl.8 Ch.7: Conservation of Plants and Animals [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_3de6f86ce37f",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Synthetic Fibres and Plastics",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_36605a99c8ab",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Materials: Metals and Non-Metals",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_728c29f81a1d",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Coal and Petroleum",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_e54e2458b7a6",
+        "book": "Cl.8",
+        "chapterNo": "6",
+        "title": "Combustion and Flame",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_738002869a73",
+        "book": "Cl.8",
+        "chapterNo": "7",
+        "title": "Conservation of Plants and Animals",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_b7c792ab0417",
+    "date": "2027-01-28",
+    "day": "Thursday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.8 Ch.8: Cell - Structure and Functions [G]; Cl.8 Ch.9: Reproduction in Animals [O]; Cl.8 Ch.10: Reaching the Age of Adolescence [S]; Cl.8 Ch.11: Force and Pressure [G]; Cl.8 Ch.12: Friction [O]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b2362e978ced",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Cell - Structure and Functions",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_870d1ca84834",
+        "book": "Cl.8",
+        "chapterNo": "9",
+        "title": "Reproduction in Animals",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "u_8b43771bf9c6",
+        "book": "Cl.8",
+        "chapterNo": "10",
+        "title": "Reaching the Age of Adolescence",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ca7620e89e5b",
+        "book": "Cl.8",
+        "chapterNo": "11",
+        "title": "Force and Pressure",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_ffa43de39e9f",
+        "book": "Cl.8",
+        "chapterNo": "12",
+        "title": "Friction",
+        "marker": "O",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_778d674b31bb",
+    "date": "2027-01-29",
+    "day": "Friday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.8 Ch.13: Sound [G]; Cl.8 Ch.14: Chemical Effects of Electric Current [O]; Cl.8 Ch.15: Some Natural Phenomena [O]; Cl.8 Ch.16: Light [G]; Cl.8 Ch.17: Stars and the Solar System [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_a834f51e374e",
+        "book": "Cl.8",
+        "chapterNo": "13",
+        "title": "Sound",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_e7b5b319107b",
+        "book": "Cl.8",
+        "chapterNo": "14",
+        "title": "Chemical Effects of Electric Current",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "u_84d67842df5e",
+        "book": "Cl.8",
+        "chapterNo": "15",
+        "title": "Some Natural Phenomena",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "u_f1e3a58e43bf",
+        "book": "Cl.8",
+        "chapterNo": "16",
+        "title": "Light",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_207c90f7746b",
+        "book": "Cl.8",
+        "chapterNo": "17",
+        "title": "Stars and the Solar System",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_0f0196d71a24",
+    "date": "2027-01-30",
+    "day": "Saturday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.8 Ch.18: Pollution of Air and Water [G]; Cl.9 Ch.1: Matter in Our Surroundings [S]; Cl.9 Ch.2: Is Matter Around Us Pure? [S]; Cl.9 Ch.3: Atoms and Molecules [S]; Cl.9 Ch.4: Structure of the Atom [G]; Cl.9 Ch.5: The Fundamental Unit of Life [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_df4b9a3f75b2",
+        "book": "Cl.8",
+        "chapterNo": "18",
+        "title": "Pollution of Air and Water",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_41d211380922",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "Matter in Our Surroundings",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_242b76772eb1",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "Is Matter Around Us Pure?",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_3dac2b0a60e4",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Atoms and Molecules",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_06272b4e2ce6",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Structure of the Atom",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_233740f26ffd",
+        "book": "Cl.9",
+        "chapterNo": "5",
+        "title": "The Fundamental Unit of Life",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_0ff07e7e1c79",
+    "date": "2027-01-31",
+    "day": "Sunday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_3521764ec5eb",
+    "date": "2027-01-31",
+    "day": "Sunday",
+    "week": "Week 9",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_650b47bcf19c",
+    "date": "2027-02-01",
+    "day": "Monday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.9 Ch.6: Tissues [S]; Cl.9 Ch.7: Diversity in Living Organisms [S]; Cl.9 Ch.8: Motion [G]; Cl.9 Ch.9: Force and Laws of Motion [G]; Cl.9 Ch.10: Gravitation [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_07eed557544e",
+        "book": "Cl.9",
+        "chapterNo": "6",
+        "title": "Tissues",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_3d3f629ec5e0",
+        "book": "Cl.9",
+        "chapterNo": "7",
+        "title": "Diversity in Living Organisms",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c941f36f229c",
+        "book": "Cl.9",
+        "chapterNo": "8",
+        "title": "Motion",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_a489bec6ea84",
+        "book": "Cl.9",
+        "chapterNo": "9",
+        "title": "Force and Laws of Motion",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_cc56cb6622b3",
+        "book": "Cl.9",
+        "chapterNo": "10",
+        "title": "Gravitation",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_31d1febcd64f",
+    "date": "2027-02-02",
+    "day": "Tuesday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.9 Ch.11: Work and Energy [G]; Cl.9 Ch.12: Sound [G]; Cl.9 Ch.13: Why Do We Fall Ill? [S]; Cl.9 Ch.14: Natural Resources [G]; Cl.9 Ch.15: Improvement in Food Resources [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_c417121db6e1",
+        "book": "Cl.9",
+        "chapterNo": "11",
+        "title": "Work and Energy",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_a070745589d0",
+        "book": "Cl.9",
+        "chapterNo": "12",
+        "title": "Sound",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_736d0e8c9ab0",
+        "book": "Cl.9",
+        "chapterNo": "13",
+        "title": "Why Do We Fall Ill?",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ec18560a2fdd",
+        "book": "Cl.9",
+        "chapterNo": "14",
+        "title": "Natural Resources",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_af68e20d89e6",
+        "book": "Cl.9",
+        "chapterNo": "15",
+        "title": "Improvement in Food Resources",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_d65de9a458db",
+    "date": "2027-02-03",
+    "day": "Wednesday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.10 Ch.1: Chemical Reactions and Equations [S]; Cl.10 Ch.2: Acids, Bases and Salts [S]; Cl.10 Ch.3: Metals and Non-Metals [S]; Cl.10 Ch.4: Carbon and its Compounds [G]; Cl.10 Ch.5: Periodic Classification of Elements [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_7bbf79cfeba7",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Chemical Reactions and Equations",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_f943c0bdd315",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Acids, Bases and Salts",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_aed5f68f0eca",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Metals and Non-Metals",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_7a6803f5c45f",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Carbon and its Compounds",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_747f62ac616d",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Periodic Classification of Elements",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_8b5f87e80be0",
+    "date": "2027-02-04",
+    "day": "Thursday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.10 Ch.6: Life Processes [G]; Cl.10 Ch.7: Control and Coordination [O]; Cl.10 Ch.8: How do Organisms Reproduce? [S]; Cl.10 Ch.9: Heredity and Evolution [S]; Cl.10 Ch.10: Light - Reflection and Refraction [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_f129b63c95ad",
+        "book": "Cl.10",
+        "chapterNo": "6",
+        "title": "Life Processes",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_1110b185ccca",
+        "book": "Cl.10",
+        "chapterNo": "7",
+        "title": "Control and Coordination",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_6882f4445c54",
+        "book": "Cl.10",
+        "chapterNo": "8",
+        "title": "How do Organisms Reproduce?",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_b1ec2826a7c5",
+        "book": "Cl.10",
+        "chapterNo": "9",
+        "title": "Heredity and Evolution",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_4561c838a71c",
+        "book": "Cl.10",
+        "chapterNo": "10",
+        "title": "Light - Reflection and Refraction",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_18b31112882a",
+    "date": "2027-02-05",
+    "day": "Friday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Science",
+    "task": "FASTTRACK R1: Cl.10 Ch.11: The Human Eye and the Colourful World [S]; Cl.10 Ch.12: Electricity [G]; Cl.10 Ch.13: Magnetic Effects of Electric Current [S]; Cl.10 Ch.14: Sources of Energy [G]; Cl.10 Ch.15: Our Environment [G]; Cl.10 Ch.16: Management of Natural Resources [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_c8ad9a2d1eb4",
+        "book": "Cl.10",
+        "chapterNo": "11",
+        "title": "The Human Eye and the Colourful World",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_42c1e362deec",
+        "book": "Cl.10",
+        "chapterNo": "12",
+        "title": "Electricity",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_fdeac3622508",
+        "book": "Cl.10",
+        "chapterNo": "13",
+        "title": "Magnetic Effects of Electric Current",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_ea6d182c5d9f",
+        "book": "Cl.10",
+        "chapterNo": "14",
+        "title": "Sources of Energy",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_89f7744d79d5",
+        "book": "Cl.10",
+        "chapterNo": "15",
+        "title": "Our Environment",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_22c3e5730b7f",
+        "book": "Cl.10",
+        "chapterNo": "16",
+        "title": "Management of Natural Resources",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_3ca2cf7fd691",
+    "date": "2027-02-06",
+    "day": "Saturday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Economics",
+    "task": "FASTTRACK R1: Cl.9 Ch.1: The Story of Village Palampur [S]; Cl.9 Ch.2: People as Resource [G]; Cl.9 Ch.3: Poverty as a Challenge [G]; Cl.9 Ch.4: Food Security in India [G]; Cl.10 Ch.1: Development [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_2802e24501d3",
+        "book": "Cl.9",
+        "chapterNo": "1",
+        "title": "The Story of Village Palampur",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_44fc691876db",
+        "book": "Cl.9",
+        "chapterNo": "2",
+        "title": "People as Resource",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_de21e6cfef24",
+        "book": "Cl.9",
+        "chapterNo": "3",
+        "title": "Poverty as a Challenge",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_e9741eeb1c25",
+        "book": "Cl.9",
+        "chapterNo": "4",
+        "title": "Food Security in India",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_9d57f2e8cb59",
+        "book": "Cl.10",
+        "chapterNo": "1",
+        "title": "Development",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_42c368fcb9bf",
+    "date": "2027-02-07",
+    "day": "Sunday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_3877a45639d4",
+    "date": "2027-02-07",
+    "day": "Sunday",
+    "week": "Week 10",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_738152efe073",
+    "date": "2027-02-08",
+    "day": "Monday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Economics",
+    "task": "FASTTRACK R1: Cl.10 Ch.2: Sectors of the Indian Economy [O]; Cl.10 Ch.3: Money and Credit [O]; Cl.10 Ch.4: Globalisation and the Indian Economy [O]; Cl.10 Ch.5: Consumer Rights [G]; Cl.11-12 Ch.Sel.: Indian Economic Development - selected chapters [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_4fe2987a3074",
+        "book": "Cl.10",
+        "chapterNo": "2",
+        "title": "Sectors of the Indian Economy",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_905d224d0833",
+        "book": "Cl.10",
+        "chapterNo": "3",
+        "title": "Money and Credit",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_600e5fc43aec",
+        "book": "Cl.10",
+        "chapterNo": "4",
+        "title": "Globalisation and the Indian Economy",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_e8d19e3c5e20",
+        "book": "Cl.10",
+        "chapterNo": "5",
+        "title": "Consumer Rights",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_7919856d6a27",
+        "book": "Cl.11-12",
+        "chapterNo": "Sel.",
+        "title": "Indian Economic Development - selected chapters",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_a97c2d06d494",
+    "date": "2027-02-09",
+    "day": "Tuesday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Economics",
+    "task": "FASTTRACK R1: Cl.11-IED Ch.1: Indian Economy on the Eve of Independence [O]; Cl.11-IED Ch.2: Indian Economy 1950-1990 [G]; Cl.11-IED Ch.3: Liberalisation, Privatisation and Globalisation: An Appraisal [O]; Cl.11-IED Ch.4: Poverty [G]; Cl.11-IED Ch.5: Human Capital Formation in India [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_20b8f4edab3a",
+        "book": "Cl.11-IED",
+        "chapterNo": "1",
+        "title": "Indian Economy on the Eve of Independence",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_b67cbdc7cefd",
+        "book": "Cl.11-IED",
+        "chapterNo": "2",
+        "title": "Indian Economy 1950-1990",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_d34392e46e63",
+        "book": "Cl.11-IED",
+        "chapterNo": "3",
+        "title": "Liberalisation, Privatisation and Globalisation: An Appraisal",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_6216d867c632",
+        "book": "Cl.11-IED",
+        "chapterNo": "4",
+        "title": "Poverty",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_6edc50e50ebf",
+        "book": "Cl.11-IED",
+        "chapterNo": "5",
+        "title": "Human Capital Formation in India",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_033628a31ab0",
+    "date": "2027-02-10",
+    "day": "Wednesday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Economics",
+    "task": "FASTTRACK R1: Cl.11-IED Ch.6: Rural Development [G]; Cl.11-IED Ch.7: Employment: Growth, Informalisation and Other Issues [G]; Cl.11-IED Ch.8: Infrastructure [G]; Cl.11-IED Ch.9: Environment and Sustainable Development [G]; Cl.11-IED Ch.10: Comparative Development Experience of India and its Neighbours [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_1e51a317f834",
+        "book": "Cl.11-IED",
+        "chapterNo": "6",
+        "title": "Rural Development",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_c9113e7b7b43",
+        "book": "Cl.11-IED",
+        "chapterNo": "7",
+        "title": "Employment: Growth, Informalisation and Other Issues",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_5612f9f3117f",
+        "book": "Cl.11-IED",
+        "chapterNo": "8",
+        "title": "Infrastructure",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_fed0eaba58de",
+        "book": "Cl.11-IED",
+        "chapterNo": "9",
+        "title": "Environment and Sustainable Development",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_3572a829590e",
+        "book": "Cl.11-IED",
+        "chapterNo": "10",
+        "title": "Comparative Development Experience of India and its Neighbours",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_ba06681fb429",
+    "date": "2027-02-11",
+    "day": "Thursday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Economics",
+    "task": "FASTTRACK R1: Cl.12-Mac ro Ch.1: National Income Accounting [S]; Cl.12-Mac ro Ch.2: Money and Banking [S]; Cl.12-Mac ro Ch.3: Determination of Income and Employment [O]; Cl.12-Mac ro Ch.4: Government Budget and the Economy [O]; Cl.12-Mac ro Ch.5: Open Economy Macroeconomics [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_8529ab1891b8",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "1",
+        "title": "National Income Accounting",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_6859272e081c",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "2",
+        "title": "Money and Banking",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_c877154ef12d",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "3",
+        "title": "Determination of Income and Employment",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_c64b9e91eec4",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "4",
+        "title": "Government Budget and the Economy",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_7b694102259c",
+        "book": "Cl.12-Mac ro",
+        "chapterNo": "5",
+        "title": "Open Economy Macroeconomics",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_4c8d5c5b8371",
+    "date": "2027-02-12",
+    "day": "Friday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: CSAT Ch.4: Ratio and Proportion (advanced) [G]; CSAT Ch.5: Simple and Compound Interest [G]; CSAT Ch.6: Percentage, Profit and Loss (advanced) [G]; CSAT Ch.7: Permutation and Combination [S]; CSAT Ch.8: Probability [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_fa8a6f588684",
+        "book": "CSAT",
+        "chapterNo": "4",
+        "title": "Ratio and Proportion (advanced)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_41cdd306cc39",
+        "book": "CSAT",
+        "chapterNo": "5",
+        "title": "Simple and Compound Interest",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ffce729c0db6",
+        "book": "CSAT",
+        "chapterNo": "6",
+        "title": "Percentage, Profit and Loss (advanced)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_599ac92400d5",
+        "book": "CSAT",
+        "chapterNo": "7",
+        "title": "Permutation and Combination",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_bf33d26aa26b",
+        "book": "CSAT",
+        "chapterNo": "8",
+        "title": "Probability",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_330f65c69eb6",
+    "date": "2027-02-13",
+    "day": "Saturday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: CSAT Ch.9: Data Interpretation [G]; CSAT Ch.10: Logical Reasoning [G]; Cl.6 Ch.1: Knowing Our Numbers [O]; Cl.6 Ch.2: Whole Numbers [G]; Cl.6 Ch.3: Playing with Numbers [G]; Cl.6 Ch.4: Basic Geometrical Ideas [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_41f7dbf86a77",
+        "book": "CSAT",
+        "chapterNo": "9",
+        "title": "Data Interpretation",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_81b668c29567",
+        "book": "CSAT",
+        "chapterNo": "10",
+        "title": "Logical Reasoning",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_4673df8fbada",
+        "book": "Cl.6",
+        "chapterNo": "1",
+        "title": "Knowing Our Numbers",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "u_6ca57ca14995",
+        "book": "Cl.6",
+        "chapterNo": "2",
+        "title": "Whole Numbers",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_5bab74821ca9",
+        "book": "Cl.6",
+        "chapterNo": "3",
+        "title": "Playing with Numbers",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_f0782e5b5305",
+        "book": "Cl.6",
+        "chapterNo": "4",
+        "title": "Basic Geometrical Ideas",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_9b0a3ea8c594",
+    "date": "2027-02-14",
+    "day": "Sunday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_6796e6d66b4a",
+    "date": "2027-02-14",
+    "day": "Sunday",
+    "week": "Week 11",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_5d85157ef90f",
+    "date": "2027-02-15",
+    "day": "Monday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.6 Ch.5: Understanding Elementary Shapes [S]; Cl.6 Ch.6: Integers [S]; Cl.6 Ch.7: Fractions [S]; Cl.6 Ch.8: Decimals [S]; Cl.6 Ch.9: Data Handling [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_cbe8620a03c1",
+        "book": "Cl.6",
+        "chapterNo": "5",
+        "title": "Understanding Elementary Shapes",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_fe6bd0afd6bf",
+        "book": "Cl.6",
+        "chapterNo": "6",
+        "title": "Integers",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_3f7fac75bd99",
+        "book": "Cl.6",
+        "chapterNo": "7",
+        "title": "Fractions",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_d25e28624543",
+        "book": "Cl.6",
+        "chapterNo": "8",
+        "title": "Decimals",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_aac53775383e",
+        "book": "Cl.6",
+        "chapterNo": "9",
+        "title": "Data Handling",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_4da35f75051f",
+    "date": "2027-02-16",
+    "day": "Tuesday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.6 Ch.10: Mensuration [S]; Cl.6 Ch.11: Algebra [S]; Cl.6 Ch.12: Ratio and Proportion [G]; Cl.6 Ch.13: Symmetry [S]; Cl.7 Ch.1: Integers [S]; Cl.7 Ch.2: Fractions and Decimals [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_5992ba454263",
+        "book": "Cl.6",
+        "chapterNo": "10",
+        "title": "Mensuration",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_0c7f727558ba",
+        "book": "Cl.6",
+        "chapterNo": "11",
+        "title": "Algebra",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_3050fa701a24",
+        "book": "Cl.6",
+        "chapterNo": "12",
+        "title": "Ratio and Proportion",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_a7782d13e3b6",
+        "book": "Cl.6",
+        "chapterNo": "13",
+        "title": "Symmetry",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_34e0111398f1",
+        "book": "Cl.7",
+        "chapterNo": "1",
+        "title": "Integers",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_f7ff42ff0016",
+        "book": "Cl.7",
+        "chapterNo": "2",
+        "title": "Fractions and Decimals",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_977dd5999150",
+    "date": "2027-02-17",
+    "day": "Wednesday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.7 Ch.3: Data Handling [G]; Cl.7 Ch.4: Simple Equations [S]; Cl.7 Ch.5: Lines and Angles [S]; Cl.7 Ch.6: The Triangle and its Properties [S]; Cl.7 Ch.7: Congruence of Triangles [S]; Cl.7 Ch.8: Comparing Quantities [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_5f9a3126db4b",
+        "book": "Cl.7",
+        "chapterNo": "3",
+        "title": "Data Handling",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_c82bff6997d7",
+        "book": "Cl.7",
+        "chapterNo": "4",
+        "title": "Simple Equations",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_12b4ee6cbc4a",
+        "book": "Cl.7",
+        "chapterNo": "5",
+        "title": "Lines and Angles",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_c79deb669284",
+        "book": "Cl.7",
+        "chapterNo": "6",
+        "title": "The Triangle and its Properties",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_dbfd7ed17eb6",
+        "book": "Cl.7",
+        "chapterNo": "7",
+        "title": "Congruence of Triangles",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_7bde4153b55a",
+        "book": "Cl.7",
+        "chapterNo": "8",
+        "title": "Comparing Quantities",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_adcf875df912",
+    "date": "2027-02-18",
+    "day": "Thursday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.7 Ch.9: Rational Numbers [S]; Cl.7 Ch.10: Practical Geometry [S]; Cl.7 Ch.11: Perimeter and Area [S]; Cl.7 Ch.12: Algebraic Expressions [S]; Cl.7 Ch.13: Exponents and Powers [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_f666b11f0781",
+        "book": "Cl.7",
+        "chapterNo": "9",
+        "title": "Rational Numbers",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_774c28363800",
+        "book": "Cl.7",
+        "chapterNo": "10",
+        "title": "Practical Geometry",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_616a88642ae5",
+        "book": "Cl.7",
+        "chapterNo": "11",
+        "title": "Perimeter and Area",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_105d0e068473",
+        "book": "Cl.7",
+        "chapterNo": "12",
+        "title": "Algebraic Expressions",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_b51d2c3e2be5",
+        "book": "Cl.7",
+        "chapterNo": "13",
+        "title": "Exponents and Powers",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_bba378436719",
+    "date": "2027-02-19",
+    "day": "Friday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.8 Ch.1: Rational Numbers [S]; Cl.8 Ch.2: Linear Equations in One Variable [S]; Cl.8 Ch.3: Understanding Quadrilaterals [S]; Cl.8 Ch.4: Practical Geometry [S]; Cl.8 Ch.5: Data Handling [G]; Cl.8 Ch.6: Squares and Square Roots [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_7a7a2beacfa5",
+        "book": "Cl.8",
+        "chapterNo": "1",
+        "title": "Rational Numbers",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_03311efbc207",
+        "book": "Cl.8",
+        "chapterNo": "2",
+        "title": "Linear Equations in One Variable",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_2c5919088754",
+        "book": "Cl.8",
+        "chapterNo": "3",
+        "title": "Understanding Quadrilaterals",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_fc636f553e65",
+        "book": "Cl.8",
+        "chapterNo": "4",
+        "title": "Practical Geometry",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_cadc358c07df",
+        "book": "Cl.8",
+        "chapterNo": "5",
+        "title": "Data Handling",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_8f6ea742e5b8",
+        "book": "Cl.8",
+        "chapterNo": "6",
+        "title": "Squares and Square Roots",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_0a21c107e1d4",
+    "date": "2027-02-20",
+    "day": "Saturday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maths/CSAT",
+    "task": "FASTTRACK R1: Cl.8 Ch.7: Cubes and Cube Roots [S]; Cl.8 Ch.8: Comparing Quantities (%, Profit-Loss, Interest) [G]; Cl.8 Ch.9: Algebraic Expressions and Identities [S]; Cl.8 Ch.10: Direct and Inverse Proportions [S]; Cl.8 Ch.11: Mensuration [S]; Cl.8 Ch.12: Exponents and Powers [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "u_2b4aa832cd0e",
+        "book": "Cl.8",
+        "chapterNo": "7",
+        "title": "Cubes and Cube Roots",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_473a9dd855a0",
+        "book": "Cl.8",
+        "chapterNo": "8",
+        "title": "Comparing Quantities (%, Profit-Loss, Interest)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "u_bb2fb8105c8d",
+        "book": "Cl.8",
+        "chapterNo": "9",
+        "title": "Algebraic Expressions and Identities",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_2e0bb18b7826",
+        "book": "Cl.8",
+        "chapterNo": "10",
+        "title": "Direct and Inverse Proportions",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_0524ab698bfe",
+        "book": "Cl.8",
+        "chapterNo": "11",
+        "title": "Mensuration",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "u_3a9f9b4fe78f",
+        "book": "Cl.8",
+        "chapterNo": "12",
+        "title": "Exponents and Powers",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_e0f7d4c28bdb",
+    "date": "2027-02-21",
+    "day": "Sunday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_1636f13725a6",
+    "date": "2027-02-21",
+    "day": "Sunday",
+    "week": "Week 12",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_973e68cc0866",
+    "date": "2027-02-22",
+    "day": "Monday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra History & Civics",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.1: Rise of Shivaji Maharaj and the Maratha Empire [O]; Maharashtra State Board Ch.2: Maratha Administration: Ashtapradhan and Revenue System [G]; Maharashtra State Board Ch.3: Peshwa Period and Expansion of Maratha Power [O]; Maharashtra State Board Ch.4: British Conquest of Maharashtra (Anglo-Maratha Wars) [S]; Maharashtra State Board Ch.5: Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule [G]; Maharashtra State Board Ch.6: Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_da2a8613f3e6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Rise of Shivaji Maharaj and the Maratha Empire",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_4d521c0be6a8",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "Maratha Administration: Ashtapradhan and Revenue System",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_8ddecc84d6a6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Peshwa Period and Expansion of Maratha Power",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_32c676280550",
+        "book": "Maharashtra State Board",
+        "chapterNo": "4",
+        "title": "British Conquest of Maharashtra (Anglo-Maratha Wars)",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_80348f423a93",
+        "book": "Maharashtra State Board",
+        "chapterNo": "5",
+        "title": "Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_043c4a90019c",
+        "book": "Maharashtra State Board",
+        "chapterNo": "6",
+        "title": "Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_615f68874c7b",
+    "date": "2027-02-23",
+    "day": "Tuesday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra History & Civics",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.7: Dr. Babasaheb Ambedkar and the Social Justice Movement [G]; Maharashtra State Board Ch.8: Maharshi Dhondo Keshav Karve and Women's Education [O]; Maharashtra State Board Ch.9: Freedom Movement in Maharashtra (Lokmanya Tilak and others) [G]; Maharashtra State Board Ch.10: Samyukta Maharashtra Movement [S]; Maharashtra State Board Ch.11: Formation of Maharashtra State (1 May 1960) [G]; Maharashtra State Board Ch.12: Cooperative Movement in Maharashtra [S]; Maharashtra State Board Ch.13: Maharashtra's Contribution to Indian Culture, Saints and Literature [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_add45f0a9a0b",
+        "book": "Maharashtra State Board",
+        "chapterNo": "7",
+        "title": "Dr. Babasaheb Ambedkar and the Social Justice Movement",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_c85584ecfc39",
+        "book": "Maharashtra State Board",
+        "chapterNo": "8",
+        "title": "Maharshi Dhondo Keshav Karve and Women's Education",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_36f11f778ad1",
+        "book": "Maharashtra State Board",
+        "chapterNo": "9",
+        "title": "Freedom Movement in Maharashtra (Lokmanya Tilak and others)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_1d653c38f385",
+        "book": "Maharashtra State Board",
+        "chapterNo": "10",
+        "title": "Samyukta Maharashtra Movement",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_23f69f387c4f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "11",
+        "title": "Formation of Maharashtra State (1 May 1960)",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_61b99a8ab018",
+        "book": "Maharashtra State Board",
+        "chapterNo": "12",
+        "title": "Cooperative Movement in Maharashtra",
+        "marker": "S",
+        "matched": true
+      },
+      {
+        "id": "c_50d70809c570",
+        "book": "Maharashtra State Board",
+        "chapterNo": "13",
+        "title": "Maharashtra's Contribution to Indian Culture, Saints and Literature",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_f59be2b7ba88",
+    "date": "2027-02-24",
+    "day": "Wednesday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra Geography",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.1: Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada [G]; Maharashtra State Board Ch.2: River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins [G]; Maharashtra State Board Ch.3: Climate and Rainfall Pattern of Maharashtra [G]; Maharashtra State Board Ch.4: Soil Types of Maharashtra [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_34216d9e6a1f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_6efdd99969c9",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_5027e42230d4",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Climate and Rainfall Pattern of Maharashtra",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_78fadd58588b",
+        "book": "Maharashtra State Board",
+        "chapterNo": "4",
+        "title": "Soil Types of Maharashtra",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_eb38e34b24e2",
+    "date": "2027-02-25",
+    "day": "Thursday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra Geography",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.5: Agriculture and Major Crops of Maharashtra [G]; Maharashtra State Board Ch.6: Minerals and Industries of Maharashtra [O]; Maharashtra State Board Ch.7: Irrigation Projects and Water Management in Maharashtra [G]; Maharashtra State Board Ch.8: Administrative Divisions: Districts and Divisions of Maharashtra [O]; Maharashtra State Board Ch.9: Tourism, Forts and Heritage Sites of Maharashtra [S]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_8e5a733011fb",
+        "book": "Maharashtra State Board",
+        "chapterNo": "5",
+        "title": "Agriculture and Major Crops of Maharashtra",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_fbf5535fe025",
+        "book": "Maharashtra State Board",
+        "chapterNo": "6",
+        "title": "Minerals and Industries of Maharashtra",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_523b5f470a5f",
+        "book": "Maharashtra State Board",
+        "chapterNo": "7",
+        "title": "Irrigation Projects and Water Management in Maharashtra",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_85c8d68fe5d6",
+        "book": "Maharashtra State Board",
+        "chapterNo": "8",
+        "title": "Administrative Divisions: Districts and Divisions of Maharashtra",
+        "marker": "O",
+        "matched": true
+      },
+      {
+        "id": "c_153c3c673399",
+        "book": "Maharashtra State Board",
+        "chapterNo": "9",
+        "title": "Tourism, Forts and Heritage Sites of Maharashtra",
+        "marker": "S",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_90500f367bb2",
+    "date": "2027-02-26",
+    "day": "Friday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra Polity / Local Self-Government",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.1: Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad [G]; Maharashtra State Board Ch.2: Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_b69b77d63986",
+        "book": "Maharashtra State Board",
+        "chapterNo": "1",
+        "title": "Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_ce6228b8ab36",
+        "book": "Maharashtra State Board",
+        "chapterNo": "2",
+        "title": "Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_5023ddf80615",
+    "date": "2027-02-27",
+    "day": "Saturday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Maharashtra Polity / Local Self-Government",
+    "task": "FASTTRACK R1: Maharashtra State Board Ch.3: Urban Local Bodies: Municipal Corporations and Municipal Councils [G]; Maharashtra State Board Ch.4: State Election Commission and Local Body Elections [G]",
+    "isRevision": false,
+    "isMock": false,
+    "chapterRefs": [
+      {
+        "id": "c_ce67e2a5444e",
+        "book": "Maharashtra State Board",
+        "chapterNo": "3",
+        "title": "Urban Local Bodies: Municipal Corporations and Municipal Councils",
+        "marker": "G",
+        "matched": true
+      },
+      {
+        "id": "c_5ac6ca6a181e",
+        "book": "Maharashtra State Board",
+        "chapterNo": "4",
+        "title": "State Election Commission and Local Body Elections",
+        "marker": "G",
+        "matched": true
+      }
+    ]
+  },
+  {
+    "id": "ft_f65b7fa02c7b",
+    "date": "2027-02-28",
+    "day": "Sunday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Evening Rev.",
+    "task": "EVENING REVISION BLOCK (2 hrs): Pomodoro 4x25-min cycles. Re-read ONLY your own chapter summaries from this week (not the textbook) + redo every wrong MCQ from this week's mock. Prioritise [G]-marked chapters first.",
+    "isRevision": true,
+    "isMock": false,
+    "chapterRefs": []
+  },
+  {
+    "id": "ft_0a164e431549",
+    "date": "2027-02-28",
+    "day": "Sunday",
+    "week": "Week 13",
+    "phase": "PHASE A (FASTTRACK) - NCERT FIRST READING - COMPLETE BY 28 FEB 2027",
+    "subject": "Mock",
+    "task": "Full-length/weekly mock test (sectional early on) + review mistakes",
+    "isRevision": false,
+    "isMock": true,
+    "chapterRefs": []
+  }
+]

@@ -4,6 +4,7 @@ import { readFileSync, existsSync, statSync, createReadStream } from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { backupPlugin } from './backup-server.js'
+import { syncPlugin } from './sync-server.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const STATUS_PATH = path.join(__dirname, 'src', 'data', 'mpsc_notification_status.json')
@@ -85,9 +86,23 @@ export default defineConfig({
     react(),
     mpscNotificationPlugin(),
     apkReleasesPlugin(),
+    // Stamps a fresh build-time query string onto the service worker
+    // registration URL on every production build -- a changed registration
+    // URL is what makes an already-installed PWA (iPhone/Android) actually
+    // notice and fetch the new sw.js instead of running the one it cached
+    // from install, which otherwise can keep serving an old, stale build
+    // indefinitely (this is what broke Fasttrack Batch on an installed copy
+    // after a mid-session fix had already shipped to the live site).
+    {
+      name: 'sw-build-stamp',
+      transformIndexHtml(html) {
+        return html.replace('__BUILD_TIME__', String(Date.now()))
+      },
+    },
     // Backups in a folder next to (not inside) the app folder: D:\MPSC\study-tracker-backups.
     // allowLan: the phone app on the same Wi-Fi can save its backups here too.
     backupPlugin({ prefix: 'mpsc-backup', dir: process.env.BACKUP_DIR || path.resolve(__dirname, '..', 'study-tracker-backups'), allowLan: true }),
+    syncPlugin({ file: path.resolve(__dirname, '..', 'study-tracker-backups', 'sync-state.json'), allowLan: true }),
   ],
   // strictPort: never move to another port (5174 belongs to the finance tracker, and phones look for 5173)
   server: { port: 5173, strictPort: true, host: '0.0.0.0' }

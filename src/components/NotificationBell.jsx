@@ -52,7 +52,9 @@ export default function NotificationBell() {
         }
         style={{
           position: 'fixed',
-          top: 16,
+          // Pushes below the iPhone notch/Dynamic Island when installed as a
+          // PWA -- 0 on Android/desktop, so this never moves it there.
+          top: 'calc(16px + env(safe-area-inset-top))',
           right: 24,
           zIndex: 50,
           width: 44,
