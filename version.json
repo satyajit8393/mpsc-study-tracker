@@ -1,0 +1,5 @@
+{
+  "version": 25,
+  "apkUrl": "http://192.168.1.2:8080/releases/latest.apk",
+  "notes": "New: the app can now be installed on iPhone too, without the App Store -- open it in Safari and use Share > Add to Home Screen. No change for the Android app."
+}
