@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: progress now syncs between your phone and PC automatically over Wi-Fi (chapter ticks and notebook entries). New: a Mark-all-read checkbox on each class section in Books & Chapters. Fixed: iPhone notch/status-bar was covering the menu and bell icons. Fixed: an installed copy could get stuck showing an old version after an update -- it will now always pick up the latest build."
+  "notes": "New: 'Has This Been Asked Before?' -- ask any question and it's checked against ~5,000 MPSC Prelims/Mains questions from 2016-2026, with the matching question, year, paper and correct answer shown."
 }
