@@ -1,18 +1,16 @@
-// Progress-sync endpoint for the Vite dev/preview server, plus a standalone
-// HTTPS mirror of just this one endpoint (self-signed cert in ./certs) --
-// see src/pcServer.js for why the mirror exists: the iPhone PWA runs on an
-// HTTPS origin and can't reach a plain-HTTP server at all (mixed content).
+// Progress-sync endpoint for the Vite dev/preview server, mirrored onto the
+// shared HTTPS server (lan-https-mirror.js) -- see src/pcServer.js for why
+// the mirror exists: the iPhone PWA runs on an HTTPS origin and can't reach
+// a plain-HTTP server at all (mixed content).
 //
 //   GET  /api/sync   current merged progress, { [key]: value } (SYNC_KEYS)
 //   POST /api/sync   body = this device's { [key]: value } -- merged into the
 //                     stored state, response = the full merged result
 import fs from 'node:fs';
-import https from 'node:https';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { mergeState } from './src/sync-merge.js';
+import { registerHttpsRoute, ensureHttpsMirrorStarted } from './lan-https-mirror.js';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const isLoopback = (a = '') => a === '127.0.0.1' || a === '::1' || a === '::ffff:127.0.0.1';
 
 /** @param {{ file: string, allowLan?: boolean, httpsPort?: number }} o */
@@ -63,46 +61,17 @@ export function syncPlugin({ file, allowLan = false, httpsPort = 8443 } = {}) {
     res.end(JSON.stringify({ error: 'Method not allowed' }));
   };
 
-  let httpsStarted = false;
-  const startHttpsMirror = () => {
-    if (httpsStarted) return;
-    httpsStarted = true;
-    const keyPath = path.join(__dirname, 'certs', 'sync-key.pem');
-    const certPath = path.join(__dirname, 'certs', 'sync-cert.pem');
-    if (!fs.existsSync(keyPath) || !fs.existsSync(certPath)) {
-      console.warn('[sync] certs/sync-{key,cert}.pem not found -- HTTPS sync mirror not started (iPhone sync needs this).');
-      return;
-    }
-    const server = https.createServer(
-      { key: fs.readFileSync(keyPath), cert: fs.readFileSync(certPath) },
-      (req, res) => {
-        const url = new URL(req.url || '/', 'https://x');
-        if (url.pathname === '/api/sync' || url.pathname === '/') return handler(req, res);
-        res.statusCode = 404;
-        res.end();
-      }
-    );
-    server.on('error', (err) => {
-      if (err.code === 'EADDRINUSE') {
-        console.warn(`[sync] port ${httpsPort} already in use (likely another running dev/preview server) -- HTTPS sync mirror not started here, the other one is still serving it.`);
-      } else {
-        console.warn(`[sync] HTTPS sync mirror failed to start: ${err.message}`);
-      }
-    });
-    server.listen(httpsPort, () => {
-      console.log(`[sync] HTTPS mirror for iPhone/web sync listening on https://0.0.0.0:${httpsPort} (visit once in Safari to trust the certificate)`);
-    });
-  };
-
   return {
     name: 'app-sync',
     configureServer(server) {
       server.middlewares.use('/api/sync', handler);
-      startHttpsMirror();
+      registerHttpsRoute('/api/sync', handler);
+      ensureHttpsMirrorStarted(httpsPort);
     },
     configurePreviewServer(server) {
       server.middlewares.use('/api/sync', handler);
-      startHttpsMirror();
+      registerHttpsRoute('/api/sync', handler);
+      ensureHttpsMirrorStarted(httpsPort);
     },
   };
 }

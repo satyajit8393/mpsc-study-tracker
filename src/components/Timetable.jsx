@@ -2,6 +2,7 @@ import React, { useMemo, useRef, useState } from 'react'
 import PacingProjection, { fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
+import BookIcon from './BookIcon.jsx'
 
 function parseISO(s) {
   const [y, m, d] = s.split('-').map(Number)
@@ -296,7 +297,8 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                             <div className="empty-hint">No chapters match the current priority filter.</div>
                           )}
                           {filteredRefs.map((ref) => {
-                            const bookName = bookDisplayName(ref.subject || row.subject, ref.book)
+                            const subject = ref.subject || row.subject
+                            const bookName = bookDisplayName(subject, ref.book)
                             return (
                               <label key={ref.id} className="chapter-sub-row">
                                 <input
@@ -305,6 +307,7 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                                   onChange={() => toggleChapter(ref.id)}
                                 />
                                 <span>
+                                  <BookIcon subject={subject} book={ref.book} bookName={bookName} />
                                   <span title={bookName}>{bookName}</span>{' '}
                                   Ch.{ref.chapterNo}: {ref.title}
                                   {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}

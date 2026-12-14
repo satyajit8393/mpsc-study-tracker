@@ -3,6 +3,7 @@ import { usePersistentState } from '../store.js'
 import practiceQuestions from '../data/practice-questions.json'
 import mainsMcq from '../data/mains-mcq-questions.json'
 import mainsDescriptive from '../data/mains-2025-descriptive.json'
+import { PC_SERVER } from '../pcServer.js'
 
 const API_KEY_STORAGE = 'mst_claude_api_key'
 const MODEL = 'claude-haiku-5-5'
@@ -85,7 +86,7 @@ function search(query) {
     return { q, overlap, score }
   })
   return scored
-    .filter((s) => s.overlap >= Math.min(2, qSet.size) && s.score > 0.12)
+    .filter((s) => s.overlap >= Math.min(3, qSet.size) && s.score > 0.18)
     .sort((a, b) => b.score - a.score || b.overlap - a.overlap)
     .slice(0, MAX_RESULTS)
 }
@@ -122,14 +123,37 @@ export default function PYQSearch() {
   }
 
   const askAi = async () => {
-    if (!apiKey || !searched) return
+    if (!searched) return
     setAiBusy(true)
     setAiError(null)
+    const context = (results || []).slice(0, 5).map((r, i) => {
+      const opts = r.q.options ? r.q.options.map((o) => `${o.label}. ${o.text}`).join(' | ') : ''
+      return `${i + 1}. [${r.q.year} ${PAPER_LABEL[r.q.paper] || r.q.paper}] ${r.q.questionText}${opts ? `\nOptions: ${opts}` : ''}`
+    }).join('\n\n')
+
+    if (!apiKey) {
+      // No Claude key set -- fall back to the PC's local Ollama instead
+      // (free, no API key, but only reachable while the PC is on and on
+      // the same Wi-Fi).
+      try {
+        const res = await fetch(`${PC_SERVER}/api/ask`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ question: searched, context }),
+          signal: AbortSignal.timeout(90000),
+        })
+        const data = await res.json()
+        if (!res.ok) throw new Error(data?.error || `Request failed (${res.status})`)
+        setAiAnswer(data.answer || '(empty response)')
+      } catch (e) {
+        setAiError(e.message || "Could not reach your PC's Ollama -- make sure the PC is on, Ollama is running, and this device is on the same Wi-Fi.")
+      } finally {
+        setAiBusy(false)
+      }
+      return
+    }
+
     try {
-      const context = (results || []).slice(0, 5).map((r, i) => {
-        const opts = r.q.options ? r.q.options.map((o) => `${o.label}. ${o.text}`).join(' | ') : ''
-        return `${i + 1}. [${r.q.year} ${PAPER_LABEL[r.q.paper] || r.q.paper}] ${r.q.questionText}${opts ? `\nOptions: ${opts}` : ''}`
-      }).join('\n\n')
       const res = await fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
         headers: {
@@ -240,23 +264,23 @@ export default function PYQSearch() {
             </>
           )}
 
-          {apiKey ? (
-            <div style={{ marginTop: 14, paddingTop: 10, borderTop: '1px solid var(--border)' }}>
-              <button className="secondary" onClick={askAi} disabled={aiBusy}>
-                {aiBusy ? 'Asking Claude...' : '🤖 Get an answer from Claude'}
-              </button>
-              {aiError && <p style={{ color: '#B3261E', fontSize: 13, marginTop: 8 }}>{aiError}</p>}
-              {aiAnswer && (
-                <div style={{ marginTop: 10, padding: '8px 12px', borderRadius: 8, background: '#f6f6f6', whiteSpace: 'pre-wrap' }}>
-                  {aiAnswer}
-                </div>
-              )}
-            </div>
-          ) : (
-            <p className="empty-hint" style={{ marginTop: 14, paddingTop: 10, borderTop: '1px solid var(--border)' }}>
-              Set up your Claude API key in <strong>Ask Claude (Chat)</strong> to also get a direct answer here.
-            </p>
-          )}
+          <div style={{ marginTop: 14, paddingTop: 10, borderTop: '1px solid var(--border)' }}>
+            <button className="secondary" onClick={() => askAi()} disabled={aiBusy}>
+              {aiBusy ? 'Asking...' : apiKey ? '🤖 Get an answer from Claude' : "🤖 Get an answer (via your PC's Ollama)"}
+            </button>
+            {!apiKey && (
+              <p className="empty-hint" style={{ margin: '6px 0 0' }}>
+                No Claude API key set -- this uses Ollama running on your PC instead (free, no key needed),
+                reachable only while the PC is on and this device is on the same Wi-Fi.
+              </p>
+            )}
+            {aiError && <p style={{ color: '#B3261E', fontSize: 13, marginTop: 8 }}>{aiError}</p>}
+            {aiAnswer && (
+              <div style={{ marginTop: 10, padding: '8px 12px', borderRadius: 8, background: '#f6f6f6', whiteSpace: 'pre-wrap' }}>
+                {aiAnswer}
+              </div>
+            )}
+          </div>
         </div>
       )}
     </div>

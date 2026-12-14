@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react'
 import defaultChapters from '../data/chapters.json'
 import { usePersistentState } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
+import BookIcon from './BookIcon.jsx'
 
 const MARKER_LABELS = { G: 'Green (must-read)', O: 'Orange (if time permits)', S: 'Skip' }
 
@@ -206,6 +207,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                         style={{ flex: 1 }}
                       >
                         <span style={{ display: 'inline-block', width: 16 }}>{bookIsCollapsed ? '▸' : '▾'}</span>
+                        <BookIcon subject={subject} book={book} bookName={bookName} />
                         {bookName}{' '}
                         <span style={{ fontSize: 12, fontWeight: 400, color: '#666' }}>
                           ({bookRead}/{bookList.length} read)

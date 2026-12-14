@@ -3,6 +3,7 @@ import chapters from '../data/chapters.json'
 import PacingProjection, { computeProjection, fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
+import BookIcon from './BookIcon.jsx'
 
 function todayISO() {
   return localDateISO()
@@ -165,24 +166,29 @@ export default function Dashboard({ schedule, progress, setProgress, planYear, n
                     {filteredRefs.length === 0 && (
                       <div className="empty-hint">No chapters match the current priority filter.</div>
                     )}
-                    {filteredRefs.map((ref) => (
-                      <label key={ref.id} className="chapter-sub-row">
-                        <input
-                          type="checkbox"
-                          checked={!!progress.chapterRead[ref.id]}
-                          onChange={() =>
-                            setProgress((prev) => ({
-                              ...prev,
-                              chapterRead: { ...prev.chapterRead, [ref.id]: !prev.chapterRead[ref.id] },
-                            }))
-                          }
-                        />
-                        <span>
-                          {bookDisplayName(ref.subject || r.subject, ref.book)} Ch.{ref.chapterNo}: {ref.title}
-                          {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
-                        </span>
-                      </label>
-                    ))}
+                    {filteredRefs.map((ref) => {
+                      const subject = ref.subject || r.subject
+                      const bookName = bookDisplayName(subject, ref.book)
+                      return (
+                        <label key={ref.id} className="chapter-sub-row">
+                          <input
+                            type="checkbox"
+                            checked={!!progress.chapterRead[ref.id]}
+                            onChange={() =>
+                              setProgress((prev) => ({
+                                ...prev,
+                                chapterRead: { ...prev.chapterRead, [ref.id]: !prev.chapterRead[ref.id] },
+                              }))
+                            }
+                          />
+                          <span>
+                            <BookIcon subject={subject} book={ref.book} bookName={bookName} />
+                            {bookName} Ch.{ref.chapterNo}: {ref.title}
+                            {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
+                          </span>
+                        </label>
+                      )
+                    })}
                   </div>
                 ) : (
                   <> — {r.task}</>

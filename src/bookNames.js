@@ -68,3 +68,31 @@ const BY_SUBJECT_AND_CODE = {
 export function bookDisplayName(subject, book) {
   return BY_SUBJECT_AND_CODE[subject]?.[book] || book
 }
+
+// No real cover photos are available for these books, so each gets a small
+// generic colored icon badge (subject-colored, book-code initials) instead
+// -- consistent per subject, and distinct enough per class/book to recognize
+// at a glance. Colors mirror the Sidebar's TOOL_ICONS palette style.
+const SUBJECT_COLORS = {
+  History: '#E07A5F',
+  Geography: '#2A9D8F',
+  Polity: '#3D8BFD',
+  Science: '#43AA8B',
+  Economics: '#E9A62A',
+  'Maths/CSAT': '#7C4DFF',
+  'Maharashtra History & Civics': '#E07A5F',
+  'Maharashtra Geography': '#2A9D8F',
+  'Maharashtra Polity / Local Self-Government': '#3D8BFD',
+  'Maharashtra Economy': '#E9A62A',
+}
+
+export function bookIconColor(subject) {
+  return SUBJECT_COLORS[subject] || '#8D6E63'
+}
+
+export function bookIconLetters(book) {
+  const classMatch = /Cl\.(\d+)/.exec(book || '')
+  if (classMatch) return classMatch[1]
+  const cleaned = (book || '').replace(/[^A-Za-z0-9]/g, '')
+  return (cleaned.slice(0, 2) || '?').toUpperCase()
+}

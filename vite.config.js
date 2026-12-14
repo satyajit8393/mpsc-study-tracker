@@ -5,6 +5,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { backupPlugin } from './backup-server.js'
 import { syncPlugin } from './sync-server.js'
+import { askPlugin } from './ask-server.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const STATUS_PATH = path.join(__dirname, 'src', 'data', 'mpsc_notification_status.json')
@@ -103,6 +104,7 @@ export default defineConfig({
     // allowLan: the phone app on the same Wi-Fi can save its backups here too.
     backupPlugin({ prefix: 'mpsc-backup', dir: process.env.BACKUP_DIR || path.resolve(__dirname, '..', 'study-tracker-backups'), allowLan: true }),
     syncPlugin({ file: path.resolve(__dirname, '..', 'study-tracker-backups', 'sync-state.json'), allowLan: true }),
+    askPlugin({ model: 'llama3.2:latest', allowLan: true }),
   ],
   // strictPort: never move to another port (5174 belongs to the finance tracker, and phones look for 5173)
   server: { port: 5173, strictPort: true, host: '0.0.0.0' }
