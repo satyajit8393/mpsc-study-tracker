@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: chapters now show the actual textbook name (e.g. 'NCERT Class 6 - Our Pasts I') instead of a short code like 'Cl.6', in Daily Timetable, Dashboard and Books & Chapters."
+  "notes": "'Has This Been Asked Before?' now remembers your recent searches (tap to re-run) and matches questions more loosely -- it's more tolerant of typos and spelling variants."
 }
