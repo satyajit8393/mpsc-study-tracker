@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "'Has This Been Asked Before?' now remembers your recent searches (tap to re-run) and matches questions more loosely -- it's more tolerant of typos and spelling variants."
+  "notes": "New: book icons with a hover preview on chapters. New: 'Has This Been Asked Before?' can now answer any question using your PC's local Ollama when no Claude key is set, for free -- no API key needed."
 }
