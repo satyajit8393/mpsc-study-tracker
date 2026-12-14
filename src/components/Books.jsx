@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react'
 import defaultChapters from '../data/chapters.json'
 import { usePersistentState } from '../store.js'
+import { bookDisplayName } from '../bookNames.js'
 
 const MARKER_LABELS = { G: 'Green (must-read)', O: 'Orange (if time permits)', S: 'Skip' }
 
@@ -181,6 +182,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
               }
               return bookOrder.map((book) => {
                 const bookKey = `${subject}::${book}`
+                const bookName = bookDisplayName(subject, book)
                 const bookList = byBook[book]
                 const bookRead = bookList.filter((c) => progress.chapterRead[c.id]).length
                 const bookAllRead = bookList.length > 0 && bookRead === bookList.length
@@ -196,7 +198,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                         checked={bookAllRead}
                         onChange={() => toggleAllRead(bookList, !bookAllRead)}
                         onClick={(e) => e.stopPropagation()}
-                        title={bookAllRead ? `Mark all of ${book} unread` : `Mark all of ${book} read`}
+                        title={bookAllRead ? `Mark all of ${bookName} unread` : `Mark all of ${bookName} read`}
                       />
                       <span
                         onClick={() => toggleBookCollapsed(bookKey)}
@@ -204,7 +206,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                         style={{ flex: 1 }}
                       >
                         <span style={{ display: 'inline-block', width: 16 }}>{bookIsCollapsed ? '▸' : '▾'}</span>
-                        {book}{' '}
+                        {bookName}{' '}
                         <span style={{ fontSize: 12, fontWeight: 400, color: '#666' }}>
                           ({bookRead}/{bookList.length} read)
                         </span>

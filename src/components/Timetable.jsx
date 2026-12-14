@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react'
 import PacingProjection, { fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
+import { bookDisplayName } from '../bookNames.js'
 
 function parseISO(s) {
   const [y, m, d] = s.split('-').map(Number)
@@ -294,19 +295,23 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                           {filteredRefs.length === 0 && (
                             <div className="empty-hint">No chapters match the current priority filter.</div>
                           )}
-                          {filteredRefs.map((ref) => (
-                            <label key={ref.id} className="chapter-sub-row">
-                              <input
-                                type="checkbox"
-                                checked={!!progress.chapterRead[ref.id]}
-                                onChange={() => toggleChapter(ref.id)}
-                              />
-                              <span>
-                                {ref.book} Ch.{ref.chapterNo}: {ref.title}
-                                {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
-                              </span>
-                            </label>
-                          ))}
+                          {filteredRefs.map((ref) => {
+                            const bookName = bookDisplayName(ref.subject || row.subject, ref.book)
+                            return (
+                              <label key={ref.id} className="chapter-sub-row">
+                                <input
+                                  type="checkbox"
+                                  checked={!!progress.chapterRead[ref.id]}
+                                  onChange={() => toggleChapter(ref.id)}
+                                />
+                                <span>
+                                  <span title={bookName}>{bookName}</span>{' '}
+                                  Ch.{ref.chapterNo}: {ref.title}
+                                  {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
+                                </span>
+                              </label>
+                            )
+                          })}
                         </div>
                       ) : (
                         <div>{row.task}</div>

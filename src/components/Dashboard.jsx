@@ -2,6 +2,7 @@ import React, { useMemo } from 'react'
 import chapters from '../data/chapters.json'
 import PacingProjection, { computeProjection, fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
+import { bookDisplayName } from '../bookNames.js'
 
 function todayISO() {
   return localDateISO()
@@ -177,7 +178,7 @@ export default function Dashboard({ schedule, progress, setProgress, planYear, n
                           }
                         />
                         <span>
-                          {ref.book} Ch.{ref.chapterNo}: {ref.title}
+                          {bookDisplayName(ref.subject || r.subject, ref.book)} Ch.{ref.chapterNo}: {ref.title}
                           {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
                         </span>
                       </label>

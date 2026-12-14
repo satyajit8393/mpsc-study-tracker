@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: 'Has This Been Asked Before?' -- ask any question and it's checked against ~5,000 MPSC Prelims/Mains questions from 2016-2026, with the matching question, year, paper and correct answer shown."
+  "notes": "New: chapters now show the actual textbook name (e.g. 'NCERT Class 6 - Our Pasts I') instead of a short code like 'Cl.6', in Daily Timetable, Dashboard and Books & Chapters."
 }
