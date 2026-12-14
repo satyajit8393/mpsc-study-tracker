@@ -7,6 +7,8 @@ import mainsDescriptive from '../data/mains-2025-descriptive.json'
 const API_KEY_STORAGE = 'mst_claude_api_key'
 const MODEL = 'claude-haiku-5-5'
 const MAX_RESULTS = 8
+const HISTORY_STORAGE = 'mst_pyq_search_history'
+const MAX_HISTORY = 30
 
 const PAPER_LABEL = {
   GS: 'Prelims GS',
@@ -48,15 +50,34 @@ const INDEX = [
     id: q.id, year: q.year, paper: q.paper, questionText: q.questionText,
     options: null, correctAnswer: null, modelAnswer: q.modelAnswer, kind: 'Mains (Descriptive)',
   })),
-].map((q) => ({ ...q, tokens: new Set(tokenize(q.questionText)) }))
+].map((q) => {
+  const tokensArr = tokenize(q.questionText)
+  return { ...q, tokens: new Set(tokensArr), tokensArr }
+})
+
+// Loose overlap: also counts a query word against a stored word when one is
+// a prefix of the other (>=4 chars) -- catches typos, transliteration
+// spelling variants (e.g. "shalbhogya" vs "shalabhoga") and plurals/suffixes
+// that an exact-token match would otherwise miss entirely.
+function fuzzyOverlap(qSet, qTokensArr, docTokensSet, docTokensArr) {
+  let overlap = 0
+  for (const t of qSet) {
+    if (docTokensSet.has(t)) { overlap++; continue }
+    if (t.length < 4) continue
+    for (const d of docTokensArr) {
+      if (d.length < 4) continue
+      if (d.startsWith(t.slice(0, 4)) || t.startsWith(d.slice(0, 4))) { overlap += 0.6; break }
+    }
+  }
+  return overlap
+}
 
 function search(query) {
   const qTokens = tokenize(query)
   if (qTokens.length === 0) return []
   const qSet = new Set(qTokens)
   const scored = INDEX.map((q) => {
-    let overlap = 0
-    for (const t of qSet) if (q.tokens.has(t)) overlap++
+    const overlap = fuzzyOverlap(qSet, qTokens, q.tokens, q.tokensArr)
     // Cosine-ish: reward matching a large fraction of both the query and the
     // stored question, not just raw overlap count (so a short query doesn't
     // automatically beat a precise one, and long questions aren't unfairly favored).
@@ -64,7 +85,7 @@ function search(query) {
     return { q, overlap, score }
   })
   return scored
-    .filter((s) => s.overlap >= Math.min(3, qSet.size) && s.score > 0.15)
+    .filter((s) => s.overlap >= Math.min(2, qSet.size) && s.score > 0.12)
     .sort((a, b) => b.score - a.score || b.overlap - a.overlap)
     .slice(0, MAX_RESULTS)
 }
@@ -77,16 +98,27 @@ export default function PYQSearch() {
   const [aiAnswer, setAiAnswer] = useState(null)
   const [aiBusy, setAiBusy] = useState(false)
   const [aiError, setAiError] = useState(null)
+  const [history, setHistory] = usePersistentState(HISTORY_STORAGE, [])
 
   const totalIndexed = useMemo(() => INDEX.length, [])
 
-  const runSearch = () => {
-    const text = query.trim()
+  const runSearch = (overrideText) => {
+    const text = (overrideText ?? query).trim()
     if (!text) return
-    setResults(search(text))
+    const found = search(text)
+    setResults(found)
     setSearched(text)
+    setQuery(text)
     setAiAnswer(null)
     setAiError(null)
+    setHistory((prev) => [
+      { text, matchCount: found.length, at: new Date().toISOString() },
+      ...prev.filter((h) => h.text.toLowerCase() !== text.toLowerCase()),
+    ].slice(0, MAX_HISTORY))
+  }
+
+  const clearHistory = () => {
+    if (window.confirm('Clear your search history? This cannot be undone.')) setHistory([])
   }
 
   const askAi = async () => {
@@ -149,8 +181,30 @@ export default function PYQSearch() {
           placeholder="Paste or type a question... (Enter to search, Shift+Enter for new line)"
           style={{ width: '100%', padding: 8, marginBottom: 8 }}
         />
-        <button onClick={runSearch} disabled={!query.trim()}>🔎 Search Past Papers</button>
+        <button onClick={() => runSearch()} disabled={!query.trim()}>🔎 Search Past Papers</button>
       </div>
+
+      {history.length > 0 && (
+        <div className="card">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
+            <strong style={{ fontSize: 14 }}>Recent searches</strong>
+            <button className="secondary" style={{ padding: '2px 8px', fontSize: 12 }} onClick={clearHistory}>Clear</button>
+          </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            {history.map((h, i) => (
+              <div
+                key={i}
+                onClick={() => runSearch(h.text)}
+                style={{ cursor: 'pointer', fontSize: 13, padding: '4px 6px', borderRadius: 4 }}
+                onMouseEnter={(e) => { e.currentTarget.style.background = '#f3f5fa' }}
+                onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent' }}
+              >
+                {h.text} <span style={{ color: '#888' }}>({h.matchCount} match{h.matchCount === 1 ? '' : 'es'})</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {results !== null && (
         <div className="card">
