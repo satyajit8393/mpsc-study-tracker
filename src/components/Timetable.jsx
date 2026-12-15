@@ -3,6 +3,7 @@ import PacingProjection, { fmtDate } from './PacingProjection.jsx'
 import { usePersistentState, localDateISO } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
 import BookIcon from './BookIcon.jsx'
+import { usePdfManifest, findPdf, openPdf } from '../booksPdf.js'
 
 function parseISO(s) {
   const [y, m, d] = s.split('-').map(Number)
@@ -25,6 +26,7 @@ function todayISO() {
 export default function Timetable({ schedule, progress, setProgress, planYear, storagePrefix = 'mst_timetable', showPacing = true }) {
   const todayRef = useRef(null)
   const today = todayISO()
+  const pdfManifest = usePdfManifest()
 
   // Same priority filter as Books & Chapters: multi-select, persisted across reloads.
   const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_marker_sel`, { G: true, O: true, S: false })
@@ -299,20 +301,28 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                           {filteredRefs.map((ref) => {
                             const subject = ref.subject || row.subject
                             const bookName = bookDisplayName(subject, ref.book)
+                            const pdf = findPdf(pdfManifest, subject, ref.book)
                             return (
-                              <label key={ref.id} className="chapter-sub-row">
-                                <input
-                                  type="checkbox"
-                                  checked={!!progress.chapterRead[ref.id]}
-                                  onChange={() => toggleChapter(ref.id)}
-                                />
-                                <span>
-                                  <BookIcon subject={subject} book={ref.book} bookName={bookName} />
-                                  <span title={bookName}>{bookName}</span>{' '}
-                                  Ch.{ref.chapterNo}: {ref.title}
-                                  {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
-                                </span>
-                              </label>
+                              <div key={ref.id} className="chapter-sub-row-wrap">
+                                <label className="chapter-sub-row">
+                                  <input
+                                    type="checkbox"
+                                    checked={!!progress.chapterRead[ref.id]}
+                                    onChange={() => toggleChapter(ref.id)}
+                                  />
+                                  <span>
+                                    <BookIcon subject={subject} book={ref.book} bookName={bookName} />
+                                    <span title={bookName}>{bookName}</span>{' '}
+                                    Ch.{ref.chapterNo}: {ref.title}
+                                    {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
+                                  </span>
+                                </label>
+                                {pdf && (
+                                  <button type="button" className="secondary open-pdf-btn" onClick={() => openPdf(pdf)} title={`Open ${bookName} PDF`}>
+                                    📖 Open PDF
+                                  </button>
+                                )}
+                              </div>
                             )
                           })}
                         </div>

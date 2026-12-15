@@ -451,6 +451,20 @@ body {
 
 .chapter-sub-row input[type=checkbox] { margin-top: 1px; }
 
+.chapter-sub-row-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.chapter-sub-row-wrap .chapter-sub-row { flex: 1; }
+.open-pdf-btn {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
 .pacing-row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));

@@ -29,6 +29,7 @@ const TOOL_ICONS = {
   'weak-topics': { icon: '\u{1F4C9}', color: '#D62246' },
   chat: { icon: '\u{1F4AC}', color: '#7C4DFF' },
   'pyq-search': { icon: '\u{1F50E}', color: '#C1440E' },
+  'books-pdf': { icon: '\u{1F4D6}', color: '#5C6AC4' },
   practice: { icon: '✍️', color: '#2A9D8F' },
   mains: { icon: '\u{1F4DD}', color: '#E9A62A' },
   backup: { icon: '\u{1F5C4}️', color: '#5C9EAD' },
@@ -39,7 +40,7 @@ const TOOL_ICONS = {
   fasttrack: { icon: '\u{26A1}', color: '#E63946' },
 }
 
-export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
+export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenBooksPdf, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
   // On mobile the sidebar is an off-canvas drawer -- any navigation choice
   // should also close it, same as a normal mobile nav drawer behaves.
   const go = (fn) => { fn(); if (onClose) onClose() }
@@ -242,6 +243,9 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
             </div>
           </>
         )}
+        <div className={`nav-item ${view === 'books-pdf' ? 'active' : ''}`} style={{ color: TOOL_ICONS['books-pdf'].color }} onClick={() => go(onOpenBooksPdf)}>
+          <span className="nav-icon">{TOOL_ICONS['books-pdf'].icon}</span>Study Material (PDFs)
+        </div>
         <div className={`nav-item ${view === 'backup' ? 'active' : ''}`} style={{ color: TOOL_ICONS.backup.color }} onClick={() => go(onOpenBackup)}>
           <span className="nav-icon">{TOOL_ICONS.backup.icon}</span>Backup &amp; Restore
         </div>

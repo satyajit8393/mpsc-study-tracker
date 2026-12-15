@@ -65,6 +65,14 @@ const BY_SUBJECT_AND_CODE = {
   },
 }
 
+// Some subject names contain a literal "/" (e.g. "Maths/CSAT", "Cloud Basics
+// (AWS / Azure)") which can't be used as-is as a single folder name --
+// replaced with "-" everywhere a subject becomes a public/books-pdf/ path,
+// consistently in both the generator scripts and the app's own lookup.
+export function pdfFolderName(subject) {
+  return (subject || '').replace(/\//g, '-').trim()
+}
+
 export function bookDisplayName(subject, book) {
   return BY_SUBJECT_AND_CODE[subject]?.[book] || book
 }
@@ -95,4 +103,17 @@ export function bookIconLetters(book) {
   if (classMatch) return classMatch[1]
   const cleaned = (book || '').replace(/[^A-Za-z0-9]/g, '')
   return (cleaned.slice(0, 2) || '?').toUpperCase()
+}
+
+// For grouping the PDF library "class-wise, then subject-wise" -- anything
+// without a plain "Cl.<n>" code (MH, CSAT, St.Bd, reference-book subjects)
+// goes in one shared bucket at the end rather than being guessed at.
+export function bookClassGroup(book) {
+  const m = /Cl\.(\d+)/.exec(book || '')
+  return m ? `Class ${m[1]}` : 'State Board / Reference'
+}
+
+export function bookClassOrder(group) {
+  const m = /^Class (\d+)$/.exec(group)
+  return m ? Number(m[1]) : 99
 }

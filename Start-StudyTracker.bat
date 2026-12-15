@@ -8,9 +8,9 @@ if not errorlevel 1 (
   start "" http://localhost:5173
   exit /b 0
 )
-echo Starting MPSC Study Tracker...
-start "MPSC Study Tracker Server" cmd /k "npm run dev"
-timeout /t 4 /nobreak >nul
+echo Starting MPSC Study Tracker (building latest version first, a few seconds)...
+start "MPSC Study Tracker Server" cmd /k "npm run start"
+timeout /t 10 /nobreak >nul
 start "" http://localhost:5173
 echo.
 echo The app is starting in your browser at http://localhost:5173

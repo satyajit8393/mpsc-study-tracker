@@ -3,6 +3,7 @@ import defaultChapters from '../data/chapters.json'
 import { usePersistentState } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
 import BookIcon from './BookIcon.jsx'
+import { usePdfManifest, findPdf, openPdf } from '../booksPdf.js'
 
 const MARKER_LABELS = { G: 'Green (must-read)', O: 'Orange (if time permits)', S: 'Skip' }
 
@@ -13,6 +14,7 @@ function Badge({ marker }) {
 }
 
 export default function Books({ progress, setProgress, chapters = defaultChapters, storagePrefix = 'mst_books' }) {
+  const pdfManifest = usePdfManifest()
   // Priority (Green/Orange/Skip) selection persists across reloads, like the
   // other filters on this page.
   const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_marker_sel`, { G: true, O: true, S: false })
@@ -188,6 +190,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                 const bookRead = bookList.filter((c) => progress.chapterRead[c.id]).length
                 const bookAllRead = bookList.length > 0 && bookRead === bookList.length
                 const bookIsCollapsed = !!bookCollapsed[bookKey]
+                const pdf = findPdf(pdfManifest, subject, book)
                 return (
                   <div className="book-group" key={bookKey}>
                     <h3
@@ -213,6 +216,16 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                           ({bookRead}/{bookList.length} read)
                         </span>
                       </span>
+                      {pdf && (
+                        <button
+                          type="button"
+                          className="secondary open-pdf-btn"
+                          onClick={(e) => { e.stopPropagation(); openPdf(pdf) }}
+                          title={`Open ${bookName} PDF`}
+                        >
+                          📖 Open PDF
+                        </button>
+                      )}
                     </h3>
                     {!bookIsCollapsed && bookList.map((c) => (
                       <div

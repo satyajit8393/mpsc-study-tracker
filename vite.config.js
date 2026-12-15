@@ -107,5 +107,13 @@ export default defineConfig({
     askPlugin({ model: 'llama3.2:latest', allowLan: true }),
   ],
   // strictPort: never move to another port (5174 belongs to the finance tracker, and phones look for 5173)
-  server: { port: 5173, strictPort: true, host: '0.0.0.0' }
+  server: { port: 5173, strictPort: true, host: '0.0.0.0' },
+  // Daily use (Start-StudyTracker.bat) now serves the production build via
+  // `vite preview` instead of the dev server -- preview is a static file
+  // server with no WebSocket/HMR, so it can't suffer the "Invalid hook call"
+  // / blank-page glitch that dev mode did whenever its HMR websocket got
+  // blocked (ad blockers, some corporate/antivirus proxies, etc.). Same
+  // port as dev so every existing http://192.168.1.2:5173 reference
+  // (PC_SERVER, the Android app, bookmarks) keeps working unchanged.
+  preview: { port: 5173, strictPort: true, host: '0.0.0.0' }
 })
