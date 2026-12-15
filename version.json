@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: Open PDF button on chapters once textbook PDFs are added, plus a new 'Study Material (PDFs)' section. Fixed: the PC server no longer uses the fragile dev mode that could show a blank white page until a hard refresh -- it's now a stable production build."
+  "notes": "New: English/Marathi language toggle for the Rajyaseva track, and a new Syllabus section with the full Prelims + Mains syllabus in both languages."
 }
