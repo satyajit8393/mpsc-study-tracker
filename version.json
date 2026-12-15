@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: book icons with a hover preview on chapters. New: 'Has This Been Asked Before?' can now answer any question using your PC's local Ollama when no Claude key is set, for free -- no API key needed."
+  "notes": "New: Open PDF button on chapters once textbook PDFs are added, plus a new 'Study Material (PDFs)' section. Fixed: the PC server no longer uses the fragile dev mode that could show a blank white page until a hard refresh -- it's now a stable production build."
 }
