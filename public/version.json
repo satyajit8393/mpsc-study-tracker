@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: more sidebar menu items translated to Marathi (Other Exams, Weak Topics, Practice/Mains Exam, etc). Credit line now reads 'Developed by Satyajit Mali'. Also includes manual Marathi translations for most NCERT chapter titles."
+  "notes": "New: Question Papers section -- browse past MPSC Rajyaseva papers by Exam > Year > Subject, bundled fully offline (238 papers, deduped to 119 unique files). New: Apex Intelligence logo and credit lines on the login screen and sidebar."
 }

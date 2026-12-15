@@ -19,6 +19,7 @@ import Chat from './components/Chat.jsx'
 import PYQSearch from './components/PYQSearch.jsx'
 import BooksPdf from './components/BooksPdf.jsx'
 import Syllabus from './components/Syllabus.jsx'
+import QuestionPapers from './components/QuestionPapers.jsx'
 import { usePersistentState, useProgress } from './store.js'
 import BackupRestore from './components/BackupRestore.jsx'
 import { ensureDailyBackup } from './backup.js'
@@ -107,6 +108,7 @@ export default function App() {
         onOpenPYQSearch={() => setView('pyq-search')}
         onOpenBooksPdf={() => setView('books-pdf')}
         onOpenSyllabus={() => setView('syllabus')}
+        onOpenQuestionPapers={() => setView('question-papers')}
         onOpenFasttrack={() => setView('fasttrack')}
         onOpenITPrepRevision={() => setView('itprep-revision')}
         onOpenBehavioral={() => setView('behavioral')}
@@ -174,6 +176,7 @@ export default function App() {
         {view === 'pyq-search' && <PYQSearch />}
         {view === 'books-pdf' && <BooksPdf />}
         {view === 'syllabus' && <Syllabus />}
+        {view === 'question-papers' && <QuestionPapers />}
         {view === 'itprep-revision' && <ITPrepRevision />}
         {view === 'behavioral' && <Behavioral />}
         {view === 'companies' && <Companies />}

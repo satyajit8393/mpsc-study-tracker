@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import ApexLogo from './ApexLogo.jsx'
 
 export default function Login({ onLogin }) {
   const [name, setName] = useState('')
@@ -30,7 +31,11 @@ export default function Login({ onLogin }) {
           and it won't sync across devices. Use Export/Import (in the sidebar)
           to back up or move your progress.
         </div>
-        <div className="powered-by">Developed by Satyajit Mali</div>
+        <div className="powered-by">
+          <ApexLogo />
+          <div>Powered by Apex Intelligence</div>
+          <div>Developed by Satyajit Mali</div>
+        </div>
       </div>
     </div>
   )

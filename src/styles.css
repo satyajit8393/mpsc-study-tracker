@@ -638,16 +638,21 @@ input[type=checkbox] {
 
 .powered-by {
   margin-top: auto;
-  padding: 14px 16px 2px;
+  padding: 14px 16px 10px;
   font-size: 11px;
   letter-spacing: 0.02em;
   color: rgba(255, 255, 255, 0.45);
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
 }
+.powered-by svg { display: block; margin-bottom: 2px; }
 .login-card .powered-by {
   margin-top: 16px;
   padding: 0;
-  color: #aaa;
+  color: #999;
 }
 
 .today-flag {

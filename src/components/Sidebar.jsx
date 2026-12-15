@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { usePersistentState } from '../store.js'
 import { useLang, t } from '../i18n.js'
+import ApexLogo from './ApexLogo.jsx'
 
 const MIN_WIDTH = 220
 const MAX_WIDTH = 480
@@ -32,6 +33,7 @@ const TOOL_ICONS = {
   'pyq-search': { icon: '\u{1F50E}', color: '#C1440E' },
   'books-pdf': { icon: '\u{1F4D6}', color: '#5C6AC4' },
   'syllabus': { icon: '\u{1F4CB}', color: '#2E8B57' },
+  'question-papers': { icon: '\u{1F4DD}', color: '#B8860B' },
   practice: { icon: '✍️', color: '#2A9D8F' },
   mains: { icon: '\u{1F4DD}', color: '#E9A62A' },
   backup: { icon: '\u{1F5C4}️', color: '#5C9EAD' },
@@ -42,7 +44,7 @@ const TOOL_ICONS = {
   fasttrack: { icon: '\u{26A1}', color: '#E63946' },
 }
 
-export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenBooksPdf, onOpenSyllabus, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
+export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenBooksPdf, onOpenSyllabus, onOpenQuestionPapers, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
   const [lang, setLang] = useLang()
   // On mobile the sidebar is an off-canvas drawer -- any navigation choice
   // should also close it, same as a normal mobile nav drawer behaves.
@@ -134,6 +136,16 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
           onClick={() => go(onOpenSyllabus)}
         >
           <span className="nav-icon">{TOOL_ICONS.syllabus.icon}</span>{lang === 'mr' ? 'अभ्यासक्रम' : 'Syllabus'}
+        </div>
+      )}
+
+      {!isGroupC && !isITPrep && (
+        <div
+          className={`nav-item ${view === 'question-papers' ? 'active' : ''}`}
+          style={{ color: TOOL_ICONS['question-papers'].color }}
+          onClick={() => go(onOpenQuestionPapers)}
+        >
+          <span className="nav-icon">{TOOL_ICONS['question-papers'].icon}</span>{lang === 'mr' ? 'प्रश्नपत्रिका' : 'Question Papers'}
         </div>
       )}
 
@@ -274,7 +286,11 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
           <span className="nav-icon">{TOOL_ICONS.backup.icon}</span>{t(uiLang, 'Backup & Restore')}
         </div>
       </div>
-      <div className="powered-by">Developed by Satyajit Mali</div>
+      <div className="powered-by">
+        <ApexLogo />
+        <div>Powered by Apex Intelligence</div>
+        <div>Developed by Satyajit Mali</div>
+      </div>
       </div>
       {isDesktop && (
         <div
