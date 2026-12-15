@@ -14,6 +14,13 @@ const DATA_DIR = path.join(__dirname, '..', 'src', 'data')
 
 const FILES = ['chapters.json', 'chapters-groupc.json', 'chapters-itprep.json']
 
+// Per instruction: only NCERT books go in the PDF library -- Maharashtra
+// State Board books (codes MH / St.Bd / "Maharashtra State Board") are left
+// out of the checklist entirely.
+function isStateBoard(book) {
+  return /^(MH|St\.Bd|Maharashtra State Board)$/.test(book)
+}
+
 function main() {
   const seen = new Map() // subject -> Set(book)
   for (const f of FILES) {
@@ -22,6 +29,7 @@ function main() {
     const chapters = JSON.parse(fs.readFileSync(p, 'utf-8'))
     for (const c of chapters) {
       if (!c.subject || !c.book) continue
+      if (isStateBoard(c.book)) continue
       if (!seen.has(c.subject)) seen.set(c.subject, new Set())
       seen.get(c.subject).add(c.book)
     }
