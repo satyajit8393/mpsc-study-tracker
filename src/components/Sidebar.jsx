@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { usePersistentState } from '../store.js'
+import { useLang, t } from '../i18n.js'
 
 const MIN_WIDTH = 220
 const MAX_WIDTH = 480
@@ -30,6 +31,7 @@ const TOOL_ICONS = {
   chat: { icon: '\u{1F4AC}', color: '#7C4DFF' },
   'pyq-search': { icon: '\u{1F50E}', color: '#C1440E' },
   'books-pdf': { icon: '\u{1F4D6}', color: '#5C6AC4' },
+  'syllabus': { icon: '\u{1F4CB}', color: '#2E8B57' },
   practice: { icon: '✍️', color: '#2A9D8F' },
   mains: { icon: '\u{1F4DD}', color: '#E9A62A' },
   backup: { icon: '\u{1F5C4}️', color: '#5C9EAD' },
@@ -40,7 +42,8 @@ const TOOL_ICONS = {
   fasttrack: { icon: '\u{26A1}', color: '#E63946' },
 }
 
-export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenBooksPdf, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
+export default function Sidebar({ profileName, track, setTrack, plan, setPlan, view, setView, onOpenNotebook, onOpenPractice, onOpenMains, onOpenRevision, onOpenGroupCRevision, onOpenResources, onOpenOtherExams, onOpenWeakTopics, onOpenChat, onOpenPYQSearch, onOpenBooksPdf, onOpenSyllabus, onOpenFasttrack, onOpenITPrepRevision, onOpenBehavioral, onOpenCompanies, onOpenBackup, open, onClose }) {
+  const [lang, setLang] = useLang()
   // On mobile the sidebar is an off-canvas drawer -- any navigation choice
   // should also close it, same as a normal mobile nav drawer behaves.
   const go = (fn) => { fn(); if (onClose) onClose() }
@@ -113,6 +116,23 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
         </button>
       </div>
 
+      {!isGroupC && !isITPrep && (
+        <div className="track-tabs" style={{ marginTop: 6 }}>
+          <button type="button" className={`track-tab ${lang === 'en' ? 'active' : ''}`} onClick={() => setLang('en')}>English</button>
+          <button type="button" className={`track-tab ${lang === 'mr' ? 'active' : ''}`} onClick={() => setLang('mr')}>मराठी</button>
+        </div>
+      )}
+
+      {!isGroupC && !isITPrep && (
+        <div
+          className={`nav-item ${view === 'syllabus' ? 'active' : ''}`}
+          style={{ color: TOOL_ICONS.syllabus.color }}
+          onClick={() => go(onOpenSyllabus)}
+        >
+          <span className="nav-icon">{TOOL_ICONS.syllabus.icon}</span>{lang === 'mr' ? 'अभ्यासक्रम' : 'Syllabus'}
+        </div>
+      )}
+
       {!isGroupC && !isITPrep && ['2027', '2028'].map((yr) => (
         <div className="plan-section" key={yr}>
           <div className="plan-section-title">
@@ -124,7 +144,7 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
               className={`nav-item ${plan === yr && view === v.id ? 'active' : ''}`}
               onClick={() => go(() => { setPlan(yr); setView(v.id) })}
             >
-              <span className="nav-icon">{v.icon}</span>{v.label}
+              <span className="nav-icon">{v.icon}</span>{t(lang, v.label)}
             </div>
           ))}
           {yr === '2027' && (
@@ -133,7 +153,7 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
               style={{ color: TOOL_ICONS.revision.color }}
               onClick={() => go(() => { setPlan(yr); onOpenRevision() })}
             >
-              <span className="nav-icon">{TOOL_ICONS.revision.icon}</span>Subject Revision Test
+              <span className="nav-icon">{TOOL_ICONS.revision.icon}</span>{t(lang, 'Subject Revision Test')}
             </div>
           )}
           {yr === '2027' && (
@@ -143,7 +163,7 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
               onClick={() => go(() => { setPlan(yr); onOpenFasttrack() })}
               title="Same syllabus as Daily Timetable, compressed to finish by 28 Feb 2027"
             >
-              <span className="nav-icon">{TOOL_ICONS.fasttrack.icon}</span>Fasttrack Batch
+              <span className="nav-icon">{TOOL_ICONS.fasttrack.icon}</span>{t(lang, 'Fasttrack Batch')}
             </div>
           )}
         </div>
@@ -239,7 +259,7 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
               <span className="nav-icon">{TOOL_ICONS.mains.icon}</span>Mains Exam
             </div>
             <div className={`nav-item ${view === 'pyq-search' ? 'active' : ''}`} style={{ color: TOOL_ICONS['pyq-search'].color }} onClick={() => go(onOpenPYQSearch)}>
-              <span className="nav-icon">{TOOL_ICONS['pyq-search'].icon}</span>Has This Been Asked Before?
+              <span className="nav-icon">{TOOL_ICONS['pyq-search'].icon}</span>{t(lang, 'Has This Been Asked Before?')}
             </div>
           </>
         )}
