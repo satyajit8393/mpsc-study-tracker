@@ -15,42 +15,48 @@
         "book": "Cl.6",
         "chapterNo": "3",
         "title": "From Hunting-Gathering to Growing Food",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "शिकारी-अन्नसंकलनापासून अन्न उत्पादनाकडे"
       },
       {
         "id": "c_6ff1ee9d0b69",
         "book": "Cl.6",
         "chapterNo": "5",
         "title": "What Books and Burials Tell Us",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ग्रंथ व समाध्या आपल्याला काय सांगतात"
       },
       {
         "id": "c_ebd61efac67e",
         "book": "Cl.6",
         "chapterNo": "6",
         "title": "Kingdoms, Kings and an Early Republic",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राज्ये, राजे आणि एक प्राचीन गणराज्य"
       },
       {
         "id": "c_790e5b7981c7",
         "book": "Cl.6",
         "chapterNo": "7",
         "title": "New Questions and Ideas",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "नवे प्रश्न आणि नव्या कल्पना"
       },
       {
         "id": "c_2f719edbb950",
         "book": "Cl.6",
         "chapterNo": "8",
         "title": "Ashoka, The Emperor Who Gave Up War",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "अशोक, युद्धत्याग करणारा सम्राट"
       },
       {
         "id": "c_e45163455449",
         "book": "Cl.6",
         "chapterNo": "9",
         "title": "Vital Villages, Thriving Towns",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "महत्त्वाची खेडी, भरभराटीची नगरे"
       }
     ]
   },
@@ -70,49 +76,56 @@
         "book": "Cl.6",
         "chapterNo": "12",
         "title": "Buildings, Paintings and Books",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "इमारती, चित्रे आणि ग्रंथ"
       },
       {
         "id": "c_bf256d650451",
         "book": "Cl.7",
         "chapterNo": "2",
         "title": "New Kings and Kingdoms",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नवे राजे आणि राज्ये"
       },
       {
         "id": "c_77139999980d",
         "book": "Cl.7",
         "chapterNo": "3",
         "title": "The Delhi Sultans",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "दिल्लीचे सुलतान"
       },
       {
         "id": "c_04238483adab",
         "book": "Cl.7",
         "chapterNo": "4",
         "title": "The Mughal Empire",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "मुघल साम्राज्य"
       },
       {
         "id": "c_50d472187771",
         "book": "Cl.7",
         "chapterNo": "5",
         "title": "Rulers and Buildings",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "शासक आणि इमारती"
       },
       {
         "id": "c_afcc18753776",
         "book": "Cl.7",
         "chapterNo": "7",
         "title": "Tribes, Nomads and Settled Communities",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "जमाती, भटके आणि स्थायिक समाज"
       },
       {
         "id": "c_b29b9357ea12",
         "book": "Cl.7",
         "chapterNo": "9",
         "title": "The Making of Regional Cultures",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "प्रादेशिक संस्कृतींची जडणघडण"
       }
     ]
   },
@@ -132,14 +145,16 @@
         "book": "Cl.8",
         "chapterNo": "2",
         "title": "From Trade to Territory",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "व्यापारापासून राज्यसत्तेकडे"
       },
       {
         "id": "c_cde0a25951df",
         "book": "Cl.8",
         "chapterNo": "5",
         "title": "When People Rebel - 1857 and After",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जेव्हा लोक बंड करतात - १८५७ आणि नंतर"
       }
     ]
   },
@@ -159,28 +174,32 @@
         "book": "Cl.8",
         "chapterNo": "6",
         "title": "Weavers, Iron Smelters and Factory Owners",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "विणकर, लोहार आणि कारखानदार"
       },
       {
         "id": "c_56cfcee5aadb",
         "book": "Cl.8",
         "chapterNo": "8",
         "title": "Women, Caste and Reform",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्त्रिया, जात आणि सुधारणा"
       },
       {
         "id": "c_820bf7e934f3",
         "book": "Cl.8",
         "chapterNo": "9",
         "title": "The Making of the National Movement 1870s-1947",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राष्ट्रीय चळवळीची जडणघडण १८७० ते १९४७"
       },
       {
         "id": "c_f2d4ac5b54c1",
         "book": "Cl.8",
         "chapterNo": "10",
         "title": "India After Independence",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्वातंत्र्यानंतरचा भारत"
       }
     ]
   },
@@ -200,21 +219,24 @@
         "book": "MH",
         "chapterNo": "1",
         "title": "Modern Maharashtra: Social Reformers and Freedom Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आधुनिक महाराष्ट्र: समाजसुधारक आणि स्वातंत्र्य चळवळ"
       },
       {
         "id": "c_32449bfc74a9",
         "book": "Cl.10-ICW 2",
         "chapterNo": "1",
         "title": "The Rise of Nationalism in Europe",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "युरोपमधील राष्ट्रवादाचा उदय"
       },
       {
         "id": "c_0bee61ca6ee6",
         "book": "Cl.10-ICW 2",
         "chapterNo": "2",
         "title": "Nationalism in India",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "भारतातील राष्ट्रवाद"
       }
     ]
   },
@@ -234,28 +256,32 @@
         "book": "Cl.10-ICW 2",
         "chapterNo": "3",
         "title": "The Making of a Global World",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जागतिक अर्थव्यवस्थेची जडणघडण"
       },
       {
         "id": "c_72a15a367e55",
         "book": "Cl.10-ICW 2",
         "chapterNo": "5",
         "title": "Print Culture and the Modern World",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "मुद्रणसंस्कृती आणि आधुनिक जग"
       },
       {
         "id": "c_ad3cef1a0026",
         "book": "Cl.11-WH",
         "chapterNo": "1",
         "title": "From the Beginning of Time",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "कालारंभापासून"
       },
       {
         "id": "c_7ddb7e9bfd8a",
         "book": "Cl.11-WH",
         "chapterNo": "2",
         "title": "Writing and City Life",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "लेखनकला आणि नागरी जीवन"
       }
     ]
   },
@@ -299,14 +325,16 @@
         "book": "Cl.11-WH",
         "chapterNo": "6",
         "title": "The Three Orders",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "तीन वर्ग (वर्णव्यवस्था)"
       },
       {
         "id": "c_873650497700",
         "book": "Cl.11-WH",
         "chapterNo": "9",
         "title": "The Industrial Revolution",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "औद्योगिक क्रांती"
       }
     ]
   },
@@ -326,21 +354,24 @@
         "book": "Cl.12-TIH 1",
         "chapterNo": "3",
         "title": "Kinship, Caste and Class: Early Societies",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नातेसंबंध, जात आणि वर्ग: आरंभीचा समाज"
       },
       {
         "id": "c_b9b5e4188fc7",
         "book": "Cl.12-TIH 3",
         "chapterNo": "3",
         "title": "Colonial Cities: Urbanisation, Planning and Architecture",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वसाहतकालीन नगरे: नागरीकरण, नियोजन आणि वास्तुकला"
       },
       {
         "id": "c_41048ea5a8dd",
         "book": "Cl.12-TIH 3",
         "chapterNo": "4",
         "title": "Mahatma Gandhi and the Nationalist Movement",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "महात्मा गांधी आणि राष्ट्रीय चळवळ"
       }
     ]
   },
@@ -360,42 +391,48 @@
         "book": "Cl.12-TIH 3",
         "chapterNo": "5",
         "title": "Understanding Partition",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "फाळणी समजून घेताना"
       },
       {
         "id": "c_76c7bbc0603a",
         "book": "Cl.6",
         "chapterNo": "1",
         "title": "The Earth in the Solar System",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सूर्यमालेतील पृथ्वी"
       },
       {
         "id": "c_8e69e1f55729",
         "book": "Cl.6",
         "chapterNo": "5",
         "title": "Major Domains of the Earth",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पृथ्वीची प्रमुख आवरणे (गोल)"
       },
       {
         "id": "c_994fa49ef60e",
         "book": "Cl.6",
         "chapterNo": "6",
         "title": "Major Landforms of the Earth",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पृथ्वीवरील प्रमुख भूरूपे"
       },
       {
         "id": "c_81c1582d6ab8",
         "book": "Cl.6",
         "chapterNo": "7",
         "title": "Our Country - India",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आपला देश - भारत"
       },
       {
         "id": "c_f7a678e29398",
         "book": "Cl.6",
         "chapterNo": "8",
         "title": "India: Climate, Vegetation and Wildlife",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारत: हवामान, वनस्पती आणि वन्यजीवन"
       }
     ]
   },
@@ -415,49 +452,56 @@
         "book": "Cl.7",
         "chapterNo": "1",
         "title": "Environment",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पर्यावरण"
       },
       {
         "id": "c_5824dc49de74",
         "book": "Cl.7",
         "chapterNo": "2",
         "title": "Inside Our Earth",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आपल्या पृथ्वीच्या अंतरंगात"
       },
       {
         "id": "c_50fd3d0826b6",
         "book": "Cl.7",
         "chapterNo": "3",
         "title": "Our Changing Earth",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आपली बदलती पृथ्वी"
       },
       {
         "id": "c_743af6781fec",
         "book": "Cl.7",
         "chapterNo": "4",
         "title": "Air",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "हवा"
       },
       {
         "id": "c_36b605464d07",
         "book": "Cl.7",
         "chapterNo": "5",
         "title": "Water",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पाणी"
       },
       {
         "id": "c_9f1d2813cc76",
         "book": "Cl.7",
         "chapterNo": "6",
         "title": "Natural Vegetation and Wildlife",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नैसर्गिक वनस्पती आणि वन्यजीवन"
       },
       {
         "id": "c_029779665beb",
         "book": "Cl.7",
         "chapterNo": "7",
         "title": "Human Environment - Settlement, Transport, Communication",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी पर्यावरण - वसाहत, वाहतूक, दळणवळण"
       }
     ]
   },
@@ -477,42 +521,48 @@
         "book": "Cl.7",
         "chapterNo": "8",
         "title": "Human-Environment Interactions: Tropical/Sub-Tropical Regions",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानव-पर्यावरण परस्परसंबंध: उष्णकटिबंधीय/उपोष्णकटिबंधीय प्रदेश"
       },
       {
         "id": "c_bad3c95d7589",
         "book": "Cl.8",
         "chapterNo": "1",
         "title": "Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसाधने"
       },
       {
         "id": "c_97a07f66e074",
         "book": "Cl.8",
         "chapterNo": "2",
         "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भूमी, मृदा, जल, नैसर्गिक वनस्पती व वन्यजीवन संसाधने"
       },
       {
         "id": "c_a6595a13b07a",
         "book": "Cl.8",
         "chapterNo": "3",
         "title": "Agriculture",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "शेती"
       },
       {
         "id": "c_85bd8d609e06",
         "book": "Cl.8",
         "chapterNo": "4",
         "title": "Industries",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "उद्योग"
       },
       {
         "id": "c_5ea8f9f09ddc",
         "book": "Cl.8",
         "chapterNo": "5",
         "title": "Human Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी संसाधने"
       }
     ]
   },
@@ -532,42 +582,48 @@
         "book": "Cl.9",
         "chapterNo": "1",
         "title": "India - Size and Location",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारत - आकार आणि स्थान"
       },
       {
         "id": "c_a13bf5197fd6",
         "book": "Cl.9",
         "chapterNo": "2",
         "title": "Physical Features of India",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "भारताची प्राकृतिक रचना"
       },
       {
         "id": "c_3e88f2ebc441",
         "book": "Cl.9",
         "chapterNo": "3",
         "title": "Drainage",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "अपवाह (नदीप्रणाली)"
       },
       {
         "id": "c_935c371cd4cc",
         "book": "Cl.9",
         "chapterNo": "4",
         "title": "Climate",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "हवामान"
       },
       {
         "id": "c_ddb7558633bb",
         "book": "Cl.9",
         "chapterNo": "5",
         "title": "Natural Vegetation and Wildlife",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "नैसर्गिक वनस्पती आणि वन्यजीवन"
       },
       {
         "id": "c_9b885106683a",
         "book": "Cl.9",
         "chapterNo": "6",
         "title": "Population",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकसंख्या"
       }
     ]
   },
@@ -611,35 +667,40 @@
         "book": "Cl.10",
         "chapterNo": "1",
         "title": "Resources and Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसाधने आणि विकास"
       },
       {
         "id": "c_da3e0da1f88d",
         "book": "Cl.10",
         "chapterNo": "2",
         "title": "Forest and Wildlife Resources",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वने आणि वन्यजीव संसाधने"
       },
       {
         "id": "c_93d6c5c961f4",
         "book": "Cl.10",
         "chapterNo": "3",
         "title": "Water Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जल संसाधने"
       },
       {
         "id": "c_bb7a9e892765",
         "book": "Cl.10",
         "chapterNo": "4",
         "title": "Agriculture",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "शेती"
       },
       {
         "id": "c_cf78e6722c05",
         "book": "Cl.10",
         "chapterNo": "5",
         "title": "Minerals and Energy Resources",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "खनिजे आणि ऊर्जा संसाधने"
       }
     ]
   },
@@ -659,21 +720,24 @@
         "book": "MH",
         "chapterNo": "1",
         "title": "Geography of Maharashtra: Regions, Rivers, Soil, Climate",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्राचा भूगोल: प्रदेश, नद्या, मृदा, हवामान"
       },
       {
         "id": "c_9a5d876475f1",
         "book": "Cl.11-FP G",
         "chapterNo": "2",
         "title": "The Origin and Evolution of the Earth",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पृथ्वीची उत्पत्ती आणि उत्क्रांती"
       },
       {
         "id": "c_1bb0fc6e81c1",
         "book": "Cl.11-FP G",
         "chapterNo": "3",
         "title": "Interior of the Earth",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पृथ्वीचे अंतरंग"
       }
     ]
   },
@@ -693,21 +757,24 @@
         "book": "Cl.11-FP G",
         "chapterNo": "5",
         "title": "Minerals and Rocks",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "खनिजे आणि खडक"
       },
       {
         "id": "c_4a62ccf66b03",
         "book": "Cl.11-FP G",
         "chapterNo": "7",
         "title": "Landforms and their Evolution",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "भूरूपे आणि त्यांची उत्क्रांती"
       },
       {
         "id": "c_ad42e2307c82",
         "book": "Cl.11-FP G",
         "chapterNo": "8",
         "title": "Composition and Structure of Atmosphere",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वातावरणाची संरचना आणि रचना"
       }
     ]
   },
@@ -727,21 +794,24 @@
         "book": "Cl.11-FP G",
         "chapterNo": "9",
         "title": "Solar Radiation, Heat Balance and Temperature",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सौर किरणोत्सर्ग, उष्णता समतोल आणि तापमान"
       },
       {
         "id": "c_b3bef23d1b27",
         "book": "Cl.11-FP G",
         "chapterNo": "10",
         "title": "Atmospheric Circulation and Weather Systems",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वातावरणीय अभिसरण आणि हवामान प्रणाली"
       },
       {
         "id": "c_3aad0ea0ef7e",
         "book": "Cl.11-FP G",
         "chapterNo": "11",
         "title": "Water in the Atmosphere",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "वातावरणातील पाणी"
       }
     ]
   },
@@ -761,21 +831,24 @@
         "book": "Cl.11-FP G",
         "chapterNo": "12",
         "title": "World Climate and Climate Change",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जागतिक हवामान आणि हवामान बदल"
       },
       {
         "id": "c_9923e314b26e",
         "book": "Cl.11-FP G",
         "chapterNo": "13",
         "title": "Water (Oceans)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जल (महासागर)"
       },
       {
         "id": "c_abcee33a02a9",
         "book": "Cl.11-FP G",
         "chapterNo": "15",
         "title": "Life on the Earth",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पृथ्वीवरील जीवसृष्टी"
       }
     ]
   },
@@ -795,35 +868,40 @@
         "book": "Cl.11-FP G",
         "chapterNo": "16",
         "title": "Biodiversity and Conservation",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जैवविविधता आणि संवर्धन"
       },
       {
         "id": "c_e5c37661267b",
         "book": "Cl.11-IPE",
         "chapterNo": "1",
         "title": "India - Location",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारत - स्थान"
       },
       {
         "id": "c_0ba844851bbd",
         "book": "Cl.11-IPE",
         "chapterNo": "3",
         "title": "Drainage System",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "अपवाह प्रणाली"
       },
       {
         "id": "c_1e5c4ddb4f4e",
         "book": "Cl.11-IPE",
         "chapterNo": "4",
         "title": "Climate",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "हवामान"
       },
       {
         "id": "c_1ee85f2a263c",
         "book": "Cl.11-IPE",
         "chapterNo": "5",
         "title": "Natural Vegetation",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नैसर्गिक वनस्पती"
       }
     ]
   },
@@ -867,21 +945,24 @@
         "book": "Cl.11-IPE",
         "chapterNo": "6",
         "title": "Soils",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मृदा"
       },
       {
         "id": "c_c11e98237065",
         "book": "Cl.12-FH G",
         "chapterNo": "1",
         "title": "Human Geography: Nature and Scope",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी भूगोल: स्वरूप आणि व्याप्ती"
       },
       {
         "id": "c_3429771156bc",
         "book": "Cl.12-FH G",
         "chapterNo": "2",
         "title": "The World Population: Distribution, Density and Growth",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जागतिक लोकसंख्या: वितरण, घनता आणि वाढ"
       }
     ]
   },
@@ -901,21 +982,24 @@
         "book": "Cl.12-FH G",
         "chapterNo": "3",
         "title": "Population Composition",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "लोकसंख्या रचना"
       },
       {
         "id": "c_7a1a38116163",
         "book": "Cl.12-FH G",
         "chapterNo": "4",
         "title": "Human Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी विकास"
       },
       {
         "id": "c_2e1c80e7f5b5",
         "book": "Cl.12-FH G",
         "chapterNo": "5",
         "title": "Primary Activities",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "प्राथमिक व्यवसाय"
       }
     ]
   },
@@ -935,21 +1019,24 @@
         "book": "Cl.12-FH G",
         "chapterNo": "6",
         "title": "Secondary Activities",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "द्वितीयक व्यवसाय"
       },
       {
         "id": "c_506366dceca7",
         "book": "Cl.12-FH G",
         "chapterNo": "8",
         "title": "Transport and Communication",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वाहतूक आणि दळणवळण"
       },
       {
         "id": "c_49f136fbb4a5",
         "book": "Cl.12-FH G",
         "chapterNo": "9",
         "title": "International Trade",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आंतरराष्ट्रीय व्यापार"
       }
     ]
   },
@@ -969,21 +1056,24 @@
         "book": "Cl.12-FH G",
         "chapterNo": "10",
         "title": "Human Settlements",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी वसाहती"
       },
       {
         "id": "c_02d978d79f61",
         "book": "Cl.12-IPE co",
         "chapterNo": "1",
         "title": "Population: Distribution, Density, Growth and Composition",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकसंख्या: वितरण, घनता, वाढ आणि रचना"
       },
       {
         "id": "c_a792c4e9df90",
         "book": "Cl.12-IPE co",
         "chapterNo": "2",
         "title": "Migration: Types, Causes and Consequences",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्थलांतर: प्रकार, कारणे आणि परिणाम"
       }
     ]
   },
@@ -1003,21 +1093,24 @@
         "book": "Cl.12-IPE co",
         "chapterNo": "3",
         "title": "Human Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी विकास"
       },
       {
         "id": "c_374848552a61",
         "book": "Cl.12-IPE co",
         "chapterNo": "4",
         "title": "Human Settlements",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मानवी वसाहती"
       },
       {
         "id": "c_fce6efdda04f",
         "book": "Cl.12-IPE co",
         "chapterNo": "5",
         "title": "Land Resources and Agriculture",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भूमी संसाधने आणि शेती"
       }
     ]
   },
@@ -1037,21 +1130,24 @@
         "book": "Cl.12-IPE co",
         "chapterNo": "6",
         "title": "Water Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जल संसाधने"
       },
       {
         "id": "c_d575413d69e8",
         "book": "Cl.12-IPE co",
         "chapterNo": "7",
         "title": "Mineral and Energy Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "खनिज आणि ऊर्जा संसाधने"
       },
       {
         "id": "c_1a0d1571be64",
         "book": "Cl.12-IPE co",
         "chapterNo": "9",
         "title": "Planning and Sustainable Development in Indian Context",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय संदर्भात नियोजन आणि शाश्वत विकास"
       }
     ]
   },
@@ -1095,35 +1191,40 @@
         "book": "Cl.12-IPE co",
         "chapterNo": "10",
         "title": "Transport and Communication",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वाहतूक आणि दळणवळण"
       },
       {
         "id": "c_6d44b866d0f7",
         "book": "Cl.12-IPE co",
         "chapterNo": "11",
         "title": "International Trade",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आंतरराष्ट्रीय व्यापार"
       },
       {
         "id": "c_8e5aff2772f2",
         "book": "Cl.6",
         "chapterNo": "2",
         "title": "Diversity and Discrimination",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विविधता आणि भेदभाव"
       },
       {
         "id": "c_9dd9b7dfe961",
         "book": "Cl.6",
         "chapterNo": "3",
         "title": "What is Government?",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "शासन म्हणजे काय?"
       },
       {
         "id": "c_ef905ffd99e7",
         "book": "Cl.6",
         "chapterNo": "4",
         "title": "Key Elements of a Democratic Government",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "लोकशाही शासनाचे मुख्य घटक"
       }
     ]
   },
@@ -1143,56 +1244,64 @@
         "book": "Cl.6",
         "chapterNo": "5",
         "title": "Panchayati Raj",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पंचायत राज"
       },
       {
         "id": "c_5e46709109b8",
         "book": "Cl.6",
         "chapterNo": "6",
         "title": "Rural Administration",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ग्रामीण प्रशासन"
       },
       {
         "id": "c_81298e44628a",
         "book": "Cl.6",
         "chapterNo": "7",
         "title": "Urban Administration",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नागरी प्रशासन"
       },
       {
         "id": "c_b47f811a66b4",
         "book": "Cl.6",
         "chapterNo": "8",
         "title": "Rural Livelihoods",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ग्रामीण उपजीविका"
       },
       {
         "id": "c_369a5725d81e",
         "book": "Cl.7",
         "chapterNo": "1",
         "title": "On Equality",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "समानतेविषयी"
       },
       {
         "id": "c_db7d82cfdc5a",
         "book": "Cl.7",
         "chapterNo": "2",
         "title": "Role of the Government in Health",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आरोग्यक्षेत्रात शासनाची भूमिका"
       },
       {
         "id": "c_01014bf621e3",
         "book": "Cl.7",
         "chapterNo": "3",
         "title": "How the State Government Works",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राज्य शासन कसे कार्य करते"
       },
       {
         "id": "c_57043dac123f",
         "book": "Cl.7",
         "chapterNo": "4",
         "title": "Growing up as Boys and Girls",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "मुलगे आणि मुली म्हणून वाढताना"
       }
     ]
   },
@@ -1212,14 +1321,16 @@
         "book": "Cl.7",
         "chapterNo": "5",
         "title": "Women Change the World",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्त्रिया जग बदलतात"
       },
       {
         "id": "c_e7df0d3f557e",
         "book": "Cl.7",
         "chapterNo": "8",
         "title": "Markets Around Us",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आपल्या सभोवतालची बाजारपेठ"
       }
     ]
   },
@@ -1239,21 +1350,24 @@
         "book": "Cl.8",
         "chapterNo": "1",
         "title": "The Indian Constitution",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय राज्यघटना"
       },
       {
         "id": "c_8e1bc6290bad",
         "book": "Cl.8",
         "chapterNo": "3",
         "title": "Why Do We Need a Parliament?",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसदेची गरज का आहे?"
       },
       {
         "id": "c_e01f0bdcba0c",
         "book": "Cl.8",
         "chapterNo": "5",
         "title": "Judiciary",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "न्यायव्यवस्था"
       }
     ]
   },
@@ -1273,35 +1387,40 @@
         "book": "Cl.9",
         "chapterNo": "1",
         "title": "What is Democracy? Why Democracy?",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकशाही म्हणजे काय? लोकशाही का?"
       },
       {
         "id": "c_9b58c5bfe4fd",
         "book": "Cl.9",
         "chapterNo": "2",
         "title": "Constitutional Design",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संविधानिक रचना"
       },
       {
         "id": "c_f6f607b93ff1",
         "book": "Cl.9",
         "chapterNo": "3",
         "title": "Electoral Politics",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "निवडणूक राजकारण"
       },
       {
         "id": "c_30f4464c1875",
         "book": "Cl.9",
         "chapterNo": "4",
         "title": "Working of Institutions",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संस्थांचे कार्य"
       },
       {
         "id": "c_02f0e3b6f722",
         "book": "Cl.9",
         "chapterNo": "5",
         "title": "Democratic Rights",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकशाही अधिकार"
       }
     ]
   },
@@ -1321,28 +1440,32 @@
         "book": "Cl.10",
         "chapterNo": "2",
         "title": "Federalism",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संघराज्यवाद (फेडरॅलिझम)"
       },
       {
         "id": "c_5c47e2879682",
         "book": "Cl.10",
         "chapterNo": "4",
         "title": "Gender, Religion and Caste",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्त्री-पुरुष भाव, धर्म आणि जात"
       },
       {
         "id": "c_554305be2629",
         "book": "Cl.10",
         "chapterNo": "6",
         "title": "Political Parties",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राजकीय पक्ष"
       },
       {
         "id": "c_e6ba53f4faa5",
         "book": "Cl.10",
         "chapterNo": "7",
         "title": "Outcomes of Democracy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकशाहीचे परिणाम"
       }
     ]
   },
@@ -1386,21 +1509,24 @@
         "book": "MH",
         "chapterNo": "1",
         "title": "Maharashtra State Legislature",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्र राज्य विधिमंडळ"
       },
       {
         "id": "c_593e85ad2602",
         "book": "MH",
         "chapterNo": "3",
         "title": "Urban Local Bodies",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नागरी स्थानिक स्वराज्य संस्था"
       },
       {
         "id": "c_840bd1d450af",
         "book": "MH",
         "chapterNo": "4",
         "title": "State Election Commission",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राज्य निवडणूक आयोग"
       }
     ]
   },
@@ -1420,42 +1546,48 @@
         "book": "Cl.11-PT",
         "chapterNo": "1",
         "title": "Political Theory: An Introduction",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राजकीय सिद्धांत: प्रस्तावना"
       },
       {
         "id": "c_b92eba7a279b",
         "book": "Cl.11-PT",
         "chapterNo": "2",
         "title": "Freedom",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्वातंत्र्य"
       },
       {
         "id": "c_90136c014a15",
         "book": "Cl.11-PT",
         "chapterNo": "3",
         "title": "Equality",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "समानता"
       },
       {
         "id": "c_abe0c0102ac9",
         "book": "Cl.11-PT",
         "chapterNo": "4",
         "title": "Social Justice",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सामाजिक न्याय"
       },
       {
         "id": "c_03d26f702be7",
         "book": "Cl.11-PT",
         "chapterNo": "5",
         "title": "Rights",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "हक्क"
       },
       {
         "id": "c_12302d8bb837",
         "book": "Cl.11-PT",
         "chapterNo": "6",
         "title": "Citizenship",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नागरिकत्व"
       }
     ]
   },
@@ -1475,70 +1607,80 @@
         "book": "Cl.11-PT",
         "chapterNo": "7",
         "title": "Nationalism",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राष्ट्रवाद"
       },
       {
         "id": "c_9f2dab553267",
         "book": "Cl.11-PT",
         "chapterNo": "8",
         "title": "Secularism",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "धर्मनिरपेक्षता"
       },
       {
         "id": "c_1a94ea9eb09b",
         "book": "Cl.11-PT",
         "chapterNo": "9",
         "title": "Peace",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "शांतता"
       },
       {
         "id": "c_9a1e4adb83fa",
         "book": "Cl.11-PT",
         "chapterNo": "10",
         "title": "Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विकास"
       },
       {
         "id": "c_8ed90de37882",
         "book": "Cl.11-ICW",
         "chapterNo": "1",
         "title": "Constitution: Why and How?",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संविधान: का आणि कसे?"
       },
       {
         "id": "c_84806b1c9e90",
         "book": "Cl.11-ICW",
         "chapterNo": "2",
         "title": "Rights in the Indian Constitution",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय राज्यघटनेतील हक्क"
       },
       {
         "id": "c_2005edb52d79",
         "book": "Cl.11-ICW",
         "chapterNo": "3",
         "title": "Election and Representation",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "निवडणूक आणि प्रतिनिधित्व"
       },
       {
         "id": "c_0ccda51da88b",
         "book": "Cl.11-ICW",
         "chapterNo": "4",
         "title": "Executive",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "कार्यकारी मंडळ"
       },
       {
         "id": "c_355c38c6cade",
         "book": "Cl.11-ICW",
         "chapterNo": "5",
         "title": "Legislature",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विधिमंडळ"
       },
       {
         "id": "c_f4cda30bc4ee",
         "book": "Cl.11-ICW",
         "chapterNo": "6",
         "title": "Judiciary",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "न्यायव्यवस्था"
       }
     ]
   },
@@ -1558,28 +1700,32 @@
         "book": "Cl.11-ICW",
         "chapterNo": "7",
         "title": "Federalism",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संघराज्यवाद (फेडरॅलिझम)"
       },
       {
         "id": "c_01c2c92f7779",
         "book": "Cl.11-ICW",
         "chapterNo": "8",
         "title": "Local Governments",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "स्थानिक स्वराज्य संस्था"
       },
       {
         "id": "c_4bcdcc9d8477",
         "book": "Cl.11-ICW",
         "chapterNo": "9",
         "title": "Constitution as a Living Document",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "जिवंत दस्तऐवज म्हणून संविधान"
       },
       {
         "id": "c_1f3b7f7c25f8",
         "book": "Cl.12-CW P",
         "chapterNo": "6",
         "title": "International Organisations",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आंतरराष्ट्रीय संघटना"
       }
     ]
   },
@@ -1599,28 +1745,32 @@
         "book": "Cl.12-CW P",
         "chapterNo": "8",
         "title": "Environment and Natural Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पर्यावरण आणि नैसर्गिक संसाधने"
       },
       {
         "id": "c_336325df495e",
         "book": "Cl.12-CW P",
         "chapterNo": "9",
         "title": "Globalisation",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "जागतिकीकरण"
       },
       {
         "id": "c_4868f4e0729b",
         "book": "Cl.12-PII",
         "chapterNo": "1",
         "title": "Challenges of Nation Building",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राष्ट्र उभारणीची आव्हाने"
       },
       {
         "id": "c_0ca13c263a34",
         "book": "Cl.6",
         "chapterNo": "6",
         "title": "Changes Around Us",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आपल्या भोवतालचे बदल"
       }
     ]
   },
@@ -1640,21 +1790,24 @@
         "book": "Cl.6",
         "chapterNo": "7",
         "title": "Getting to Know Plants",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "वनस्पतींची ओळख"
       },
       {
         "id": "c_6e2e124142a8",
         "book": "Cl.6",
         "chapterNo": "14",
         "title": "Water",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पाणी"
       },
       {
         "id": "c_96204b5118be",
         "book": "Cl.7",
         "chapterNo": "13",
         "title": "Motion and Time",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गती आणि काळ"
       }
     ]
   },
@@ -1698,7 +1851,8 @@
         "book": "Cl.7",
         "chapterNo": "14",
         "title": "Electric Current and its Effects",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विद्युत प्रवाह आणि त्याचे परिणाम"
       }
     ]
   },
@@ -1718,14 +1872,16 @@
         "book": "Cl.8",
         "chapterNo": "8",
         "title": "Cell - Structure and Functions",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पेशी - रचना व कार्ये"
       },
       {
         "id": "c_ca7620e89e5b",
         "book": "Cl.8",
         "chapterNo": "11",
         "title": "Force and Pressure",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "बल आणि दाब"
       }
     ]
   },
@@ -1745,7 +1901,8 @@
         "book": "Cl.8",
         "chapterNo": "13",
         "title": "Sound",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ध्वनी"
       }
     ]
   },
@@ -1765,21 +1922,24 @@
         "book": "Cl.9",
         "chapterNo": "4",
         "title": "Structure of the Atom",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "अणूची संरचना"
       },
       {
         "id": "c_233740f26ffd",
         "book": "Cl.9",
         "chapterNo": "5",
         "title": "The Fundamental Unit of Life",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जीवनाचे मूलभूत एकक"
       },
       {
         "id": "c_c941f36f229c",
         "book": "Cl.9",
         "chapterNo": "8",
         "title": "Motion",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गती"
       }
     ]
   },
@@ -1799,7 +1959,8 @@
         "book": "Cl.9",
         "chapterNo": "14",
         "title": "Natural Resources",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नैसर्गिक संसाधने"
       }
     ]
   },
@@ -1819,35 +1980,40 @@
         "book": "Cl.10",
         "chapterNo": "4",
         "title": "Carbon and its Compounds",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "कार्बन आणि त्याची संयुगे"
       },
       {
         "id": "c_f129b63c95ad",
         "book": "Cl.10",
         "chapterNo": "6",
         "title": "Life Processes",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जीवन प्रक्रिया"
       },
       {
         "id": "c_42c1e362deec",
         "book": "Cl.10",
         "chapterNo": "12",
         "title": "Electricity",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विद्युत"
       },
       {
         "id": "c_ea6d182c5d9f",
         "book": "Cl.10",
         "chapterNo": "14",
         "title": "Sources of Energy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ऊर्जेचे स्रोत"
       },
       {
         "id": "c_89f7744d79d5",
         "book": "Cl.10",
         "chapterNo": "15",
         "title": "Our Environment",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आपले पर्यावरण"
       }
     ]
   },
@@ -1891,28 +2057,32 @@
         "book": "Cl.9",
         "chapterNo": "2",
         "title": "People as Resource",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसाधन म्हणून लोक"
       },
       {
         "id": "c_de21e6cfef24",
         "book": "Cl.9",
         "chapterNo": "3",
         "title": "Poverty as a Challenge",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आव्हान म्हणून गरिबी"
       },
       {
         "id": "c_e9741eeb1c25",
         "book": "Cl.9",
         "chapterNo": "4",
         "title": "Food Security in India",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतातील अन्न सुरक्षा"
       },
       {
         "id": "c_9d57f2e8cb59",
         "book": "Cl.10",
         "chapterNo": "1",
         "title": "Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "विकास"
       }
     ]
   },
@@ -1932,28 +2102,32 @@
         "book": "Cl.10",
         "chapterNo": "2",
         "title": "Sectors of the Indian Economy",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "भारतीय अर्थव्यवस्थेचे क्षेत्र"
       },
       {
         "id": "c_905d224d0833",
         "book": "Cl.10",
         "chapterNo": "3",
         "title": "Money and Credit",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पैसा आणि पतपुरवठा"
       },
       {
         "id": "c_600e5fc43aec",
         "book": "Cl.10",
         "chapterNo": "4",
         "title": "Globalisation and the Indian Economy",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "जागतिकीकरण आणि भारतीय अर्थव्यवस्था"
       },
       {
         "id": "c_e8d19e3c5e20",
         "book": "Cl.10",
         "chapterNo": "5",
         "title": "Consumer Rights",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ग्राहक हक्क"
       }
     ]
   },
@@ -1973,21 +2147,24 @@
         "book": "Cl.11-12",
         "chapterNo": "Sel.",
         "title": "Indian Economic Development - selected chapters",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय आर्थिक विकास - निवडक प्रकरणे"
       },
       {
         "id": "c_20b8f4edab3a",
         "book": "Cl.11-IED",
         "chapterNo": "1",
         "title": "Indian Economy on the Eve of Independence",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "स्वातंत्र्यपूर्व भारतीय अर्थव्यवस्था"
       },
       {
         "id": "c_b67cbdc7cefd",
         "book": "Cl.11-IED",
         "chapterNo": "2",
         "title": "Indian Economy 1950-1990",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय अर्थव्यवस्था १९५०-१९९०"
       }
     ]
   },
@@ -2007,49 +2184,56 @@
         "book": "Cl.11-IED",
         "chapterNo": "3",
         "title": "Liberalisation, Privatisation and Globalisation: An Appraisal",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "उदारीकरण, खासगीकरण आणि जागतिकीकरण: एक मूल्यमापन"
       },
       {
         "id": "c_6216d867c632",
         "book": "Cl.11-IED",
         "chapterNo": "4",
         "title": "Poverty",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गरिबी"
       },
       {
         "id": "c_6edc50e50ebf",
         "book": "Cl.11-IED",
         "chapterNo": "5",
         "title": "Human Capital Formation in India",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतातील मानवी भांडवल निर्मिती"
       },
       {
         "id": "c_1e51a317f834",
         "book": "Cl.11-IED",
         "chapterNo": "6",
         "title": "Rural Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ग्रामीण विकास"
       },
       {
         "id": "c_c9113e7b7b43",
         "book": "Cl.11-IED",
         "chapterNo": "7",
         "title": "Employment: Growth, Informalisation and Other Issues",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "रोजगार: वाढ, असंघटितीकरण आणि इतर मुद्दे"
       },
       {
         "id": "c_5612f9f3117f",
         "book": "Cl.11-IED",
         "chapterNo": "8",
         "title": "Infrastructure",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पायाभूत सुविधा"
       },
       {
         "id": "c_fed0eaba58de",
         "book": "Cl.11-IED",
         "chapterNo": "9",
         "title": "Environment and Sustainable Development",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पर्यावरण आणि शाश्वत विकास"
       }
     ]
   },
@@ -2069,21 +2253,24 @@
         "book": "Cl.12-Mac ro",
         "chapterNo": "3",
         "title": "Determination of Income and Employment",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "उत्पन्न आणि रोजगार निर्धारण"
       },
       {
         "id": "c_c64b9e91eec4",
         "book": "Cl.12-Mac ro",
         "chapterNo": "4",
         "title": "Government Budget and the Economy",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "शासकीय अर्थसंकल्प आणि अर्थव्यवस्था"
       },
       {
         "id": "c_fa8a6f588684",
         "book": "CSAT",
         "chapterNo": "4",
         "title": "Ratio and Proportion (advanced)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गुणोत्तर आणि प्रमाण (प्रगत)"
       }
     ]
   },
@@ -2103,21 +2290,24 @@
         "book": "CSAT",
         "chapterNo": "5",
         "title": "Simple and Compound Interest",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सरळव्याज आणि चक्रवाढव्याज"
       },
       {
         "id": "c_ffce729c0db6",
         "book": "CSAT",
         "chapterNo": "6",
         "title": "Percentage, Profit and Loss (advanced)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "टक्केवारी, नफा आणि तोटा (प्रगत)"
       },
       {
         "id": "c_bf33d26aa26b",
         "book": "CSAT",
         "chapterNo": "8",
         "title": "Probability",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संभाव्यता"
       }
     ]
   },
@@ -2161,21 +2351,24 @@
         "book": "CSAT",
         "chapterNo": "9",
         "title": "Data Interpretation",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आकडेवारीचे विश्लेषण (Data Interpretation)"
       },
       {
         "id": "c_81b668c29567",
         "book": "CSAT",
         "chapterNo": "10",
         "title": "Logical Reasoning",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "तार्किक युक्तिवाद"
       },
       {
         "id": "c_da2a8613f3e6",
         "book": "Maharashtra State Board",
         "chapterNo": "1",
         "title": "Rise of Shivaji Maharaj and the Maratha Empire",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "छत्रपती शिवाजी महाराजांचा उदय आणि मराठा साम्राज्य"
       }
     ]
   },
@@ -2195,28 +2388,32 @@
         "book": "Maharashtra State Board",
         "chapterNo": "2",
         "title": "Maratha Administration: Ashtapradhan and Revenue System",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मराठा प्रशासन: अष्टप्रधान मंडळ आणि महसूल व्यवस्था"
       },
       {
         "id": "c_8ddecc84d6a6",
         "book": "Maharashtra State Board",
         "chapterNo": "3",
         "title": "Peshwa Period and Expansion of Maratha Power",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पेशवाईचा काळ आणि मराठा सत्तेचा विस्तार"
       },
       {
         "id": "c_80348f423a93",
         "book": "Maharashtra State Board",
         "chapterNo": "5",
         "title": "Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "समाजसुधारक: महात्मा जोतिबा फुले आणि सावित्रीबाई फुले"
       },
       {
         "id": "c_043c4a90019c",
         "book": "Maharashtra State Board",
         "chapterNo": "6",
         "title": "Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "समाजसुधारक: गोपाळ गणेश आगरकर आणि म.गो. रानडे"
       }
     ]
   },
@@ -2236,14 +2433,16 @@
         "book": "Maharashtra State Board",
         "chapterNo": "7",
         "title": "Dr. Babasaheb Ambedkar and the Social Justice Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "डॉ. बाबासाहेब आंबेडकर आणि सामाजिक न्याय चळवळ"
       },
       {
         "id": "c_c85584ecfc39",
         "book": "Maharashtra State Board",
         "chapterNo": "8",
         "title": "Maharshi Dhondo Keshav Karve and Women's Education",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "महर्षी धोंडो केशव कर्वे आणि स्त्री शिक्षण"
       }
     ]
   },
@@ -2263,21 +2462,24 @@
         "book": "Maharashtra State Board",
         "chapterNo": "9",
         "title": "Freedom Movement in Maharashtra (Lokmanya Tilak and others)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील स्वातंत्र्य चळवळ (लोकमान्य टिळक व इतर)"
       },
       {
         "id": "c_23f69f387c4f",
         "book": "Maharashtra State Board",
         "chapterNo": "11",
         "title": "Formation of Maharashtra State (1 May 1960)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्र राज्याची स्थापना (१ मे १९६०)"
       },
       {
         "id": "c_34216d9e6a1f",
         "book": "Maharashtra State Board",
         "chapterNo": "1",
         "title": "Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "प्राकृतिक विभाग: कोकण, सह्याद्री (पश्चिम घाट), देश/पठार, विदर्भ, मराठवाडा"
       }
     ]
   },
@@ -2297,42 +2499,48 @@
         "book": "Maharashtra State Board",
         "chapterNo": "2",
         "title": "River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील नदीप्रणाली: गोदावरी, कृष्णा, तापी, नर्मदा खोरी"
       },
       {
         "id": "c_5027e42230d4",
         "book": "Maharashtra State Board",
         "chapterNo": "3",
         "title": "Climate and Rainfall Pattern of Maharashtra",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्राचे हवामान आणि पर्जन्यमान"
       },
       {
         "id": "c_78fadd58588b",
         "book": "Maharashtra State Board",
         "chapterNo": "4",
         "title": "Soil Types of Maharashtra",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील मृदेचे प्रकार"
       },
       {
         "id": "c_8e5a733011fb",
         "book": "Maharashtra State Board",
         "chapterNo": "5",
         "title": "Agriculture and Major Crops of Maharashtra",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील शेती आणि प्रमुख पिके"
       },
       {
         "id": "c_fbf5535fe025",
         "book": "Maharashtra State Board",
         "chapterNo": "6",
         "title": "Minerals and Industries of Maharashtra",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "महाराष्ट्रातील खनिजे आणि उद्योग"
       },
       {
         "id": "c_523b5f470a5f",
         "book": "Maharashtra State Board",
         "chapterNo": "7",
         "title": "Irrigation Projects and Water Management in Maharashtra",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील सिंचन प्रकल्प आणि जल व्यवस्थापन"
       }
     ]
   },
@@ -2352,21 +2560,24 @@
         "book": "Maharashtra State Board",
         "chapterNo": "8",
         "title": "Administrative Divisions: Districts and Divisions of Maharashtra",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "प्रशासकीय विभाग: महाराष्ट्रातील जिल्हे आणि विभाग"
       },
       {
         "id": "c_b69b77d63986",
         "book": "Maharashtra State Board",
         "chapterNo": "1",
         "title": "Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्र राज्य विधिमंडळ: विधानसभा आणि विधान परिषद"
       },
       {
         "id": "c_ce6228b8ab36",
         "book": "Maharashtra State Board",
         "chapterNo": "2",
         "title": "Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "महाराष्ट्रातील पंचायत राज: जिल्हा परिषद, पंचायत समिती, ग्रामपंचायत"
       }
     ]
   },
@@ -2410,14 +2621,16 @@
         "book": "Maharashtra State Board",
         "chapterNo": "3",
         "title": "Urban Local Bodies: Municipal Corporations and Municipal Councils",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नागरी स्थानिक स्वराज्य संस्था: महानगरपालिका आणि नगरपरिषदा"
       },
       {
         "id": "c_5ac6ca6a181e",
         "book": "Maharashtra State Board",
         "chapterNo": "4",
         "title": "State Election Commission and Local Body Elections",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राज्य निवडणूक आयोग आणि स्थानिक स्वराज्य संस्था निवडणुका"
       }
     ]
   },
@@ -2437,21 +2650,24 @@
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "2",
         "title": "Centre-State Relations / Federalism",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "केंद्र-राज्य संबंध / संघराज्यवाद"
       },
       {
         "id": "c_ffd0c536cb77",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "3",
         "title": "Fundamental Rights",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मूलभूत हक्क"
       },
       {
         "id": "c_4dba020b8a02",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "4",
         "title": "Parliament - Lok Sabha & Rajya Sabha",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसद - लोकसभा आणि राज्यसभा"
       }
     ]
   },
@@ -2471,21 +2687,24 @@
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "5",
         "title": "Supreme Court & Judiciary",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सर्वोच्च न्यायालय आणि न्यायव्यवस्था"
       },
       {
         "id": "c_7aee01a2c0a0",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "6",
         "title": "Panchayati Raj & Local Government",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पंचायत राज आणि स्थानिक स्वराज्य संस्था"
       },
       {
         "id": "c_e15bd5925708",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "7",
         "title": "Political Parties & Elections",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राजकीय पक्ष आणि निवडणुका"
       }
     ]
   },
@@ -2505,21 +2724,24 @@
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "8",
         "title": "President, PM, Council of Ministers",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राष्ट्रपती, पंतप्रधान, मंत्रिपरिषद"
       },
       {
         "id": "c_89011a723d52",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "9",
         "title": "Emergency Provisions / Power Sharing (nearest proxy)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आणीबाणी तरतुदी / सत्तावाटप (जवळचा संदर्भ)"
       },
       {
         "id": "c_e6d0635f5198",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": "10",
         "title": "Constitutional Bodies (EC, UPSC, CAG, Finance Comm.)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संविधानिक संस्था (निवडणूक आयोग, UPSC, CAG, वित्त आयोग)"
       }
     ]
   },
@@ -2539,21 +2761,24 @@
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": "1",
         "title": "Indian National Movement 1870s-1947",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय राष्ट्रीय चळवळ १८७० ते १९४७"
       },
       {
         "id": "c_1f9d754ea3c1",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": "2",
         "title": "Revolt of 1857",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "१८५७ चा उठाव"
       },
       {
         "id": "c_7762b466bb54",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": "4",
         "title": "Advent of Europeans / East India Company",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "युरोपियनांचे आगमन / ईस्ट इंडिया कंपनी"
       }
     ]
   },
@@ -2573,21 +2798,24 @@
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": "5",
         "title": "Land Revenue Systems (Permanent/Ryotwari/Mahalwari)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जमीन महसूल पद्धती (कायमधारा/रयतवारी/महालवारी)"
       },
       {
         "id": "c_ecff0ad1dc82",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": "6",
         "title": "British Education & Press Policy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ब्रिटिश शिक्षण व वृत्तपत्र धोरण"
       },
       {
         "id": "c_d8d4bbdedcb0",
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": "1",
         "title": "Earth's Interior, Rocks, Volcanoes, Earthquakes",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पृथ्वीचे अंतरंग, खडक, ज्वालामुखी, भूकंप"
       }
     ]
   },
@@ -2631,21 +2859,24 @@
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": "2",
         "title": "Atmosphere, Pressure Belts, Winds",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "वातावरण, दाबपट्टे, वारे"
       },
       {
         "id": "c_e91d186e53ca",
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": "3",
         "title": "World Climate / Monsoon Mechanism",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जागतिक हवामान / मान्सून प्रणाली"
       },
       {
         "id": "c_2c0873cac66d",
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": "6",
         "title": "River Systems (India & World)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "नदीप्रणाली (भारत व जग)"
       }
     ]
   },
@@ -2665,21 +2896,24 @@
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": "7",
         "title": "Agricultural Geography / Cropping Patterns",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "कृषी भूगोल / पीक पद्धती"
       },
       {
         "id": "c_d27883f32b51",
         "book": "Shankar IAS - Environment",
         "chapterNo": "1",
         "title": "Biodiversity, Protected Areas, Wildlife",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जैवविविधता, संरक्षित क्षेत्रे, वन्यजीवन"
       },
       {
         "id": "c_c0cb698e8a76",
         "book": "Shankar IAS - Environment",
         "chapterNo": "4",
         "title": "National Parks, Biosphere Reserves, Ramsar Sites",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राष्ट्रीय उद्याने, जीवावरण राखीव क्षेत्रे, रामसर स्थळे"
       }
     ]
   },
@@ -2699,21 +2933,24 @@
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "1",
         "title": "National Income & Growth Indicators",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राष्ट्रीय उत्पन्न व वाढीचे निर्देशांक"
       },
       {
         "id": "c_2763e0bbb51d",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "2",
         "title": "Banking, RBI & Monetary Policy",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "बँकिंग, RBI आणि चलनविषयक धोरण"
       },
       {
         "id": "c_9370089698d5",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "3",
         "title": "Sectors of Economy / Agriculture / Industry",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "अर्थव्यवस्थेची क्षेत्रे / शेती / उद्योग"
       }
     ]
   },
@@ -2733,21 +2970,24 @@
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "4",
         "title": "Trade, Globalisation, Balance of Payments",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "व्यापार, जागतिकीकरण, व्यवहारतोल"
       },
       {
         "id": "c_f22e2f15a77d",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "5",
         "title": "Five-Year Plans, NITI Aayog, Budget & Fiscal Policy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "पंचवार्षिक योजना, नीती आयोग, अर्थसंकल्प व राजकोषीय धोरण"
       },
       {
         "id": "c_e7e61d1fc5bf",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": "6",
         "title": "Poverty, Food Security, PDS",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गरिबी, अन्न सुरक्षा, सार्वजनिक वितरण व्यवस्था"
       }
     ]
   },
@@ -2767,21 +3007,24 @@
         "book": "Cl.6",
         "chapterNo": "2",
         "title": "On the Trail of the Earliest People",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आद्य मानवाच्या शोधात"
       },
       {
         "id": "c_08e7ced3b5ba",
         "book": "Cl.7",
         "chapterNo": "10",
         "title": "Life in the Deserts",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "वाळवंटातील जीवन"
       },
       {
         "id": "c_4d34a2409f7b",
         "book": "Cl.6",
         "chapterNo": "9",
         "title": "Urban Livelihoods",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "नागरी उपजीविका"
       }
     ]
   },
@@ -2801,21 +3044,24 @@
         "book": "Cl.7",
         "chapterNo": "10",
         "title": "Struggles for Equality",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "समानतेसाठीचा संघर्ष"
       },
       {
         "id": "c_e6d51ad42517",
         "book": "Cl.10",
         "chapterNo": "8",
         "title": "Challenges to Democracy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "लोकशाहीसमोरील आव्हाने"
       },
       {
         "id": "u_89b1f29eb9a0",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Advent of Europeans in India",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतात युरोपियनांचे आगमन"
       }
     ]
   },
@@ -2859,21 +3105,24 @@
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": null,
         "title": "Earth's Structure and Landforms",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "पृथ्वीची रचना आणि भूरूपे"
       },
       {
         "id": "u_09ae84c7fefc",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "National Income Concepts",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "राष्ट्रीय उत्पन्न संकल्पना"
       },
       {
         "id": "u_df07c93645ab",
         "book": "Shankar IAS - Environment",
         "chapterNo": null,
         "title": "Biodiversity and Conservation",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जैवविविधता आणि संवर्धन"
       }
     ]
   },
@@ -2893,21 +3142,24 @@
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Economic Growth and Planning",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आर्थिक वाढ आणि नियोजन"
       },
       {
         "id": "u_9d7bc184035a",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Banking and RBI Functions",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "बँकिंग आणि RBI चे कार्य"
       },
       {
         "id": "u_3f036da90d72",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Formation of Indian National Congress",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतीय राष्ट्रीय काँग्रेसची स्थापना"
       }
     ]
   },
@@ -2927,21 +3179,24 @@
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Partition of Bengal & Swadeshi Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "बंगालची फाळणी व स्वदेशी चळवळ"
       },
       {
         "id": "u_e485f61c0fa5",
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": null,
         "title": "Climate - Temperature and Pressure Belts",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "हवामान - तापमान आणि दाबपट्टे"
       },
       {
         "id": "u_3a80b8547778",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Fundamental Duties and DPSP",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "मूलभूत कर्तव्ये आणि मार्गदर्शक तत्त्वे"
       }
     ]
   },
@@ -2961,21 +3216,24 @@
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Fiscal Policy and Union Budget",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राजकोषीय धोरण आणि केंद्रीय अर्थसंकल्प"
       },
       {
         "id": "u_b1971e08294c",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Gandhian Era - Non-Cooperation Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "गांधीयुग - असहकार चळवळ"
       },
       {
         "id": "u_7af76919ab48",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Union Executive - President and PM",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "केंद्रीय कार्यकारी मंडळ - राष्ट्रपती आणि पंतप्रधान"
       }
     ]
   },
@@ -2995,21 +3253,24 @@
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Civil Disobedience Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "सविनय कायदेभंग चळवळ"
       },
       {
         "id": "u_c7500ba26425",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Parliament - Lok Sabha and Rajya Sabha",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संसद - लोकसभा आणि राज्यसभा"
       },
       {
         "id": "u_15c7725840c9",
         "book": "Shankar IAS - Environment",
         "chapterNo": null,
         "title": "Protected Areas and Wildlife of India",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "भारतातील संरक्षित क्षेत्रे आणि वन्यजीवन"
       }
     ]
   },
@@ -3029,21 +3290,24 @@
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Agriculture Economy and Policy",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "कृषी अर्थव्यवस्था आणि धोरण"
       },
       {
         "id": "u_12c8649b7a0c",
         "book": "Spectrum - A Brief History of Modern India",
         "chapterNo": null,
         "title": "Quit India Movement",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "चले जाव चळवळ"
       },
       {
         "id": "u_273630b1c01f",
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": null,
         "title": "World Climate Types",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "जागतिक हवामान प्रकार"
       }
     ]
   },
@@ -3087,21 +3351,24 @@
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Judiciary - Supreme Court and High Courts",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "न्यायव्यवस्था - सर्वोच्च न्यायालय आणि उच्च न्यायालये"
       },
       {
         "id": "u_99ae4297d13d",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Industry and Infrastructure",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "उद्योग आणि पायाभूत सुविधा"
       },
       {
         "id": "u_237b3a7a3fed",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "External Sector - Trade and BoP",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "बाह्य क्षेत्र - व्यापार आणि व्यवहारतोल"
       }
     ]
   },
@@ -3121,21 +3388,24 @@
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": null,
         "title": "Economic Geography - Agriculture",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आर्थिक भूगोल - शेती"
       },
       {
         "id": "u_b460a23f047d",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Constitutional Bodies (EC, CAG, UPSC)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "संविधानिक संस्था (निवडणूक आयोग, CAG, UPSC)"
       },
       {
         "id": "u_a3e5c69d73b1",
         "book": "Ramesh Singh - Indian Economy",
         "chapterNo": null,
         "title": "Employment and Poverty",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "रोजगार आणि गरिबी"
       }
     ]
   },
@@ -3155,21 +3425,24 @@
         "book": "G.C. Leong - Physical & Human Geography",
         "chapterNo": null,
         "title": "Economic Geography - Industry and Minerals",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आर्थिक भूगोल - उद्योग आणि खनिजे"
       },
       {
         "id": "u_188f56b86f85",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Non-Constitutional Bodies (NITI Aayog etc.)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "असांविधानिक संस्था (नीती आयोग इ.)"
       },
       {
         "id": "u_c0b021d10445",
         "book": "M. Laxmikanth - Indian Polity",
         "chapterNo": null,
         "title": "Local Government - Panchayati Raj and Municipalities",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "स्थानिक स्वराज्य संस्था - पंचायत राज आणि नगरपालिका"
       }
     ]
   },
@@ -3189,21 +3462,24 @@
         "book": "Cl.6",
         "chapterNo": "1",
         "title": "Knowing Our Numbers",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "आपल्या संख्यांची ओळख"
       },
       {
         "id": "u_aac53775383e",
         "book": "Cl.6",
         "chapterNo": "9",
         "title": "Data Handling",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आकडेवारी हाताळणी"
       },
       {
         "id": "u_5f9a3126db4b",
         "book": "Cl.7",
         "chapterNo": "3",
         "title": "Data Handling",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आकडेवारी हाताळणी"
       }
     ]
   },
@@ -3223,21 +3499,24 @@
         "book": "Cl.8",
         "chapterNo": "5",
         "title": "Data Handling",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "आकडेवारी हाताळणी"
       },
       {
         "id": "u_473a9dd855a0",
         "book": "Cl.8",
         "chapterNo": "8",
         "title": "Comparing Quantities (%, Profit-Loss, Interest)",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "राशींची तुलना (%, नफा-तोटा, व्याज)"
       },
       {
         "id": "u_a070745589d0",
         "book": "Cl.9",
         "chapterNo": "12",
         "title": "Sound",
-        "marker": "G"
+        "marker": "G",
+        "titleMr": "ध्वनी"
       }
     ]
   },
@@ -3257,7 +3536,8 @@
         "book": "St.Bd",
         "chapterNo": "4",
         "title": "Agriculture Economy and Rural Development Schemes",
-        "marker": "O"
+        "marker": "O",
+        "titleMr": "कृषी अर्थव्यवस्था आणि ग्रामीण विकास योजना"
       }
     ]
   },

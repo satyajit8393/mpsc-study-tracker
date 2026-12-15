@@ -4,6 +4,7 @@ import { usePersistentState } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
 import BookIcon from './BookIcon.jsx'
 import { usePdfManifest, findPdf, openPdf } from '../booksPdf.js'
+import { useLang, chapterTitle } from '../i18n.js'
 
 const MARKER_LABELS = { G: 'Green (must-read)', O: 'Orange (if time permits)', S: 'Skip' }
 
@@ -15,6 +16,7 @@ function Badge({ marker }) {
 
 export default function Books({ progress, setProgress, chapters = defaultChapters, storagePrefix = 'mst_books' }) {
   const pdfManifest = usePdfManifest()
+  const [lang] = useLang()
   // Priority (Green/Orange/Skip) selection persists across reloads, like the
   // other filters on this page.
   const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_marker_sel`, { G: true, O: true, S: false })
@@ -239,7 +241,7 @@ export default function Books({ progress, setProgress, chapters = defaultChapter
                         />
                         <div className="title">
                           {c.chapterNo ? `Ch.${c.chapterNo}: ` : ''}
-                          {c.title}
+                          {chapterTitle(lang, c)}
                           <Badge marker={c.marker} />
                           <span className="page-count-tag">
                             {c.pageCount != null ? `${c.pageCount}p` : 'pages n/a'}

@@ -49,6 +49,10 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
   const go = (fn) => { fn(); if (onClose) onClose() }
   const isGroupC = track === 'groupc'
   const isITPrep = track === 'itprep'
+  // Marathi only applies within the Rajyaseva track (where the toggle is
+  // shown) -- GroupC/ITPrep keep English even if lang was set to 'mr' while
+  // on Rajyaseva, since they have no way to switch it back.
+  const uiLang = !isGroupC && !isITPrep ? lang : 'en'
 
   const isDesktop = useIsDesktop()
   const [sidebarWidth, setSidebarWidth] = usePersistentState('mst_sidebar_width', 320)
@@ -237,39 +241,40 @@ export default function Sidebar({ profileName, track, setTrack, plan, setPlan, v
       <div className="plan-section">
         <div className="plan-section-title">Tools</div>
         <div className={`nav-item ${view === 'notebook' ? 'active' : ''}`} style={{ color: TOOL_ICONS.notebook.color }} onClick={() => go(onOpenNotebook)}>
-          <span className="nav-icon">{TOOL_ICONS.notebook.icon}</span>Mistake / Weak-Topics Notebook
+          <span className="nav-icon">{TOOL_ICONS.notebook.icon}</span>{t(uiLang, 'Mistake / Weak-Topics Notebook')}
         </div>
         {!isITPrep && (
           <div className={`nav-item ${view === 'other-exams' ? 'active' : ''}`} style={{ color: TOOL_ICONS['other-exams'].color }} onClick={() => go(onOpenOtherExams)}>
-            <span className="nav-icon">{TOOL_ICONS['other-exams'].icon}</span>Other Exams (SSC / RRB)
+            <span className="nav-icon">{TOOL_ICONS['other-exams'].icon}</span>{t(uiLang, 'Other Exams (SSC / RRB)')}
           </div>
         )}
         <div className={`nav-item ${view === 'weak-topics' ? 'active' : ''}`} style={{ color: TOOL_ICONS['weak-topics'].color }} onClick={() => go(onOpenWeakTopics)}>
-          <span className="nav-icon">{TOOL_ICONS['weak-topics'].icon}</span>Weak Topics Analysis
+          <span className="nav-icon">{TOOL_ICONS['weak-topics'].icon}</span>{t(uiLang, 'Weak Topics Analysis')}
         </div>
         <div className={`nav-item ${view === 'chat' ? 'active' : ''}`} style={{ color: TOOL_ICONS.chat.color }} onClick={() => go(onOpenChat)}>
-          <span className="nav-icon">{TOOL_ICONS.chat.icon}</span>Ask Claude (Chat)
+          <span className="nav-icon">{TOOL_ICONS.chat.icon}</span>{t(uiLang, 'Ask Claude (Chat)')}
         </div>
         {!isGroupC && !isITPrep && (
           <>
             <div className={`nav-item ${view === 'practice' ? 'active' : ''}`} style={{ color: TOOL_ICONS.practice.color }} onClick={() => go(onOpenPractice)}>
-              <span className="nav-icon">{TOOL_ICONS.practice.icon}</span>Practice Exam (Prelims MCQ)
+              <span className="nav-icon">{TOOL_ICONS.practice.icon}</span>{t(uiLang, 'Practice Exam (Prelims MCQ)')}
             </div>
             <div className={`nav-item ${view === 'mains' ? 'active' : ''}`} style={{ color: TOOL_ICONS.mains.color }} onClick={() => go(onOpenMains)}>
-              <span className="nav-icon">{TOOL_ICONS.mains.icon}</span>Mains Exam
+              <span className="nav-icon">{TOOL_ICONS.mains.icon}</span>{t(uiLang, 'Mains Exam')}
             </div>
             <div className={`nav-item ${view === 'pyq-search' ? 'active' : ''}`} style={{ color: TOOL_ICONS['pyq-search'].color }} onClick={() => go(onOpenPYQSearch)}>
-              <span className="nav-icon">{TOOL_ICONS['pyq-search'].icon}</span>{t(lang, 'Has This Been Asked Before?')}
+              <span className="nav-icon">{TOOL_ICONS['pyq-search'].icon}</span>{t(uiLang, 'Has This Been Asked Before?')}
             </div>
           </>
         )}
         <div className={`nav-item ${view === 'books-pdf' ? 'active' : ''}`} style={{ color: TOOL_ICONS['books-pdf'].color }} onClick={() => go(onOpenBooksPdf)}>
-          <span className="nav-icon">{TOOL_ICONS['books-pdf'].icon}</span>Study Material (PDFs)
+          <span className="nav-icon">{TOOL_ICONS['books-pdf'].icon}</span>{t(uiLang, 'Study Material (PDFs)')}
         </div>
         <div className={`nav-item ${view === 'backup' ? 'active' : ''}`} style={{ color: TOOL_ICONS.backup.color }} onClick={() => go(onOpenBackup)}>
-          <span className="nav-icon">{TOOL_ICONS.backup.icon}</span>Backup &amp; Restore
+          <span className="nav-icon">{TOOL_ICONS.backup.icon}</span>{t(uiLang, 'Backup & Restore')}
         </div>
       </div>
+      <div className="powered-by">Developed by Satyajit Mali</div>
       </div>
       {isDesktop && (
         <div

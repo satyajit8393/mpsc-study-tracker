@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "apkUrl": "http://192.168.1.2:5173/releases/latest.apk",
-  "notes": "New: English/Marathi language toggle for the Rajyaseva track, and a new Syllabus section with the full Prelims + Mains syllabus in both languages."
+  "notes": "New: more sidebar menu items translated to Marathi (Other Exams, Weak Topics, Practice/Mains Exam, etc). Credit line now reads 'Developed by Satyajit Mali'. Also includes manual Marathi translations for most NCERT chapter titles."
 }

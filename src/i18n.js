@@ -25,6 +25,11 @@ const DICT = {
   'Resources': 'संसाधने',
   'Other Exams': 'इतर परीक्षा',
   'Ask AI': 'एआयला विचारा',
+  'Mistake / Weak-Topics Notebook': 'चुका / कच्चे विषय नोंदवही',
+  'Other Exams (SSC / RRB)': 'इतर परीक्षा (SSC / RRB)',
+  'Weak Topics Analysis': 'कच्च्या विषयांचे विश्लेषण',
+  'Ask Claude (Chat)': 'क्लॉडला विचारा (चॅट)',
+  'Practice Exam (Prelims MCQ)': 'सराव परीक्षा (पूर्व MCQ)',
   'Fasttrack Batch': 'फास्टट्रॅक बॅच',
   'Backup & Restore': 'बॅकअप आणि पुनर्संचयन',
   'Behavioral Prep': 'वर्तन तयारी',
@@ -50,4 +55,11 @@ const DICT = {
 export function t(lang, key) {
   if (lang !== 'mr') return key
   return DICT[key] || key
+}
+
+// Chapter titles carry their own titleMr (filled separately, chapter by
+// chapter -- not every chapter has one yet).
+export function chapterTitle(lang, chapter) {
+  if (lang === 'mr' && chapter.titleMr) return chapter.titleMr
+  return chapter.title
 }

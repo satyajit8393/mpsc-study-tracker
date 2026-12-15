@@ -4,6 +4,7 @@ import { usePersistentState, localDateISO } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
 import BookIcon from './BookIcon.jsx'
 import { usePdfManifest, findPdf, openPdf } from '../booksPdf.js'
+import { useLang, chapterTitle } from '../i18n.js'
 
 function parseISO(s) {
   const [y, m, d] = s.split('-').map(Number)
@@ -27,6 +28,7 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
   const todayRef = useRef(null)
   const today = todayISO()
   const pdfManifest = usePdfManifest()
+  const [lang] = useLang()
 
   // Same priority filter as Books & Chapters: multi-select, persisted across reloads.
   const [markerSel, setMarkerSel] = usePersistentState(`${storagePrefix}_marker_sel`, { G: true, O: true, S: false })
@@ -313,7 +315,7 @@ export default function Timetable({ schedule, progress, setProgress, planYear, s
                                   <span>
                                     <BookIcon subject={subject} book={ref.book} bookName={bookName} />
                                     <span title={bookName}>{bookName}</span>{' '}
-                                    Ch.{ref.chapterNo}: {ref.title}
+                                    Ch.{ref.chapterNo}: {chapterTitle(lang, ref)}
                                     {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
                                   </span>
                                 </label>

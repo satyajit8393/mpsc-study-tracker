@@ -636,6 +636,20 @@ input[type=checkbox] {
   color: #999;
 }
 
+.powered-by {
+  margin-top: auto;
+  padding: 14px 16px 2px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.45);
+  text-align: center;
+}
+.login-card .powered-by {
+  margin-top: 16px;
+  padding: 0;
+  color: #aaa;
+}
+
 .today-flag {
   background: var(--tan);
   border: 1px solid var(--tan-border);

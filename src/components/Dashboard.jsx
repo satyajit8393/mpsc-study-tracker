@@ -5,6 +5,7 @@ import { usePersistentState, localDateISO } from '../store.js'
 import { bookDisplayName } from '../bookNames.js'
 import BookIcon from './BookIcon.jsx'
 import { usePdfManifest, findPdf, openPdf } from '../booksPdf.js'
+import { useLang, chapterTitle } from '../i18n.js'
 
 function todayISO() {
   return localDateISO()
@@ -34,6 +35,7 @@ function computeStreak(schedule, dayDone) {
 export default function Dashboard({ schedule, progress, setProgress, planYear, notebook }) {
   const today = todayISO()
   const pdfManifest = usePdfManifest()
+  const [lang] = useLang()
 
   // Same priority filter as Books & Chapters / Daily Timetable: multi-select,
   // persisted across reloads.
@@ -187,7 +189,7 @@ export default function Dashboard({ schedule, progress, setProgress, planYear, n
                             />
                             <span>
                               <BookIcon subject={subject} book={ref.book} bookName={bookName} />
-                              {bookName} Ch.{ref.chapterNo}: {ref.title}
+                              {bookName} Ch.{ref.chapterNo}: {chapterTitle(lang, ref)}
                               {ref.marker && <span className={`badge badge-${ref.marker}`}>{ref.marker}</span>}
                             </span>
                           </label>

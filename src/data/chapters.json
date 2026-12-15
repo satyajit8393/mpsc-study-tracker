@@ -8,7 +8,8 @@
     "title": "What, Where, How and When?",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "काय, कुठे, कसे आणि केव्हा?"
   },
   {
     "id": "c_1b5ea3f9823a",
@@ -19,7 +20,8 @@
     "title": "On the Trail of the Earliest People",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आद्य मानवाच्या शोधात"
   },
   {
     "id": "c_d97ff9b727ef",
@@ -30,7 +32,8 @@
     "title": "From Hunting-Gathering to Growing Food",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "शिकारी-अन्नसंकलनापासून अन्न उत्पादनाकडे"
   },
   {
     "id": "c_e4bef6ac49ae",
@@ -41,7 +44,8 @@
     "title": "In the Earliest Cities",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 43
+    "pageCount": 43,
+    "titleMr": "आरंभीच्या नगरांमध्ये"
   },
   {
     "id": "c_6ff1ee9d0b69",
@@ -52,7 +56,8 @@
     "title": "What Books and Burials Tell Us",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 11
+    "pageCount": 11,
+    "titleMr": "ग्रंथ व समाध्या आपल्याला काय सांगतात"
   },
   {
     "id": "c_ebd61efac67e",
@@ -63,7 +68,8 @@
     "title": "Kingdoms, Kings and an Early Republic",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 11
+    "pageCount": 11,
+    "titleMr": "राज्ये, राजे आणि एक प्राचीन गणराज्य"
   },
   {
     "id": "c_790e5b7981c7",
@@ -74,7 +80,8 @@
     "title": "New Questions and Ideas",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 10
+    "pageCount": 10,
+    "titleMr": "नवे प्रश्न आणि नव्या कल्पना"
   },
   {
     "id": "c_2f719edbb950",
@@ -85,7 +92,8 @@
     "title": "Ashoka, The Emperor Who Gave Up War",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "अशोक, युद्धत्याग करणारा सम्राट"
   },
   {
     "id": "c_e45163455449",
@@ -96,7 +104,8 @@
     "title": "Vital Villages, Thriving Towns",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "महत्त्वाची खेडी, भरभराटीची नगरे"
   },
   {
     "id": "c_4fcadb2fa023",
@@ -107,7 +116,8 @@
     "title": "Traders, Kings and Pilgrims",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "व्यापारी, राजे आणि यात्रेकरू"
   },
   {
     "id": "c_4eac5fb1e31b",
@@ -118,7 +128,8 @@
     "title": "New Empires and Kingdoms",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "नवी साम्राज्ये आणि राज्ये"
   },
   {
     "id": "c_c4c24f671ac4",
@@ -129,7 +140,8 @@
     "title": "Buildings, Paintings and Books",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 15
+    "pageCount": 15,
+    "titleMr": "इमारती, चित्रे आणि ग्रंथ"
   },
   {
     "id": "c_0f7c5312c119",
@@ -140,7 +152,8 @@
     "title": "Tracing Changes Through a Thousand Years",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "सहस्र वर्षांतील बदलांचा मागोवा"
   },
   {
     "id": "c_bf256d650451",
@@ -151,7 +164,8 @@
     "title": "New Kings and Kingdoms",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 8
+    "pageCount": 8,
+    "titleMr": "नवे राजे आणि राज्ये"
   },
   {
     "id": "c_77139999980d",
@@ -162,7 +176,8 @@
     "title": "The Delhi Sultans",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "दिल्लीचे सुलतान"
   },
   {
     "id": "c_04238483adab",
@@ -173,7 +188,8 @@
     "title": "The Mughal Empire",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "मुघल साम्राज्य"
   },
   {
     "id": "c_50d472187771",
@@ -184,7 +200,8 @@
     "title": "Rulers and Buildings",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "शासक आणि इमारती"
   },
   {
     "id": "c_b51144578ab7",
@@ -195,7 +212,8 @@
     "title": "Towns, Traders and Craftspersons",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 65
+    "pageCount": 65,
+    "titleMr": "नगरे, व्यापारी आणि कारागीर"
   },
   {
     "id": "c_afcc18753776",
@@ -206,7 +224,8 @@
     "title": "Tribes, Nomads and Settled Communities",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "जमाती, भटके आणि स्थायिक समाज"
   },
   {
     "id": "c_0486d3b16578",
@@ -217,7 +236,8 @@
     "title": "Devotional Paths to the Divine",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 18
+    "pageCount": 18,
+    "titleMr": "ईश्वरभक्तीचे मार्ग"
   },
   {
     "id": "c_b29b9357ea12",
@@ -228,7 +248,8 @@
     "title": "The Making of Regional Cultures",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 16
+    "pageCount": 16,
+    "titleMr": "प्रादेशिक संस्कृतींची जडणघडण"
   },
   {
     "id": "c_cfadc50f6aef",
@@ -239,7 +260,8 @@
     "title": "Eighteenth-Century Political Formations",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 17
+    "pageCount": 17,
+    "titleMr": "अठराव्या शतकातील राजकीय घडामोडी"
   },
   {
     "id": "c_e87b070150da",
@@ -250,7 +272,8 @@
     "title": "How, When and Where",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "कसे, केव्हा आणि कुठे"
   },
   {
     "id": "c_5c5e762a5c75",
@@ -261,7 +284,8 @@
     "title": "From Trade to Territory",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 37
+    "pageCount": 37,
+    "titleMr": "व्यापारापासून राज्यसत्तेकडे"
   },
   {
     "id": "c_935c13da56af",
@@ -272,7 +296,8 @@
     "title": "Ruling the Countryside",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "ग्रामीण भागावरील सत्ता"
   },
   {
     "id": "c_6610797e7e65",
@@ -283,7 +308,8 @@
     "title": "Tribals, Dikus and the Vision of a Golden Age",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आदिवासी, दिकू आणि सुवर्णयुगाची कल्पना"
   },
   {
     "id": "c_cde0a25951df",
@@ -294,7 +320,8 @@
     "title": "When People Rebel - 1857 and After",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जेव्हा लोक बंड करतात - १८५७ आणि नंतर"
   },
   {
     "id": "c_804509960344",
@@ -305,7 +332,8 @@
     "title": "Weavers, Iron Smelters and Factory Owners",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "विणकर, लोहार आणि कारखानदार"
   },
   {
     "id": "c_16f3f4e4da89",
@@ -316,7 +344,8 @@
     "title": "Civilising the Native, Educating the Nation",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "स्थानिकांचे संस्कारीकरण, राष्ट्राचे शिक्षण"
   },
   {
     "id": "c_56cfcee5aadb",
@@ -327,7 +356,8 @@
     "title": "Women, Caste and Reform",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 23
+    "pageCount": 23,
+    "titleMr": "स्त्रिया, जात आणि सुधारणा"
   },
   {
     "id": "c_820bf7e934f3",
@@ -338,7 +368,8 @@
     "title": "The Making of the National Movement 1870s-1947",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "राष्ट्रीय चळवळीची जडणघडण १८७० ते १९४७"
   },
   {
     "id": "c_f2d4ac5b54c1",
@@ -349,7 +380,8 @@
     "title": "India After Independence",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 33
+    "pageCount": 33,
+    "titleMr": "स्वातंत्र्यानंतरचा भारत"
   },
   {
     "id": "c_dcebcdb42c89",
@@ -360,7 +392,8 @@
     "title": "Modern Maharashtra: Social Reformers and Freedom Movement",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आधुनिक महाराष्ट्र: समाजसुधारक आणि स्वातंत्र्य चळवळ"
   },
   {
     "id": "c_32449bfc74a9",
@@ -371,7 +404,8 @@
     "title": "The Rise of Nationalism in Europe",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "युरोपमधील राष्ट्रवादाचा उदय"
   },
   {
     "id": "c_0bee61ca6ee6",
@@ -382,7 +416,8 @@
     "title": "Nationalism in India",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतातील राष्ट्रवाद"
   },
   {
     "id": "c_1499a2a96826",
@@ -393,7 +428,8 @@
     "title": "The Making of a Global World",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक अर्थव्यवस्थेची जडणघडण"
   },
   {
     "id": "c_f29edb4631b6",
@@ -404,7 +440,8 @@
     "title": "The Age of Industrialisation",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "औद्योगिकीकरणाचा काळ"
   },
   {
     "id": "c_72a15a367e55",
@@ -415,7 +452,8 @@
     "title": "Print Culture and the Modern World",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मुद्रणसंस्कृती आणि आधुनिक जग"
   },
   {
     "id": "c_ad3cef1a0026",
@@ -426,7 +464,8 @@
     "title": "From the Beginning of Time",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "कालारंभापासून"
   },
   {
     "id": "c_7ddb7e9bfd8a",
@@ -437,7 +476,8 @@
     "title": "Writing and City Life",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 23
+    "pageCount": 23,
+    "titleMr": "लेखनकला आणि नागरी जीवन"
   },
   {
     "id": "c_84174492e190",
@@ -448,7 +488,8 @@
     "title": "An Empire Across Three Continents",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "तीन खंडांतील साम्राज्य"
   },
   {
     "id": "c_7c6f5947bbb4",
@@ -459,7 +500,8 @@
     "title": "The Central Islamic Lands",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "मध्य इस्लामी प्रदेश"
   },
   {
     "id": "c_d1f367b85ce1",
@@ -470,7 +512,8 @@
     "title": "Nomadic Empires",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "भटके साम्राज्ये"
   },
   {
     "id": "c_06afc6473aed",
@@ -481,7 +524,8 @@
     "title": "The Three Orders",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 43
+    "pageCount": 43,
+    "titleMr": "तीन वर्ग (वर्णव्यवस्था)"
   },
   {
     "id": "c_f0de9c12d068",
@@ -492,7 +536,8 @@
     "title": "Changing Cultural Traditions",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "बदलत्या सांस्कृतिक परंपरा"
   },
   {
     "id": "c_6f715548f9a6",
@@ -503,7 +548,8 @@
     "title": "Confrontation of Cultures",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 16
+    "pageCount": 16,
+    "titleMr": "संस्कृतींचा संघर्ष"
   },
   {
     "id": "c_873650497700",
@@ -514,7 +560,8 @@
     "title": "The Industrial Revolution",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 26
+    "pageCount": 26,
+    "titleMr": "औद्योगिक क्रांती"
   },
   {
     "id": "c_d47f6cfd1608",
@@ -525,7 +572,8 @@
     "title": "Displacing Indigenous Peoples",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "मूळ रहिवाशांचे विस्थापन"
   },
   {
     "id": "c_926ac89544bd",
@@ -536,7 +584,8 @@
     "title": "Paths to Modernization",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 63
+    "pageCount": 63,
+    "titleMr": "आधुनिकीकरणाचे मार्ग"
   },
   {
     "id": "c_ecf028536080",
@@ -547,7 +596,8 @@
     "title": "Bricks, Beads and Bones: The Harappan Civilisation",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वीटा, मणी आणि हाडे: हडप्पा संस्कृती"
   },
   {
     "id": "c_969999fd8c98",
@@ -558,7 +608,8 @@
     "title": "Kings, Farmers and Towns: Early States and Economies",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राजे, शेतकरी आणि नगरे: आरंभीची राज्ये व अर्थव्यवस्था"
   },
   {
     "id": "c_689264942234",
@@ -569,7 +620,8 @@
     "title": "Kinship, Caste and Class: Early Societies",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नातेसंबंध, जात आणि वर्ग: आरंभीचा समाज"
   },
   {
     "id": "c_d2cace56a2ee",
@@ -580,7 +632,8 @@
     "title": "Thinkers, Beliefs and Buildings: Cultural Developments",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "विचारवंत, श्रद्धा आणि वास्तू: सांस्कृतिक विकास"
   },
   {
     "id": "c_b5b6c16a2b30",
@@ -591,7 +644,8 @@
     "title": "Through the Eyes of Travellers",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रवाशांच्या नजरेतून"
   },
   {
     "id": "c_b0f0ade70e41",
@@ -602,7 +656,8 @@
     "title": "Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भक्ती-सूफी परंपरा: धार्मिक श्रद्धा व भक्तिग्रंथांतील बदल"
   },
   {
     "id": "c_128f7d614aee",
@@ -613,7 +668,8 @@
     "title": "An Imperial Capital: Vijayanagara",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "एक साम्राज्यिक राजधानी: विजयनगर"
   },
   {
     "id": "c_aafb403063c3",
@@ -624,7 +680,8 @@
     "title": "Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "शेतकरी, जमीनदार आणि राज्यसत्ता: कृषिसमाज व मुघल साम्राज्य"
   },
   {
     "id": "c_56bdc4a3718d",
@@ -635,7 +692,8 @@
     "title": "Kings and Chronicles: The Mughal Courts",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राजे आणि बखरी: मुघल दरबार"
   },
   {
     "id": "c_eeca85c43f99",
@@ -646,7 +704,8 @@
     "title": "Colonialism and the Countryside",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वसाहतवाद आणि ग्रामीण भाग"
   },
   {
     "id": "c_10bd7323aad4",
@@ -657,7 +716,8 @@
     "title": "Rebels and the Raj: 1857 Revolt",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बंडखोर आणि ब्रिटिश राज्य: १८५७ चा उठाव"
   },
   {
     "id": "c_b9b5e4188fc7",
@@ -668,7 +728,8 @@
     "title": "Colonial Cities: Urbanisation, Planning and Architecture",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वसाहतकालीन नगरे: नागरीकरण, नियोजन आणि वास्तुकला"
   },
   {
     "id": "c_41048ea5a8dd",
@@ -679,7 +740,8 @@
     "title": "Mahatma Gandhi and the Nationalist Movement",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महात्मा गांधी आणि राष्ट्रीय चळवळ"
   },
   {
     "id": "c_bb63157a86dc",
@@ -690,7 +752,8 @@
     "title": "Understanding Partition",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "फाळणी समजून घेताना"
   },
   {
     "id": "c_d25706424187",
@@ -701,7 +764,8 @@
     "title": "Framing the Constitution",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राज्यघटनेची जडणघडण"
   },
   {
     "id": "c_76c7bbc0603a",
@@ -712,7 +776,8 @@
     "title": "The Earth in the Solar System",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "सूर्यमालेतील पृथ्वी"
   },
   {
     "id": "c_3927d9447eff",
@@ -723,7 +788,8 @@
     "title": "Globe: Latitudes and Longitudes",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "भूगोलक: अक्षवृत्ते आणि रेखावृत्ते"
   },
   {
     "id": "c_ce44b17e4dc3",
@@ -734,7 +800,8 @@
     "title": "Motions of the Earth",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "पृथ्वीच्या गती"
   },
   {
     "id": "c_16c3334c3757",
@@ -745,7 +812,8 @@
     "title": "Maps",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "नकाशे"
   },
   {
     "id": "c_8e69e1f55729",
@@ -756,7 +824,8 @@
     "title": "Major Domains of the Earth",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "पृथ्वीची प्रमुख आवरणे (गोल)"
   },
   {
     "id": "c_994fa49ef60e",
@@ -767,7 +836,8 @@
     "title": "Major Landforms of the Earth",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "पृथ्वीवरील प्रमुख भूरूपे"
   },
   {
     "id": "c_81c1582d6ab8",
@@ -778,7 +848,8 @@
     "title": "Our Country - India",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 15
+    "pageCount": 15,
+    "titleMr": "आपला देश - भारत"
   },
   {
     "id": "c_f7a678e29398",
@@ -789,7 +860,8 @@
     "title": "India: Climate, Vegetation and Wildlife",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 21
+    "pageCount": 21,
+    "titleMr": "भारत: हवामान, वनस्पती आणि वन्यजीवन"
   },
   {
     "id": "c_e0c276426d0f",
@@ -800,7 +872,8 @@
     "title": "Environment",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "पर्यावरण"
   },
   {
     "id": "c_5824dc49de74",
@@ -811,7 +884,8 @@
     "title": "Inside Our Earth",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "आपल्या पृथ्वीच्या अंतरंगात"
   },
   {
     "id": "c_50fd3d0826b6",
@@ -822,7 +896,8 @@
     "title": "Our Changing Earth",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "आपली बदलती पृथ्वी"
   },
   {
     "id": "c_743af6781fec",
@@ -833,7 +908,8 @@
     "title": "Air",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "हवा"
   },
   {
     "id": "c_36b605464d07",
@@ -844,7 +920,8 @@
     "title": "Water",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "पाणी"
   },
   {
     "id": "c_9f1d2813cc76",
@@ -855,7 +932,8 @@
     "title": "Natural Vegetation and Wildlife",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 42
+    "pageCount": 42,
+    "titleMr": "नैसर्गिक वनस्पती आणि वन्यजीवन"
   },
   {
     "id": "c_029779665beb",
@@ -866,7 +944,8 @@
     "title": "Human Environment - Settlement, Transport, Communication",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 10
+    "pageCount": 10,
+    "titleMr": "मानवी पर्यावरण - वसाहत, वाहतूक, दळणवळण"
   },
   {
     "id": "c_3dcaacbeb0ca",
@@ -877,7 +956,8 @@
     "title": "Human-Environment Interactions: Tropical/Sub-Tropical Regions",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "मानव-पर्यावरण परस्परसंबंध: उष्णकटिबंधीय/उपोष्णकटिबंधीय प्रदेश"
   },
   {
     "id": "c_a27ffd3eea99",
@@ -888,7 +968,8 @@
     "title": "Life in the Temperate Grasslands",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "समशीतोष्ण गवताळ प्रदेशातील जीवन"
   },
   {
     "id": "c_08e7ced3b5ba",
@@ -899,7 +980,8 @@
     "title": "Life in the Deserts",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वाळवंटातील जीवन"
   },
   {
     "id": "c_bad3c95d7589",
@@ -910,7 +992,8 @@
     "title": "Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "संसाधने"
   },
   {
     "id": "c_97a07f66e074",
@@ -921,7 +1004,8 @@
     "title": "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 5
+    "pageCount": 5,
+    "titleMr": "भूमी, मृदा, जल, नैसर्गिक वनस्पती व वन्यजीवन संसाधने"
   },
   {
     "id": "c_a6595a13b07a",
@@ -932,7 +1016,8 @@
     "title": "Agriculture",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "शेती"
   },
   {
     "id": "c_85bd8d609e06",
@@ -943,7 +1028,8 @@
     "title": "Industries",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "उद्योग"
   },
   {
     "id": "c_5ea8f9f09ddc",
@@ -954,7 +1040,8 @@
     "title": "Human Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 66
+    "pageCount": 66,
+    "titleMr": "मानवी संसाधने"
   },
   {
     "id": "c_8b43619eea28",
@@ -965,7 +1052,8 @@
     "title": "India - Size and Location",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "भारत - आकार आणि स्थान"
   },
   {
     "id": "c_a13bf5197fd6",
@@ -976,7 +1064,8 @@
     "title": "Physical Features of India",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "भारताची प्राकृतिक रचना"
   },
   {
     "id": "c_3e88f2ebc441",
@@ -987,7 +1076,8 @@
     "title": "Drainage",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "अपवाह (नदीप्रणाली)"
   },
   {
     "id": "c_935c371cd4cc",
@@ -998,7 +1088,8 @@
     "title": "Climate",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 19
+    "pageCount": 19,
+    "titleMr": "हवामान"
   },
   {
     "id": "c_ddb7558633bb",
@@ -1009,7 +1100,8 @@
     "title": "Natural Vegetation and Wildlife",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 11
+    "pageCount": 11,
+    "titleMr": "नैसर्गिक वनस्पती आणि वन्यजीवन"
   },
   {
     "id": "c_9b885106683a",
@@ -1020,7 +1112,8 @@
     "title": "Population",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 10
+    "pageCount": 10,
+    "titleMr": "लोकसंख्या"
   },
   {
     "id": "c_d585d37a7bbf",
@@ -1031,7 +1124,8 @@
     "title": "Resources and Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संसाधने आणि विकास"
   },
   {
     "id": "c_da3e0da1f88d",
@@ -1042,7 +1136,8 @@
     "title": "Forest and Wildlife Resources",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "वने आणि वन्यजीव संसाधने"
   },
   {
     "id": "c_93d6c5c961f4",
@@ -1053,7 +1148,8 @@
     "title": "Water Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 7
+    "pageCount": 7,
+    "titleMr": "जल संसाधने"
   },
   {
     "id": "c_bb7a9e892765",
@@ -1064,7 +1160,8 @@
     "title": "Agriculture",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 39
+    "pageCount": 39,
+    "titleMr": "शेती"
   },
   {
     "id": "c_cf78e6722c05",
@@ -1075,7 +1172,8 @@
     "title": "Minerals and Energy Resources",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 15
+    "pageCount": 15,
+    "titleMr": "खनिजे आणि ऊर्जा संसाधने"
   },
   {
     "id": "c_8bd36dfcdb52",
@@ -1086,7 +1184,8 @@
     "title": "Manufacturing Industries",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 18
+    "pageCount": 18,
+    "titleMr": "उत्पादन उद्योग"
   },
   {
     "id": "c_2d446f09cfa2",
@@ -1097,7 +1196,8 @@
     "title": "Lifelines of National Economy",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 113
+    "pageCount": 113,
+    "titleMr": "राष्ट्रीय अर्थव्यवस्थेच्या जीवनरेखा (दळणवळण व व्यापार)"
   },
   {
     "id": "c_6946c5c8a9dd",
@@ -1108,7 +1208,8 @@
     "title": "Geography of Maharashtra: Regions, Rivers, Soil, Climate",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्राचा भूगोल: प्रदेश, नद्या, मृदा, हवामान"
   },
   {
     "id": "c_ac421c944b32",
@@ -1119,7 +1220,8 @@
     "title": "Geography as a Discipline",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "एक ज्ञानशाखा म्हणून भूगोल"
   },
   {
     "id": "c_9a5d876475f1",
@@ -1130,7 +1232,8 @@
     "title": "The Origin and Evolution of the Earth",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पृथ्वीची उत्पत्ती आणि उत्क्रांती"
   },
   {
     "id": "c_1bb0fc6e81c1",
@@ -1141,7 +1244,8 @@
     "title": "Interior of the Earth",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पृथ्वीचे अंतरंग"
   },
   {
     "id": "c_83409407697a",
@@ -1152,7 +1256,8 @@
     "title": "Distribution of Oceans and Continents",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महासागर आणि खंडांचे वितरण"
   },
   {
     "id": "c_a1960456f6a3",
@@ -1163,7 +1268,8 @@
     "title": "Minerals and Rocks",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "खनिजे आणि खडक"
   },
   {
     "id": "c_181430fd67ce",
@@ -1174,7 +1280,8 @@
     "title": "Geomorphic Processes",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भूरूपनिर्मिती प्रक्रिया"
   },
   {
     "id": "c_4a62ccf66b03",
@@ -1185,7 +1292,8 @@
     "title": "Landforms and their Evolution",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भूरूपे आणि त्यांची उत्क्रांती"
   },
   {
     "id": "c_ad42e2307c82",
@@ -1196,7 +1304,8 @@
     "title": "Composition and Structure of Atmosphere",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वातावरणाची संरचना आणि रचना"
   },
   {
     "id": "c_28b04e52f770",
@@ -1207,7 +1316,8 @@
     "title": "Solar Radiation, Heat Balance and Temperature",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सौर किरणोत्सर्ग, उष्णता समतोल आणि तापमान"
   },
   {
     "id": "c_b3bef23d1b27",
@@ -1218,7 +1328,8 @@
     "title": "Atmospheric Circulation and Weather Systems",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वातावरणीय अभिसरण आणि हवामान प्रणाली"
   },
   {
     "id": "c_3aad0ea0ef7e",
@@ -1229,7 +1340,8 @@
     "title": "Water in the Atmosphere",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वातावरणातील पाणी"
   },
   {
     "id": "c_f76b87a16c0e",
@@ -1240,7 +1352,8 @@
     "title": "World Climate and Climate Change",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक हवामान आणि हवामान बदल"
   },
   {
     "id": "c_9923e314b26e",
@@ -1251,7 +1364,8 @@
     "title": "Water (Oceans)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जल (महासागर)"
   },
   {
     "id": "c_de9e1e7ddc10",
@@ -1262,7 +1376,8 @@
     "title": "Movements of Ocean Water",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महासागरातील पाण्याच्या हालचाली"
   },
   {
     "id": "c_abcee33a02a9",
@@ -1273,7 +1388,8 @@
     "title": "Life on the Earth",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पृथ्वीवरील जीवसृष्टी"
   },
   {
     "id": "c_cbad215d8add",
@@ -1284,7 +1400,8 @@
     "title": "Biodiversity and Conservation",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जैवविविधता आणि संवर्धन"
   },
   {
     "id": "c_e5c37661267b",
@@ -1295,7 +1412,8 @@
     "title": "India - Location",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "भारत - स्थान"
   },
   {
     "id": "c_d5dcc76a6b5a",
@@ -1306,7 +1424,8 @@
     "title": "Structure and Physiography",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "रचना आणि भूरचनाशास्त्र"
   },
   {
     "id": "c_0ba844851bbd",
@@ -1317,7 +1436,8 @@
     "title": "Drainage System",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "अपवाह प्रणाली"
   },
   {
     "id": "c_1e5c4ddb4f4e",
@@ -1328,7 +1448,8 @@
     "title": "Climate",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "हवामान"
   },
   {
     "id": "c_1ee85f2a263c",
@@ -1339,7 +1460,8 @@
     "title": "Natural Vegetation",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 38
+    "pageCount": 38,
+    "titleMr": "नैसर्गिक वनस्पती"
   },
   {
     "id": "c_33f10ac1b7db",
@@ -1350,7 +1472,8 @@
     "title": "Soils",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मृदा"
   },
   {
     "id": "c_dc4f8b1c3811",
@@ -1361,7 +1484,8 @@
     "title": "Natural Hazards and Disasters",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 21
+    "pageCount": 21,
+    "titleMr": "नैसर्गिक आपत्ती आणि संकटे"
   },
   {
     "id": "c_c11e98237065",
@@ -1372,7 +1496,8 @@
     "title": "Human Geography: Nature and Scope",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी भूगोल: स्वरूप आणि व्याप्ती"
   },
   {
     "id": "c_3429771156bc",
@@ -1383,7 +1508,8 @@
     "title": "The World Population: Distribution, Density and Growth",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक लोकसंख्या: वितरण, घनता आणि वाढ"
   },
   {
     "id": "c_811f94f87349",
@@ -1394,7 +1520,8 @@
     "title": "Population Composition",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "लोकसंख्या रचना"
   },
   {
     "id": "c_7a1a38116163",
@@ -1405,7 +1532,8 @@
     "title": "Human Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी विकास"
   },
   {
     "id": "c_2e1c80e7f5b5",
@@ -1416,7 +1544,8 @@
     "title": "Primary Activities",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्राथमिक व्यवसाय"
   },
   {
     "id": "c_d40f022b7824",
@@ -1427,7 +1556,8 @@
     "title": "Secondary Activities",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "द्वितीयक व्यवसाय"
   },
   {
     "id": "c_9a87c7a88384",
@@ -1438,7 +1568,8 @@
     "title": "Tertiary and Quaternary Activities",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "तृतीयक आणि चतुर्थक व्यवसाय"
   },
   {
     "id": "c_506366dceca7",
@@ -1449,7 +1580,8 @@
     "title": "Transport and Communication",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वाहतूक आणि दळणवळण"
   },
   {
     "id": "c_49f136fbb4a5",
@@ -1460,7 +1592,8 @@
     "title": "International Trade",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आंतरराष्ट्रीय व्यापार"
   },
   {
     "id": "c_669bce92db5e",
@@ -1471,7 +1604,8 @@
     "title": "Human Settlements",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी वसाहती"
   },
   {
     "id": "c_02d978d79f61",
@@ -1482,7 +1616,8 @@
     "title": "Population: Distribution, Density, Growth and Composition",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "लोकसंख्या: वितरण, घनता, वाढ आणि रचना"
   },
   {
     "id": "c_a792c4e9df90",
@@ -1493,7 +1628,8 @@
     "title": "Migration: Types, Causes and Consequences",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "स्थलांतर: प्रकार, कारणे आणि परिणाम"
   },
   {
     "id": "c_31e83d2a5500",
@@ -1504,7 +1640,8 @@
     "title": "Human Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी विकास"
   },
   {
     "id": "c_374848552a61",
@@ -1515,7 +1652,8 @@
     "title": "Human Settlements",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी वसाहती"
   },
   {
     "id": "c_fce6efdda04f",
@@ -1526,7 +1664,8 @@
     "title": "Land Resources and Agriculture",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भूमी संसाधने आणि शेती"
   },
   {
     "id": "c_b7ecf186cd35",
@@ -1537,7 +1676,8 @@
     "title": "Water Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जल संसाधने"
   },
   {
     "id": "c_d575413d69e8",
@@ -1548,7 +1688,8 @@
     "title": "Mineral and Energy Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "खनिज आणि ऊर्जा संसाधने"
   },
   {
     "id": "c_a82a451fbf0f",
@@ -1559,7 +1700,8 @@
     "title": "Manufacturing Industries",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उत्पादन उद्योग"
   },
   {
     "id": "c_1a0d1571be64",
@@ -1570,7 +1712,8 @@
     "title": "Planning and Sustainable Development in Indian Context",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतीय संदर्भात नियोजन आणि शाश्वत विकास"
   },
   {
     "id": "c_ebf7325343cf",
@@ -1581,7 +1724,8 @@
     "title": "Transport and Communication",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वाहतूक आणि दळणवळण"
   },
   {
     "id": "c_6d44b866d0f7",
@@ -1592,7 +1736,8 @@
     "title": "International Trade",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आंतरराष्ट्रीय व्यापार"
   },
   {
     "id": "c_047507c11ad2",
@@ -1603,7 +1748,8 @@
     "title": "Geographical Perspective on Selected Issues and Problems",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "निवडक मुद्दे आणि समस्यांवरील भौगोलिक दृष्टिकोन"
   },
   {
     "id": "c_c9cd7a852fee",
@@ -1614,7 +1760,8 @@
     "title": "Understanding Diversity",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "विविधतेची जाणीव"
   },
   {
     "id": "c_8e5aff2772f2",
@@ -1625,7 +1772,8 @@
     "title": "Diversity and Discrimination",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "विविधता आणि भेदभाव"
   },
   {
     "id": "c_9dd9b7dfe961",
@@ -1636,7 +1784,8 @@
     "title": "What is Government?",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "शासन म्हणजे काय?"
   },
   {
     "id": "c_ef905ffd99e7",
@@ -1647,7 +1796,8 @@
     "title": "Key Elements of a Democratic Government",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 38
+    "pageCount": 38,
+    "titleMr": "लोकशाही शासनाचे मुख्य घटक"
   },
   {
     "id": "c_1fa002aff4c0",
@@ -1658,7 +1808,8 @@
     "title": "Panchayati Raj",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 5
+    "pageCount": 5,
+    "titleMr": "पंचायत राज"
   },
   {
     "id": "c_5e46709109b8",
@@ -1669,7 +1820,8 @@
     "title": "Rural Administration",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "ग्रामीण प्रशासन"
   },
   {
     "id": "c_81298e44628a",
@@ -1680,7 +1832,8 @@
     "title": "Urban Administration",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "नागरी प्रशासन"
   },
   {
     "id": "c_b47f811a66b4",
@@ -1691,7 +1844,8 @@
     "title": "Rural Livelihoods",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 33
+    "pageCount": 33,
+    "titleMr": "ग्रामीण उपजीविका"
   },
   {
     "id": "c_4d34a2409f7b",
@@ -1702,7 +1856,8 @@
     "title": "Urban Livelihoods",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नागरी उपजीविका"
   },
   {
     "id": "c_369a5725d81e",
@@ -1713,7 +1868,8 @@
     "title": "On Equality",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "समानतेविषयी"
   },
   {
     "id": "c_db7d82cfdc5a",
@@ -1724,7 +1880,8 @@
     "title": "Role of the Government in Health",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "आरोग्यक्षेत्रात शासनाची भूमिका"
   },
   {
     "id": "c_01014bf621e3",
@@ -1735,7 +1892,8 @@
     "title": "How the State Government Works",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "राज्य शासन कसे कार्य करते"
   },
   {
     "id": "c_57043dac123f",
@@ -1746,7 +1904,8 @@
     "title": "Growing up as Boys and Girls",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "मुलगे आणि मुली म्हणून वाढताना"
   },
   {
     "id": "c_87bec8ef66b2",
@@ -1757,7 +1916,8 @@
     "title": "Women Change the World",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "स्त्रिया जग बदलतात"
   },
   {
     "id": "c_188833360b80",
@@ -1768,7 +1928,8 @@
     "title": "Understanding Media",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "माध्यमे समजून घेताना"
   },
   {
     "id": "c_8a1604457bf3",
@@ -1779,7 +1940,8 @@
     "title": "Understanding Advertising",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "जाहिरात समजून घेताना"
   },
   {
     "id": "c_e7df0d3f557e",
@@ -1790,7 +1952,8 @@
     "title": "Markets Around Us",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 76
+    "pageCount": 76,
+    "titleMr": "आपल्या सभोवतालची बाजारपेठ"
   },
   {
     "id": "c_01096e723a61",
@@ -1801,7 +1964,8 @@
     "title": "A Shirt in the Market",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बाजारातील एक सदरा"
   },
   {
     "id": "c_2d7009a158cd",
@@ -1812,7 +1976,8 @@
     "title": "Struggles for Equality",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "समानतेसाठीचा संघर्ष"
   },
   {
     "id": "c_478cc82222e8",
@@ -1823,7 +1988,8 @@
     "title": "The Indian Constitution",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "भारतीय राज्यघटना"
   },
   {
     "id": "c_955f70c697f9",
@@ -1834,7 +2000,8 @@
     "title": "Understanding Secularism",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "धर्मनिरपेक्षता समजून घेताना"
   },
   {
     "id": "c_8e1bc6290bad",
@@ -1845,7 +2012,8 @@
     "title": "Why Do We Need a Parliament?",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संसदेची गरज का आहे?"
   },
   {
     "id": "c_4dbf0d9957e3",
@@ -1856,7 +2024,8 @@
     "title": "Understanding Laws",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "कायदे समजून घेताना"
   },
   {
     "id": "c_e01f0bdcba0c",
@@ -1867,7 +2036,8 @@
     "title": "Judiciary",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 52
+    "pageCount": 52,
+    "titleMr": "न्यायव्यवस्था"
   },
   {
     "id": "c_ccd0098878d0",
@@ -1878,7 +2048,8 @@
     "title": "Understanding Our Criminal Justice System",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "आपली फौजदारी न्यायव्यवस्था समजून घेताना"
   },
   {
     "id": "c_7bd33a56e26f",
@@ -1889,7 +2060,8 @@
     "title": "Understanding Marginalisation",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "उपेक्षितता समजून घेताना"
   },
   {
     "id": "c_55aef3ff114f",
@@ -1900,7 +2072,8 @@
     "title": "Confronting Marginalisation",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 56
+    "pageCount": 56,
+    "titleMr": "उपेक्षिततेला सामोरे जाताना"
   },
   {
     "id": "c_7589fb1e2670",
@@ -1911,7 +2084,8 @@
     "title": "What is Democracy? Why Democracy?",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "लोकशाही म्हणजे काय? लोकशाही का?"
   },
   {
     "id": "c_9b58c5bfe4fd",
@@ -1922,7 +2096,8 @@
     "title": "Constitutional Design",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "संविधानिक रचना"
   },
   {
     "id": "c_f6f607b93ff1",
@@ -1933,7 +2108,8 @@
     "title": "Electoral Politics",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "निवडणूक राजकारण"
   },
   {
     "id": "c_30f4464c1875",
@@ -1944,7 +2120,8 @@
     "title": "Working of Institutions",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संस्थांचे कार्य"
   },
   {
     "id": "c_02f0e3b6f722",
@@ -1955,7 +2132,8 @@
     "title": "Democratic Rights",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 110
+    "pageCount": 110,
+    "titleMr": "लोकशाही अधिकार"
   },
   {
     "id": "c_5ff810c3eca2",
@@ -1966,7 +2144,8 @@
     "title": "Power Sharing",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "सत्तावाटप"
   },
   {
     "id": "c_dc51e6c20859",
@@ -1977,7 +2156,8 @@
     "title": "Federalism",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संघराज्यवाद (फेडरॅलिझम)"
   },
   {
     "id": "c_b0815b7db961",
@@ -1988,7 +2168,8 @@
     "title": "Democracy and Diversity",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "लोकशाही आणि विविधता"
   },
   {
     "id": "c_5c47e2879682",
@@ -1999,7 +2180,8 @@
     "title": "Gender, Religion and Caste",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 44
+    "pageCount": 44,
+    "titleMr": "स्त्री-पुरुष भाव, धर्म आणि जात"
   },
   {
     "id": "c_a9e982047621",
@@ -2010,7 +2192,8 @@
     "title": "Popular Struggles and Movements",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "लोकचळवळी आणि आंदोलने"
   },
   {
     "id": "c_554305be2629",
@@ -2021,7 +2204,8 @@
     "title": "Political Parties",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "राजकीय पक्ष"
   },
   {
     "id": "c_e6ba53f4faa5",
@@ -2032,7 +2216,8 @@
     "title": "Outcomes of Democracy",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 51
+    "pageCount": 51,
+    "titleMr": "लोकशाहीचे परिणाम"
   },
   {
     "id": "c_e6d51ad42517",
@@ -2043,7 +2228,8 @@
     "title": "Challenges to Democracy",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "लोकशाहीसमोरील आव्हाने"
   },
   {
     "id": "c_80d3ec399f5f",
@@ -2054,7 +2240,8 @@
     "title": "Maharashtra State Legislature",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्र राज्य विधिमंडळ"
   },
   {
     "id": "c_12bac5ff92ed",
@@ -2065,7 +2252,8 @@
     "title": "Panchayati Raj in Maharashtra",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्रातील पंचायत राज"
   },
   {
     "id": "c_593e85ad2602",
@@ -2076,7 +2264,8 @@
     "title": "Urban Local Bodies",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नागरी स्थानिक स्वराज्य संस्था"
   },
   {
     "id": "c_840bd1d450af",
@@ -2087,7 +2276,8 @@
     "title": "State Election Commission",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राज्य निवडणूक आयोग"
   },
   {
     "id": "c_d251df1cebae",
@@ -2098,7 +2288,8 @@
     "title": "Political Theory: An Introduction",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "राजकीय सिद्धांत: प्रस्तावना"
   },
   {
     "id": "c_b92eba7a279b",
@@ -2109,7 +2300,8 @@
     "title": "Freedom",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "स्वातंत्र्य"
   },
   {
     "id": "c_90136c014a15",
@@ -2120,7 +2312,8 @@
     "title": "Equality",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "समानता"
   },
   {
     "id": "c_abe0c0102ac9",
@@ -2131,7 +2324,8 @@
     "title": "Social Justice",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 5
+    "pageCount": 5,
+    "titleMr": "सामाजिक न्याय"
   },
   {
     "id": "c_03d26f702be7",
@@ -2142,7 +2336,8 @@
     "title": "Rights",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 26
+    "pageCount": 26,
+    "titleMr": "हक्क"
   },
   {
     "id": "c_12302d8bb837",
@@ -2153,7 +2348,8 @@
     "title": "Citizenship",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 66
+    "pageCount": 66,
+    "titleMr": "नागरिकत्व"
   },
   {
     "id": "c_9508f2102c2d",
@@ -2164,7 +2360,8 @@
     "title": "Nationalism",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "राष्ट्रवाद"
   },
   {
     "id": "c_9f2dab553267",
@@ -2175,7 +2372,8 @@
     "title": "Secularism",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "धर्मनिरपेक्षता"
   },
   {
     "id": "c_1a94ea9eb09b",
@@ -2186,7 +2384,8 @@
     "title": "Peace",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 5
+    "pageCount": 5,
+    "titleMr": "शांतता"
   },
   {
     "id": "c_9a1e4adb83fa",
@@ -2197,7 +2396,8 @@
     "title": "Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "विकास"
   },
   {
     "id": "c_8ed90de37882",
@@ -2208,7 +2408,8 @@
     "title": "Constitution: Why and How?",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संविधान: का आणि कसे?"
   },
   {
     "id": "c_84806b1c9e90",
@@ -2219,7 +2420,8 @@
     "title": "Rights in the Indian Constitution",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 11
+    "pageCount": 11,
+    "titleMr": "भारतीय राज्यघटनेतील हक्क"
   },
   {
     "id": "c_2005edb52d79",
@@ -2230,7 +2432,8 @@
     "title": "Election and Representation",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 7
+    "pageCount": 7,
+    "titleMr": "निवडणूक आणि प्रतिनिधित्व"
   },
   {
     "id": "c_0ccda51da88b",
@@ -2241,7 +2444,8 @@
     "title": "Executive",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "कार्यकारी मंडळ"
   },
   {
     "id": "c_355c38c6cade",
@@ -2252,7 +2456,8 @@
     "title": "Legislature",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "विधिमंडळ"
   },
   {
     "id": "c_f4cda30bc4ee",
@@ -2263,7 +2468,8 @@
     "title": "Judiciary",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 74
+    "pageCount": 74,
+    "titleMr": "न्यायव्यवस्था"
   },
   {
     "id": "c_c898ed3fcc3b",
@@ -2274,7 +2480,8 @@
     "title": "Federalism",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "संघराज्यवाद (फेडरॅलिझम)"
   },
   {
     "id": "c_01c2c92f7779",
@@ -2285,7 +2492,8 @@
     "title": "Local Governments",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 31
+    "pageCount": 31,
+    "titleMr": "स्थानिक स्वराज्य संस्था"
   },
   {
     "id": "c_4bcdcc9d8477",
@@ -2296,7 +2504,8 @@
     "title": "Constitution as a Living Document",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "जिवंत दस्तऐवज म्हणून संविधान"
   },
   {
     "id": "c_fd7edc9c7c17",
@@ -2307,7 +2516,8 @@
     "title": "The Philosophy of the Constitution",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 105
+    "pageCount": 105,
+    "titleMr": "संविधानाचे तत्त्वज्ञान"
   },
   {
     "id": "c_a39c4697c2d4",
@@ -2318,7 +2528,8 @@
     "title": "The Cold War Era",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "शीतयुद्धाचा काळ"
   },
   {
     "id": "c_b890f8b82d5a",
@@ -2329,7 +2540,8 @@
     "title": "The End of Bipolarity",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "द्विध्रुवीयतेचा अंत"
   },
   {
     "id": "c_c79df2e973b2",
@@ -2340,7 +2552,8 @@
     "title": "US Hegemony in World Politics",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक राजकारणातील अमेरिकेचे वर्चस्व"
   },
   {
     "id": "c_c2438fcdcd6a",
@@ -2351,7 +2564,8 @@
     "title": "Alternative Centres of Power",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सत्तेची पर्यायी केंद्रे"
   },
   {
     "id": "c_a71da8c74e6e",
@@ -2362,7 +2576,8 @@
     "title": "Contemporary South Asia",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "समकालीन दक्षिण आशिया"
   },
   {
     "id": "c_1f3b7f7c25f8",
@@ -2373,7 +2588,8 @@
     "title": "International Organisations",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आंतरराष्ट्रीय संघटना"
   },
   {
     "id": "c_678ae74c4b7b",
@@ -2384,7 +2600,8 @@
     "title": "Security in Contemporary World",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "समकालीन जगातील सुरक्षा"
   },
   {
     "id": "c_dce30527b149",
@@ -2395,7 +2612,8 @@
     "title": "Environment and Natural Resources",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पर्यावरण आणि नैसर्गिक संसाधने"
   },
   {
     "id": "c_336325df495e",
@@ -2406,7 +2624,8 @@
     "title": "Globalisation",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिकीकरण"
   },
   {
     "id": "c_4868f4e0729b",
@@ -2417,7 +2636,8 @@
     "title": "Challenges of Nation Building",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 8
+    "pageCount": 8,
+    "titleMr": "राष्ट्र उभारणीची आव्हाने"
   },
   {
     "id": "c_79f5c4f16d52",
@@ -2428,7 +2648,8 @@
     "title": "Era of One-Party Dominance",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "एकपक्षीय वर्चस्वाचा काळ"
   },
   {
     "id": "c_c403486e0e5c",
@@ -2439,7 +2660,8 @@
     "title": "Politics of Planned Development",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 8
+    "pageCount": 8,
+    "titleMr": "नियोजित विकासाचे राजकारण"
   },
   {
     "id": "c_33126fd9666d",
@@ -2450,7 +2672,8 @@
     "title": "India's External Relations",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 41
+    "pageCount": 41,
+    "titleMr": "भारताचे परराष्ट्र संबंध"
   },
   {
     "id": "c_a2479f2ac1b9",
@@ -2461,7 +2684,8 @@
     "title": "Challenges to and Restoration of the Congress System",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "काँग्रेस व्यवस्थेसमोरील आव्हाने आणि तिची पुनर्स्थापना"
   },
   {
     "id": "c_0d0cdf398f18",
@@ -2472,7 +2696,8 @@
     "title": "The Crisis of Democratic Order",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "लोकशाही व्यवस्थेचे संकट"
   },
   {
     "id": "c_782a920e1f8e",
@@ -2483,7 +2708,8 @@
     "title": "Regional Aspirations",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "प्रादेशिक आकांक्षा"
   },
   {
     "id": "c_ac96211036c0",
@@ -2494,7 +2720,8 @@
     "title": "Recent Developments in Indian Politics",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 69
+    "pageCount": 69,
+    "titleMr": "भारतीय राजकारणातील अलीकडील घडामोडी"
   },
   {
     "id": "c_d46c34bbeccb",
@@ -2505,7 +2732,8 @@
     "title": "Food: Where Does It Come From?",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "अन्न: ते कोठून येते?"
   },
   {
     "id": "c_1da776ee6a41",
@@ -2516,7 +2744,8 @@
     "title": "Components of Food",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 8
+    "pageCount": 8,
+    "titleMr": "अन्नातील घटक"
   },
   {
     "id": "c_bb654679381e",
@@ -2527,7 +2756,8 @@
     "title": "Fibre to Fabric",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 17
+    "pageCount": 17,
+    "titleMr": "तंतूपासून वस्त्रापर्यंत"
   },
   {
     "id": "c_4a094d626b85",
@@ -2538,7 +2768,8 @@
     "title": "Sorting Materials into Groups",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "पदार्थांचे गटात वर्गीकरण"
   },
   {
     "id": "c_95a4805ea58a",
@@ -2549,7 +2780,8 @@
     "title": "Separation of Substances",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "पदार्थांचे पृथक्करण"
   },
   {
     "id": "c_0ca13c263a34",
@@ -2560,7 +2792,8 @@
     "title": "Changes Around Us",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 19
+    "pageCount": 19,
+    "titleMr": "आपल्या भोवतालचे बदल"
   },
   {
     "id": "c_f98aa2543707",
@@ -2571,7 +2804,8 @@
     "title": "Getting to Know Plants",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "वनस्पतींची ओळख"
   },
   {
     "id": "c_c190b1ecdac2",
@@ -2582,7 +2816,8 @@
     "title": "Body Movements",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "शरीराच्या हालचाली"
   },
   {
     "id": "c_edf91e45b6be",
@@ -2593,7 +2828,8 @@
     "title": "The Living Organisms and Their Surroundings",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 16
+    "pageCount": 16,
+    "titleMr": "सजीव आणि त्यांचा परिसर"
   },
   {
     "id": "c_2e341c2a40b6",
@@ -2604,7 +2840,8 @@
     "title": "Motion and Measurement of Distances",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "गती आणि अंतर मापन"
   },
   {
     "id": "c_efc5a5b42fdf",
@@ -2615,7 +2852,8 @@
     "title": "Light, Shadows and Reflections",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "प्रकाश, सावल्या आणि परावर्तन"
   },
   {
     "id": "c_e28dd7ccba89",
@@ -2626,7 +2864,8 @@
     "title": "Electricity and Circuits",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "विद्युत आणि विद्युत मंडल"
   },
   {
     "id": "c_81bf40897a7f",
@@ -2637,7 +2876,8 @@
     "title": "Fun with Magnets",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "चुंबकांची गंमत"
   },
   {
     "id": "c_6e2e124142a8",
@@ -2648,7 +2888,8 @@
     "title": "Water",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "पाणी"
   },
   {
     "id": "c_081aa1176161",
@@ -2659,7 +2900,8 @@
     "title": "Air Around Us",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 15
+    "pageCount": 15,
+    "titleMr": "आपल्या भोवतालची हवा"
   },
   {
     "id": "c_69d65167dbae",
@@ -2670,7 +2912,8 @@
     "title": "Garbage In, Garbage Out",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 11
+    "pageCount": 11,
+    "titleMr": "कचरा आत, कचरा बाहेर"
   },
   {
     "id": "u_25fb807c4518",
@@ -2681,7 +2924,8 @@
     "title": "Nutrition in Plants",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वनस्पतींमधील पोषण"
   },
   {
     "id": "u_725cb931bac6",
@@ -2692,7 +2936,8 @@
     "title": "Nutrition in Animals",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्राण्यांमधील पोषण"
   },
   {
     "id": "u_cdfb94ce69c2",
@@ -2703,7 +2948,8 @@
     "title": "Fibre to Fabric",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "तंतूपासून वस्त्रापर्यंत"
   },
   {
     "id": "c_05156ee2de83",
@@ -2714,7 +2960,8 @@
     "title": "Heat",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 18
+    "pageCount": 18,
+    "titleMr": "उष्णता"
   },
   {
     "id": "c_420d578af273",
@@ -2725,7 +2972,8 @@
     "title": "Acids, Bases and Salts",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 51
+    "pageCount": 51,
+    "titleMr": "आम्ल, आम्लारी आणि क्षार"
   },
   {
     "id": "u_f4ea9b6819c4",
@@ -2736,7 +2984,8 @@
     "title": "Physical and Chemical Changes",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भौतिक आणि रासायनिक बदल"
   },
   {
     "id": "c_97a1065edf02",
@@ -2747,7 +2996,8 @@
     "title": "Weather, Climate and Adaptations of Animals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 12
+    "pageCount": 12,
+    "titleMr": "हवामान, वातावरण आणि प्राण्यांचे अनुकूलन"
   },
   {
     "id": "c_5014c79161ec",
@@ -2758,7 +3008,8 @@
     "title": "Winds, Storms and Cyclones",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 16
+    "pageCount": 16,
+    "titleMr": "वारे, वादळे आणि चक्रीवादळे"
   },
   {
     "id": "u_8be37161104b",
@@ -2769,7 +3020,8 @@
     "title": "Soil",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मृदा"
   },
   {
     "id": "c_bf81b2a01e84",
@@ -2780,7 +3032,8 @@
     "title": "Respiration in Organisms",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "सजीवांमधील श्वसन"
   },
   {
     "id": "u_9054c38d563b",
@@ -2791,7 +3044,8 @@
     "title": "Transportation in Animals and Plants",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्राणी आणि वनस्पतींमधील वहन"
   },
   {
     "id": "u_e1da960d7f4a",
@@ -2802,7 +3056,8 @@
     "title": "Reproduction in Plants",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वनस्पतींमधील प्रजनन"
   },
   {
     "id": "c_96204b5118be",
@@ -2813,7 +3068,8 @@
     "title": "Motion and Time",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 63
+    "pageCount": 63,
+    "titleMr": "गती आणि काळ"
   },
   {
     "id": "c_fd6a17ed84e4",
@@ -2824,7 +3080,8 @@
     "title": "Electric Current and its Effects",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 75
+    "pageCount": 75,
+    "titleMr": "विद्युत प्रवाह आणि त्याचे परिणाम"
   },
   {
     "id": "u_7a3419756c71",
@@ -2835,7 +3092,8 @@
     "title": "Light",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रकाश"
   },
   {
     "id": "u_5cc79081a331",
@@ -2846,7 +3104,8 @@
     "title": "Water: A Precious Resource",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पाणी: एक मौल्यवान संसाधन"
   },
   {
     "id": "u_cd3c0c45c8b0",
@@ -2857,7 +3116,8 @@
     "title": "Forests: Our Lifeline",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वने: आपली जीवनरेखा"
   },
   {
     "id": "u_66c712263a4b",
@@ -2868,7 +3128,8 @@
     "title": "Wastewater Story",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सांडपाण्याची कहाणी"
   },
   {
     "id": "u_8523bd1a5433",
@@ -2879,7 +3140,8 @@
     "title": "Crop Production and Management",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पीक उत्पादन आणि व्यवस्थापन"
   },
   {
     "id": "c_92e73b0c0751",
@@ -2890,7 +3152,8 @@
     "title": "Microorganisms: Friend and Foe",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 33
+    "pageCount": 33,
+    "titleMr": "सूक्ष्मजीव: मित्र आणि शत्रू"
   },
   {
     "id": "c_3de6f86ce37f",
@@ -2901,7 +3164,8 @@
     "title": "Synthetic Fibres and Plastics",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "संश्लेषित तंतू आणि प्लास्टिक"
   },
   {
     "id": "u_36605a99c8ab",
@@ -2912,7 +3176,8 @@
     "title": "Materials: Metals and Non-Metals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पदार्थ: धातू आणि अधातू"
   },
   {
     "id": "c_728c29f81a1d",
@@ -2923,7 +3188,8 @@
     "title": "Coal and Petroleum",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 57
+    "pageCount": 57,
+    "titleMr": "कोळसा आणि खनिज तेल"
   },
   {
     "id": "u_e54e2458b7a6",
@@ -2934,7 +3200,8 @@
     "title": "Combustion and Flame",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "ज्वलन आणि ज्योत"
   },
   {
     "id": "u_738002869a73",
@@ -2945,7 +3212,8 @@
     "title": "Conservation of Plants and Animals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वनस्पती व प्राण्यांचे संवर्धन"
   },
   {
     "id": "c_b2362e978ced",
@@ -2956,7 +3224,8 @@
     "title": "Cell - Structure and Functions",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "पेशी - रचना व कार्ये"
   },
   {
     "id": "u_870d1ca84834",
@@ -2967,7 +3236,8 @@
     "title": "Reproduction in Animals",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्राण्यांमधील प्रजनन"
   },
   {
     "id": "u_8b43771bf9c6",
@@ -2978,7 +3248,8 @@
     "title": "Reaching the Age of Adolescence",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "किशोरावस्थेकडे वाटचाल"
   },
   {
     "id": "c_ca7620e89e5b",
@@ -2989,7 +3260,8 @@
     "title": "Force and Pressure",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 65
+    "pageCount": 65,
+    "titleMr": "बल आणि दाब"
   },
   {
     "id": "u_ffa43de39e9f",
@@ -3000,7 +3272,8 @@
     "title": "Friction",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "घर्षण"
   },
   {
     "id": "c_a834f51e374e",
@@ -3011,7 +3284,8 @@
     "title": "Sound",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 58
+    "pageCount": 58,
+    "titleMr": "ध्वनी"
   },
   {
     "id": "u_e7b5b319107b",
@@ -3022,7 +3296,8 @@
     "title": "Chemical Effects of Electric Current",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "विद्युत प्रवाहाचे रासायनिक परिणाम"
   },
   {
     "id": "u_84d67842df5e",
@@ -3033,7 +3308,8 @@
     "title": "Some Natural Phenomena",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "काही नैसर्गिक घटना"
   },
   {
     "id": "u_f1e3a58e43bf",
@@ -3044,7 +3320,8 @@
     "title": "Light",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रकाश"
   },
   {
     "id": "c_207c90f7746b",
@@ -3055,7 +3332,8 @@
     "title": "Stars and the Solar System",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 42
+    "pageCount": 42,
+    "titleMr": "तारे आणि सूर्यमाला"
   },
   {
     "id": "u_df4b9a3f75b2",
@@ -3066,7 +3344,8 @@
     "title": "Pollution of Air and Water",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "हवा आणि पाण्याचे प्रदूषण"
   },
   {
     "id": "c_41d211380922",
@@ -3077,7 +3356,8 @@
     "title": "Matter in Our Surroundings",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 31
+    "pageCount": 31,
+    "titleMr": "आपल्या सभोवतालचा पदार्थ"
   },
   {
     "id": "u_242b76772eb1",
@@ -3088,7 +3368,8 @@
     "title": "Is Matter Around Us Pure?",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आपल्या सभोवतालचा पदार्थ शुद्ध आहे का?"
   },
   {
     "id": "c_3dac2b0a60e4",
@@ -3099,7 +3380,8 @@
     "title": "Atoms and Molecules",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "अणू आणि रेणू"
   },
   {
     "id": "c_06272b4e2ce6",
@@ -3110,7 +3392,8 @@
     "title": "Structure of the Atom",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "अणूची संरचना"
   },
   {
     "id": "c_233740f26ffd",
@@ -3121,7 +3404,8 @@
     "title": "The Fundamental Unit of Life",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "जीवनाचे मूलभूत एकक"
   },
   {
     "id": "u_07eed557544e",
@@ -3132,7 +3416,8 @@
     "title": "Tissues",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "ऊती"
   },
   {
     "id": "u_3d3f629ec5e0",
@@ -3143,7 +3428,8 @@
     "title": "Diversity in Living Organisms",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सजीवांमधील विविधता"
   },
   {
     "id": "c_c941f36f229c",
@@ -3154,7 +3440,8 @@
     "title": "Motion",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 63
+    "pageCount": 63,
+    "titleMr": "गती"
   },
   {
     "id": "u_a489bec6ea84",
@@ -3165,7 +3452,8 @@
     "title": "Force and Laws of Motion",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बल आणि गतीचे नियम"
   },
   {
     "id": "c_cc56cb6622b3",
@@ -3176,7 +3464,8 @@
     "title": "Gravitation",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "गुरुत्वाकर्षण"
   },
   {
     "id": "u_c417121db6e1",
@@ -3187,7 +3476,8 @@
     "title": "Work and Energy",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "कार्य आणि ऊर्जा"
   },
   {
     "id": "u_a070745589d0",
@@ -3198,7 +3488,8 @@
     "title": "Sound",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "ध्वनी"
   },
   {
     "id": "c_736d0e8c9ab0",
@@ -3209,7 +3500,8 @@
     "title": "Why Do We Fall Ill?",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "आपण आजारी का पडतो?"
   },
   {
     "id": "c_ec18560a2fdd",
@@ -3220,7 +3512,8 @@
     "title": "Natural Resources",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 73
+    "pageCount": 73,
+    "titleMr": "नैसर्गिक संसाधने"
   },
   {
     "id": "u_af68e20d89e6",
@@ -3231,7 +3524,8 @@
     "title": "Improvement in Food Resources",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "अन्न संसाधनांमध्ये सुधारणा"
   },
   {
     "id": "c_7bbf79cfeba7",
@@ -3242,7 +3536,8 @@
     "title": "Chemical Reactions and Equations",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 13
+    "pageCount": 13,
+    "titleMr": "रासायनिक अभिक्रिया आणि समीकरणे"
   },
   {
     "id": "u_f943c0bdd315",
@@ -3253,7 +3548,8 @@
     "title": "Acids, Bases and Salts",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आम्ल, आम्लारी आणि क्षार"
   },
   {
     "id": "c_aed5f68f0eca",
@@ -3264,7 +3560,8 @@
     "title": "Metals and Non-Metals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "धातू आणि अधातू"
   },
   {
     "id": "c_7a6803f5c45f",
@@ -3275,7 +3572,8 @@
     "title": "Carbon and its Compounds",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "कार्बन आणि त्याची संयुगे"
   },
   {
     "id": "u_747f62ac616d",
@@ -3286,7 +3584,8 @@
     "title": "Periodic Classification of Elements",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मूलद्रव्यांचे आवर्त सारणीनुसार वर्गीकरण"
   },
   {
     "id": "c_f129b63c95ad",
@@ -3297,7 +3596,8 @@
     "title": "Life Processes",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "जीवन प्रक्रिया"
   },
   {
     "id": "u_1110b185ccca",
@@ -3308,7 +3608,8 @@
     "title": "Control and Coordination",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नियंत्रण आणि समन्वय"
   },
   {
     "id": "c_6882f4445c54",
@@ -3319,7 +3620,8 @@
     "title": "How do Organisms Reproduce?",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 7
+    "pageCount": 7,
+    "titleMr": "सजीव पुनरुत्पादन कसे करतात?"
   },
   {
     "id": "c_b1ec2826a7c5",
@@ -3330,7 +3632,8 @@
     "title": "Heredity and Evolution",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "आनुवंशिकता आणि उत्क्रांती"
   },
   {
     "id": "u_4561c838a71c",
@@ -3341,7 +3644,8 @@
     "title": "Light - Reflection and Refraction",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रकाश - परावर्तन आणि अपवर्तन"
   },
   {
     "id": "u_c8ad9a2d1eb4",
@@ -3352,7 +3656,8 @@
     "title": "The Human Eye and the Colourful World",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मानवी डोळा आणि रंगीबेरंगी जग"
   },
   {
     "id": "c_42c1e362deec",
@@ -3363,7 +3668,8 @@
     "title": "Electricity",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "विद्युत"
   },
   {
     "id": "u_fdeac3622508",
@@ -3374,7 +3680,8 @@
     "title": "Magnetic Effects of Electric Current",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "विद्युत प्रवाहाचे चुंबकीय परिणाम"
   },
   {
     "id": "c_ea6d182c5d9f",
@@ -3385,7 +3692,8 @@
     "title": "Sources of Energy",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 27
+    "pageCount": 27,
+    "titleMr": "ऊर्जेचे स्रोत"
   },
   {
     "id": "c_89f7744d79d5",
@@ -3396,7 +3704,8 @@
     "title": "Our Environment",
     "marker": "G",
     "paperType": "P",
-    "pageCount": 196
+    "pageCount": 196,
+    "titleMr": "आपले पर्यावरण"
   },
   {
     "id": "c_22c3e5730b7f",
@@ -3407,7 +3716,8 @@
     "title": "Management of Natural Resources",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 16
+    "pageCount": 16,
+    "titleMr": "नैसर्गिक संसाधनांचे व्यवस्थापन"
   },
   {
     "id": "c_2802e24501d3",
@@ -3418,7 +3728,8 @@
     "title": "The Story of Village Palampur",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "पालमपूर गावाची कहाणी"
   },
   {
     "id": "c_44fc691876db",
@@ -3429,7 +3740,8 @@
     "title": "People as Resource",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 15
+    "pageCount": 15,
+    "titleMr": "संसाधन म्हणून लोक"
   },
   {
     "id": "c_de21e6cfef24",
@@ -3440,7 +3752,8 @@
     "title": "Poverty as a Challenge",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 4
+    "pageCount": 4,
+    "titleMr": "आव्हान म्हणून गरिबी"
   },
   {
     "id": "c_e9741eeb1c25",
@@ -3451,7 +3764,8 @@
     "title": "Food Security in India",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 23
+    "pageCount": 23,
+    "titleMr": "भारतातील अन्न सुरक्षा"
   },
   {
     "id": "c_9d57f2e8cb59",
@@ -3462,7 +3776,8 @@
     "title": "Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "विकास"
   },
   {
     "id": "c_4fe2987a3074",
@@ -3473,7 +3788,8 @@
     "title": "Sectors of the Indian Economy",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "भारतीय अर्थव्यवस्थेचे क्षेत्र"
   },
   {
     "id": "c_905d224d0833",
@@ -3484,7 +3800,8 @@
     "title": "Money and Credit",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "पैसा आणि पतपुरवठा"
   },
   {
     "id": "c_600e5fc43aec",
@@ -3495,7 +3812,8 @@
     "title": "Globalisation and the Indian Economy",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "जागतिकीकरण आणि भारतीय अर्थव्यवस्था"
   },
   {
     "id": "c_e8d19e3c5e20",
@@ -3506,7 +3824,8 @@
     "title": "Consumer Rights",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 52
+    "pageCount": 52,
+    "titleMr": "ग्राहक हक्क"
   },
   {
     "id": "c_7919856d6a27",
@@ -3517,7 +3836,8 @@
     "title": "Indian Economic Development - selected chapters",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतीय आर्थिक विकास - निवडक प्रकरणे"
   },
   {
     "id": "c_20b8f4edab3a",
@@ -3528,7 +3848,8 @@
     "title": "Indian Economy on the Eve of Independence",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 14
+    "pageCount": 14,
+    "titleMr": "स्वातंत्र्यपूर्व भारतीय अर्थव्यवस्था"
   },
   {
     "id": "c_b67cbdc7cefd",
@@ -3539,7 +3860,8 @@
     "title": "Indian Economy 1950-1990",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 22
+    "pageCount": 22,
+    "titleMr": "भारतीय अर्थव्यवस्था १९५०-१९९०"
   },
   {
     "id": "c_d34392e46e63",
@@ -3550,7 +3872,8 @@
     "title": "Liberalisation, Privatisation and Globalisation: An Appraisal",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "उदारीकरण, खासगीकरण आणि जागतिकीकरण: एक मूल्यमापन"
   },
   {
     "id": "c_6216d867c632",
@@ -3561,7 +3884,8 @@
     "title": "Poverty",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 19
+    "pageCount": 19,
+    "titleMr": "गरिबी"
   },
   {
     "id": "c_6edc50e50ebf",
@@ -3572,7 +3896,8 @@
     "title": "Human Capital Formation in India",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "भारतातील मानवी भांडवल निर्मिती"
   },
   {
     "id": "c_1e51a317f834",
@@ -3583,7 +3908,8 @@
     "title": "Rural Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 17
+    "pageCount": 17,
+    "titleMr": "ग्रामीण विकास"
   },
   {
     "id": "c_c9113e7b7b43",
@@ -3594,7 +3920,8 @@
     "title": "Employment: Growth, Informalisation and Other Issues",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "रोजगार: वाढ, असंघटितीकरण आणि इतर मुद्दे"
   },
   {
     "id": "c_5612f9f3117f",
@@ -3605,7 +3932,8 @@
     "title": "Infrastructure",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "पायाभूत सुविधा"
   },
   {
     "id": "c_fed0eaba58de",
@@ -3616,7 +3944,8 @@
     "title": "Environment and Sustainable Development",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "पर्यावरण आणि शाश्वत विकास"
   },
   {
     "id": "c_3572a829590e",
@@ -3627,7 +3956,8 @@
     "title": "Comparative Development Experience of India and its Neighbours",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 60
+    "pageCount": 60,
+    "titleMr": "भारत व शेजारी देशांचा तुलनात्मक विकास अनुभव"
   },
   {
     "id": "c_8529ab1891b8",
@@ -3638,7 +3968,8 @@
     "title": "National Income Accounting",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राष्ट्रीय उत्पन्न लेखांकन"
   },
   {
     "id": "c_6859272e081c",
@@ -3649,7 +3980,8 @@
     "title": "Money and Banking",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पैसा आणि बँकिंग"
   },
   {
     "id": "c_c877154ef12d",
@@ -3660,7 +3992,8 @@
     "title": "Determination of Income and Employment",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उत्पन्न आणि रोजगार निर्धारण"
   },
   {
     "id": "c_c64b9e91eec4",
@@ -3671,7 +4004,8 @@
     "title": "Government Budget and the Economy",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "शासकीय अर्थसंकल्प आणि अर्थव्यवस्था"
   },
   {
     "id": "c_7b694102259c",
@@ -3682,7 +4016,8 @@
     "title": "Open Economy Macroeconomics",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "खुल्या अर्थव्यवस्थेचे समग्रलक्षी अर्थशास्त्र"
   },
   {
     "id": "c_fa8a6f588684",
@@ -3693,7 +4028,8 @@
     "title": "Ratio and Proportion (advanced)",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "गुणोत्तर आणि प्रमाण (प्रगत)"
   },
   {
     "id": "c_41cdd306cc39",
@@ -3704,7 +4040,8 @@
     "title": "Simple and Compound Interest",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सरळव्याज आणि चक्रवाढव्याज"
   },
   {
     "id": "c_ffce729c0db6",
@@ -3715,7 +4052,8 @@
     "title": "Percentage, Profit and Loss (advanced)",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "टक्केवारी, नफा आणि तोटा (प्रगत)"
   },
   {
     "id": "c_599ac92400d5",
@@ -3726,7 +4064,8 @@
     "title": "Permutation and Combination",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "क्रमचय आणि संचय"
   },
   {
     "id": "c_bf33d26aa26b",
@@ -3737,7 +4076,8 @@
     "title": "Probability",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संभाव्यता"
   },
   {
     "id": "c_41f7dbf86a77",
@@ -3748,7 +4088,8 @@
     "title": "Data Interpretation",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आकडेवारीचे विश्लेषण (Data Interpretation)"
   },
   {
     "id": "c_81b668c29567",
@@ -3759,7 +4100,8 @@
     "title": "Logical Reasoning",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "तार्किक युक्तिवाद"
   },
   {
     "id": "u_4673df8fbada",
@@ -3770,7 +4112,8 @@
     "title": "Knowing Our Numbers",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आपल्या संख्यांची ओळख"
   },
   {
     "id": "u_6ca57ca14995",
@@ -3781,7 +4124,8 @@
     "title": "Whole Numbers",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पूर्ण संख्या"
   },
   {
     "id": "u_5bab74821ca9",
@@ -3792,7 +4136,8 @@
     "title": "Playing with Numbers",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संख्यांशी खेळताना"
   },
   {
     "id": "u_f0782e5b5305",
@@ -3803,7 +4148,8 @@
     "title": "Basic Geometrical Ideas",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भौमितिक मूलभूत कल्पना"
   },
   {
     "id": "u_cbe8620a03c1",
@@ -3814,7 +4160,8 @@
     "title": "Understanding Elementary Shapes",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्राथमिक आकृत्या समजून घेताना"
   },
   {
     "id": "u_fe6bd0afd6bf",
@@ -3825,7 +4172,8 @@
     "title": "Integers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पूर्णांक संख्या"
   },
   {
     "id": "u_3f7fac75bd99",
@@ -3836,7 +4184,8 @@
     "title": "Fractions",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "अपूर्णांक"
   },
   {
     "id": "u_d25e28624543",
@@ -3847,7 +4196,8 @@
     "title": "Decimals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "दशांश अपूर्णांक"
   },
   {
     "id": "u_aac53775383e",
@@ -3858,7 +4208,8 @@
     "title": "Data Handling",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आकडेवारी हाताळणी"
   },
   {
     "id": "u_5992ba454263",
@@ -3869,7 +4220,8 @@
     "title": "Mensuration",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "क्षेत्रफळ व घनफळ मापन"
   },
   {
     "id": "u_0c7f727558ba",
@@ -3880,7 +4232,8 @@
     "title": "Algebra",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बीजगणित"
   },
   {
     "id": "u_3050fa701a24",
@@ -3891,7 +4244,8 @@
     "title": "Ratio and Proportion",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "गुणोत्तर आणि प्रमाण"
   },
   {
     "id": "u_a7782d13e3b6",
@@ -3902,7 +4256,8 @@
     "title": "Symmetry",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सममिती"
   },
   {
     "id": "u_34e0111398f1",
@@ -3913,7 +4268,8 @@
     "title": "Integers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पूर्णांक संख्या"
   },
   {
     "id": "u_f7ff42ff0016",
@@ -3924,7 +4280,8 @@
     "title": "Fractions and Decimals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "अपूर्णांक आणि दशांश अपूर्णांक"
   },
   {
     "id": "u_5f9a3126db4b",
@@ -3935,7 +4292,8 @@
     "title": "Data Handling",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आकडेवारी हाताळणी"
   },
   {
     "id": "u_c82bff6997d7",
@@ -3946,7 +4304,8 @@
     "title": "Simple Equations",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सरळ समीकरणे"
   },
   {
     "id": "u_12b4ee6cbc4a",
@@ -3957,7 +4316,8 @@
     "title": "Lines and Angles",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "रेषा आणि कोन"
   },
   {
     "id": "u_c79deb669284",
@@ -3968,7 +4328,8 @@
     "title": "The Triangle and its Properties",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "त्रिकोण आणि त्याचे गुणधर्म"
   },
   {
     "id": "u_dbfd7ed17eb6",
@@ -3979,7 +4340,8 @@
     "title": "Congruence of Triangles",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "त्रिकोणांची एकरूपता"
   },
   {
     "id": "u_7bde4153b55a",
@@ -3990,7 +4352,8 @@
     "title": "Comparing Quantities",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राशींची तुलना"
   },
   {
     "id": "u_f666b11f0781",
@@ -4001,7 +4364,8 @@
     "title": "Rational Numbers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "परिमेय संख्या"
   },
   {
     "id": "u_774c28363800",
@@ -4012,7 +4376,8 @@
     "title": "Practical Geometry",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रात्यक्षिक भूमिती"
   },
   {
     "id": "u_616a88642ae5",
@@ -4023,7 +4388,8 @@
     "title": "Perimeter and Area",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "परिमिती आणि क्षेत्रफळ"
   },
   {
     "id": "u_105d0e068473",
@@ -4034,7 +4400,8 @@
     "title": "Algebraic Expressions",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बैजिक राशी"
   },
   {
     "id": "u_b51d2c3e2be5",
@@ -4045,7 +4412,8 @@
     "title": "Exponents and Powers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "घातांक आणि घातसंख्या"
   },
   {
     "id": "u_7a7a2beacfa5",
@@ -4056,7 +4424,8 @@
     "title": "Rational Numbers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "परिमेय संख्या"
   },
   {
     "id": "u_03311efbc207",
@@ -4067,7 +4436,8 @@
     "title": "Linear Equations in One Variable",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "एकचल रेषीय समीकरणे"
   },
   {
     "id": "u_2c5919088754",
@@ -4078,7 +4448,8 @@
     "title": "Understanding Quadrilaterals",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "चौकोन समजून घेताना"
   },
   {
     "id": "u_fc636f553e65",
@@ -4089,7 +4460,8 @@
     "title": "Practical Geometry",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रात्यक्षिक भूमिती"
   },
   {
     "id": "u_cadc358c07df",
@@ -4100,7 +4472,8 @@
     "title": "Data Handling",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आकडेवारी हाताळणी"
   },
   {
     "id": "u_8f6ea742e5b8",
@@ -4111,7 +4484,8 @@
     "title": "Squares and Square Roots",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वर्ग आणि वर्गमूळ"
   },
   {
     "id": "u_2b4aa832cd0e",
@@ -4122,7 +4496,8 @@
     "title": "Cubes and Cube Roots",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "घन आणि घनमूळ"
   },
   {
     "id": "u_473a9dd855a0",
@@ -4133,7 +4508,8 @@
     "title": "Comparing Quantities (%, Profit-Loss, Interest)",
     "marker": "G",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राशींची तुलना (%, नफा-तोटा, व्याज)"
   },
   {
     "id": "u_bb2fb8105c8d",
@@ -4144,7 +4520,8 @@
     "title": "Algebraic Expressions and Identities",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बैजिक राशी आणि सर्वसमिका"
   },
   {
     "id": "u_2e0bb18b7826",
@@ -4155,7 +4532,8 @@
     "title": "Direct and Inverse Proportions",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रत्यक्ष आणि व्यस्त प्रमाण"
   },
   {
     "id": "u_0524ab698bfe",
@@ -4166,7 +4544,8 @@
     "title": "Mensuration",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "क्षेत्रफळ व घनफळ मापन"
   },
   {
     "id": "u_3a9f9b4fe78f",
@@ -4177,7 +4556,8 @@
     "title": "Exponents and Powers",
     "marker": "S",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "घातांक आणि घातसंख्या"
   },
   {
     "id": "c_da2a8613f3e6",
@@ -4188,7 +4568,8 @@
     "title": "Rise of Shivaji Maharaj and the Maratha Empire",
     "marker": "O",
     "paperType": "B",
-    "pageCount": 27
+    "pageCount": 27,
+    "titleMr": "छत्रपती शिवाजी महाराजांचा उदय आणि मराठा साम्राज्य"
   },
   {
     "id": "c_4d521c0be6a8",
@@ -4199,7 +4580,8 @@
     "title": "Maratha Administration: Ashtapradhan and Revenue System",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मराठा प्रशासन: अष्टप्रधान मंडळ आणि महसूल व्यवस्था"
   },
   {
     "id": "c_8ddecc84d6a6",
@@ -4210,7 +4592,8 @@
     "title": "Peshwa Period and Expansion of Maratha Power",
     "marker": "O",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पेशवाईचा काळ आणि मराठा सत्तेचा विस्तार"
   },
   {
     "id": "c_32c676280550",
@@ -4221,7 +4604,8 @@
     "title": "British Conquest of Maharashtra (Anglo-Maratha Wars)",
     "marker": "S",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्रावरील ब्रिटिश विजय (इंग्रज-मराठा युद्धे)"
   },
   {
     "id": "c_80348f423a93",
@@ -4232,7 +4616,8 @@
     "title": "Social Reformers: Mahatma Jyotiba Phule and Savitribai Phule",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 1
+    "pageCount": 1,
+    "titleMr": "समाजसुधारक: महात्मा जोतिबा फुले आणि सावित्रीबाई फुले"
   },
   {
     "id": "c_043c4a90019c",
@@ -4243,7 +4628,8 @@
     "title": "Social Reformers: Gopal Ganesh Agarkar and M.G. Ranade",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "समाजसुधारक: गोपाळ गणेश आगरकर आणि म.गो. रानडे"
   },
   {
     "id": "c_add45f0a9a0b",
@@ -4254,7 +4640,8 @@
     "title": "Dr. Babasaheb Ambedkar and the Social Justice Movement",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 52
+    "pageCount": 52,
+    "titleMr": "डॉ. बाबासाहेब आंबेडकर आणि सामाजिक न्याय चळवळ"
   },
   {
     "id": "c_c85584ecfc39",
@@ -4265,7 +4652,8 @@
     "title": "Maharshi Dhondo Keshav Karve and Women's Education",
     "marker": "O",
     "paperType": "M",
-    "pageCount": 9
+    "pageCount": 9,
+    "titleMr": "महर्षी धोंडो केशव कर्वे आणि स्त्री शिक्षण"
   },
   {
     "id": "c_36f11f778ad1",
@@ -4276,7 +4664,8 @@
     "title": "Freedom Movement in Maharashtra (Lokmanya Tilak and others)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्रातील स्वातंत्र्य चळवळ (लोकमान्य टिळक व इतर)"
   },
   {
     "id": "c_1d653c38f385",
@@ -4287,7 +4676,8 @@
     "title": "Samyukta Maharashtra Movement",
     "marker": "S",
     "paperType": "B",
-    "pageCount": 2
+    "pageCount": 2,
+    "titleMr": "संयुक्त महाराष्ट्र चळवळ"
   },
   {
     "id": "c_23f69f387c4f",
@@ -4298,7 +4688,8 @@
     "title": "Formation of Maharashtra State (1 May 1960)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 18
+    "pageCount": 18,
+    "titleMr": "महाराष्ट्र राज्याची स्थापना (१ मे १९६०)"
   },
   {
     "id": "c_61b99a8ab018",
@@ -4309,7 +4700,8 @@
     "title": "Cooperative Movement in Maharashtra",
     "marker": "S",
     "paperType": "M",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "महाराष्ट्रातील सहकार चळवळ"
   },
   {
     "id": "c_50d70809c570",
@@ -4320,7 +4712,8 @@
     "title": "Maharashtra's Contribution to Indian Culture, Saints and Literature",
     "marker": "S",
     "paperType": "M",
-    "pageCount": 102
+    "pageCount": 102,
+    "titleMr": "भारतीय संस्कृती, संत व साहित्यात महाराष्ट्राचे योगदान"
   },
   {
     "id": "c_34216d9e6a1f",
@@ -4331,7 +4724,8 @@
     "title": "Physical Divisions: Konkan, Sahyadri (Western Ghats), Desh/Plateau, Vidarbha, Marathwada",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 24
+    "pageCount": 24,
+    "titleMr": "प्राकृतिक विभाग: कोकण, सह्याद्री (पश्चिम घाट), देश/पठार, विदर्भ, मराठवाडा"
   },
   {
     "id": "c_6efdd99969c9",
@@ -4342,7 +4736,8 @@
     "title": "River Systems of Maharashtra: Godavari, Krishna, Tapi, Narmada basins",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 7
+    "pageCount": 7,
+    "titleMr": "महाराष्ट्रातील नदीप्रणाली: गोदावरी, कृष्णा, तापी, नर्मदा खोरी"
   },
   {
     "id": "c_5027e42230d4",
@@ -4353,7 +4748,8 @@
     "title": "Climate and Rainfall Pattern of Maharashtra",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 5
+    "pageCount": 5,
+    "titleMr": "महाराष्ट्राचे हवामान आणि पर्जन्यमान"
   },
   {
     "id": "c_78fadd58588b",
@@ -4364,7 +4760,8 @@
     "title": "Soil Types of Maharashtra",
     "marker": "G",
     "paperType": "M",
-    "pageCount": 20
+    "pageCount": 20,
+    "titleMr": "महाराष्ट्रातील मृदेचे प्रकार"
   },
   {
     "id": "c_8e5a733011fb",
@@ -4375,7 +4772,8 @@
     "title": "Agriculture and Major Crops of Maharashtra",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 3
+    "pageCount": 3,
+    "titleMr": "महाराष्ट्रातील शेती आणि प्रमुख पिके"
   },
   {
     "id": "c_fbf5535fe025",
@@ -4386,7 +4784,8 @@
     "title": "Minerals and Industries of Maharashtra",
     "marker": "O",
     "paperType": "M",
-    "pageCount": 6
+    "pageCount": 6,
+    "titleMr": "महाराष्ट्रातील खनिजे आणि उद्योग"
   },
   {
     "id": "c_523b5f470a5f",
@@ -4397,7 +4796,8 @@
     "title": "Irrigation Projects and Water Management in Maharashtra",
     "marker": "G",
     "paperType": "M",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्रातील सिंचन प्रकल्प आणि जल व्यवस्थापन"
   },
   {
     "id": "c_85c8d68fe5d6",
@@ -4408,7 +4808,8 @@
     "title": "Administrative Divisions: Districts and Divisions of Maharashtra",
     "marker": "O",
     "paperType": "P",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रशासकीय विभाग: महाराष्ट्रातील जिल्हे आणि विभाग"
   },
   {
     "id": "c_153c3c673399",
@@ -4419,7 +4820,8 @@
     "title": "Tourism, Forts and Heritage Sites of Maharashtra",
     "marker": "S",
     "paperType": "P",
-    "pageCount": 10
+    "pageCount": 10,
+    "titleMr": "महाराष्ट्रातील पर्यटन, गड-किल्ले आणि वारसास्थळे"
   },
   {
     "id": "c_b69b77d63986",
@@ -4430,7 +4832,8 @@
     "title": "Maharashtra State Legislature: Vidhan Sabha and Vidhan Parishad",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 28
+    "pageCount": 28,
+    "titleMr": "महाराष्ट्र राज्य विधिमंडळ: विधानसभा आणि विधान परिषद"
   },
   {
     "id": "c_ce6228b8ab36",
@@ -4441,7 +4844,8 @@
     "title": "Panchayati Raj in Maharashtra: Zilla Parishad, Panchayat Samiti, Gram Panchayat",
     "marker": "G",
     "paperType": "B",
-    "pageCount": 10
+    "pageCount": 10,
+    "titleMr": "महाराष्ट्रातील पंचायत राज: जिल्हा परिषद, पंचायत समिती, ग्रामपंचायत"
   },
   {
     "id": "c_ce67e2a5444e",
@@ -4452,7 +4856,8 @@
     "title": "Urban Local Bodies: Municipal Corporations and Municipal Councils",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नागरी स्थानिक स्वराज्य संस्था: महानगरपालिका आणि नगरपरिषदा"
   },
   {
     "id": "c_5ac6ca6a181e",
@@ -4463,7 +4868,8 @@
     "title": "State Election Commission and Local Body Elections",
     "marker": "G",
     "paperType": "M",
-    "pageCount": 55
+    "pageCount": 55,
+    "titleMr": "राज्य निवडणूक आयोग आणि स्थानिक स्वराज्य संस्था निवडणुका"
   },
   {
     "id": "u_7ed2dd83d214",
@@ -4474,7 +4880,8 @@
     "title": "Salient Features of the Constitution",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राज्यघटनेची ठळक वैशिष्ट्ये"
   },
   {
     "id": "u_138fc55ad327",
@@ -4485,7 +4892,8 @@
     "title": "Preamble and Basic Structure",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उद्देशिका आणि मूलभूत संरचना"
   },
   {
     "id": "u_3a80b8547778",
@@ -4496,7 +4904,8 @@
     "title": "Fundamental Duties and DPSP",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मूलभूत कर्तव्ये आणि मार्गदर्शक तत्त्वे"
   },
   {
     "id": "u_7af76919ab48",
@@ -4507,7 +4916,8 @@
     "title": "Union Executive - President and PM",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "केंद्रीय कार्यकारी मंडळ - राष्ट्रपती आणि पंतप्रधान"
   },
   {
     "id": "u_c7500ba26425",
@@ -4518,7 +4928,8 @@
     "title": "Parliament - Lok Sabha and Rajya Sabha",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संसद - लोकसभा आणि राज्यसभा"
   },
   {
     "id": "u_e7fd0fe28a6b",
@@ -4529,7 +4940,8 @@
     "title": "Judiciary - Supreme Court and High Courts",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "न्यायव्यवस्था - सर्वोच्च न्यायालय आणि उच्च न्यायालये"
   },
   {
     "id": "u_b460a23f047d",
@@ -4540,7 +4952,8 @@
     "title": "Constitutional Bodies (EC, CAG, UPSC)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संविधानिक संस्था (निवडणूक आयोग, CAG, UPSC)"
   },
   {
     "id": "u_188f56b86f85",
@@ -4551,7 +4964,8 @@
     "title": "Non-Constitutional Bodies (NITI Aayog etc.)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "असांविधानिक संस्था (नीती आयोग इ.)"
   },
   {
     "id": "u_c0b021d10445",
@@ -4562,7 +4976,8 @@
     "title": "Local Government - Panchayati Raj and Municipalities",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "स्थानिक स्वराज्य संस्था - पंचायत राज आणि नगरपालिका"
   },
   {
     "id": "c_32655fb882fc",
@@ -4573,7 +4988,8 @@
     "title": "Historical Background & Making of the Constitution",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "ऐतिहासिक पार्श्वभूमी व राज्यघटनेची निर्मिती"
   },
   {
     "id": "c_fdb3e31abe0a",
@@ -4584,7 +5000,8 @@
     "title": "Centre-State Relations / Federalism",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "केंद्र-राज्य संबंध / संघराज्यवाद"
   },
   {
     "id": "c_ffd0c536cb77",
@@ -4595,7 +5012,8 @@
     "title": "Fundamental Rights",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "मूलभूत हक्क"
   },
   {
     "id": "c_4dba020b8a02",
@@ -4606,7 +5024,8 @@
     "title": "Parliament - Lok Sabha & Rajya Sabha",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संसद - लोकसभा आणि राज्यसभा"
   },
   {
     "id": "c_93bf7db852bb",
@@ -4617,7 +5036,8 @@
     "title": "Supreme Court & Judiciary",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सर्वोच्च न्यायालय आणि न्यायव्यवस्था"
   },
   {
     "id": "c_7aee01a2c0a0",
@@ -4628,7 +5048,8 @@
     "title": "Panchayati Raj & Local Government",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पंचायत राज आणि स्थानिक स्वराज्य संस्था"
   },
   {
     "id": "c_e15bd5925708",
@@ -4639,7 +5060,8 @@
     "title": "Political Parties & Elections",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राजकीय पक्ष आणि निवडणुका"
   },
   {
     "id": "c_3827c774aed9",
@@ -4650,7 +5072,8 @@
     "title": "President, PM, Council of Ministers",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राष्ट्रपती, पंतप्रधान, मंत्रिपरिषद"
   },
   {
     "id": "c_89011a723d52",
@@ -4661,7 +5084,8 @@
     "title": "Emergency Provisions / Power Sharing (nearest proxy)",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आणीबाणी तरतुदी / सत्तावाटप (जवळचा संदर्भ)"
   },
   {
     "id": "c_e6d0635f5198",
@@ -4672,7 +5096,8 @@
     "title": "Constitutional Bodies (EC, UPSC, CAG, Finance Comm.)",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संविधानिक संस्था (निवडणूक आयोग, UPSC, CAG, वित्त आयोग)"
   },
   {
     "id": "u_89b1f29eb9a0",
@@ -4683,7 +5108,8 @@
     "title": "Advent of Europeans in India",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतात युरोपियनांचे आगमन"
   },
   {
     "id": "u_3f036da90d72",
@@ -4694,7 +5120,8 @@
     "title": "Formation of Indian National Congress",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतीय राष्ट्रीय काँग्रेसची स्थापना"
   },
   {
     "id": "u_0c4a86cb6abc",
@@ -4705,7 +5132,8 @@
     "title": "Partition of Bengal & Swadeshi Movement",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बंगालची फाळणी व स्वदेशी चळवळ"
   },
   {
     "id": "u_b1971e08294c",
@@ -4716,7 +5144,8 @@
     "title": "Gandhian Era - Non-Cooperation Movement",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "गांधीयुग - असहकार चळवळ"
   },
   {
     "id": "u_88514283e09e",
@@ -4727,7 +5156,8 @@
     "title": "Civil Disobedience Movement",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सविनय कायदेभंग चळवळ"
   },
   {
     "id": "u_12c8649b7a0c",
@@ -4738,7 +5168,8 @@
     "title": "Quit India Movement",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "चले जाव चळवळ"
   },
   {
     "id": "u_9ba0ead461a5",
@@ -4749,7 +5180,8 @@
     "title": "Revolutionary Activities",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "क्रांतिकारी चळवळी"
   },
   {
     "id": "u_b8f87f872944",
@@ -4760,7 +5192,8 @@
     "title": "Constitutional Developments (Acts)",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "संविधानिक विकास (कायदे)"
   },
   {
     "id": "u_62c4d941be1e",
@@ -4771,7 +5204,8 @@
     "title": "Partition and Independence",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "फाळणी आणि स्वातंत्र्य"
   },
   {
     "id": "c_5584ee814d84",
@@ -4782,7 +5216,8 @@
     "title": "Indian National Movement 1870s-1947",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतीय राष्ट्रीय चळवळ १८७० ते १९४७"
   },
   {
     "id": "c_1f9d754ea3c1",
@@ -4793,7 +5228,8 @@
     "title": "Revolt of 1857",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "१८५७ चा उठाव"
   },
   {
     "id": "c_b1aa21ceac5b",
@@ -4804,7 +5240,8 @@
     "title": "Socio-Religious Reform Movements",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सामाजिक-धार्मिक सुधारणा चळवळी"
   },
   {
     "id": "c_7762b466bb54",
@@ -4815,7 +5252,8 @@
     "title": "Advent of Europeans / East India Company",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "युरोपियनांचे आगमन / ईस्ट इंडिया कंपनी"
   },
   {
     "id": "c_55fd485efae7",
@@ -4826,7 +5264,8 @@
     "title": "Land Revenue Systems (Permanent/Ryotwari/Mahalwari)",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जमीन महसूल पद्धती (कायमधारा/रयतवारी/महालवारी)"
   },
   {
     "id": "c_ecff0ad1dc82",
@@ -4837,7 +5276,8 @@
     "title": "British Education & Press Policy",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "ब्रिटिश शिक्षण व वृत्तपत्र धोरण"
   },
   {
     "id": "c_f97985a1a2c7",
@@ -4848,7 +5288,8 @@
     "title": "Post-Independence Consolidation & Integration",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "स्वातंत्र्योत्तर एकत्रीकरण व विलीनीकरण"
   },
   {
     "id": "u_faabea4b18e4",
@@ -4859,7 +5300,8 @@
     "title": "Earth's Structure and Landforms",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पृथ्वीची रचना आणि भूरूपे"
   },
   {
     "id": "u_737f3a49f5fe",
@@ -4870,7 +5312,8 @@
     "title": "Weathering and Erosion",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "विदारण आणि धूप"
   },
   {
     "id": "u_6eb8869c4b8b",
@@ -4881,7 +5324,8 @@
     "title": "Rivers and Landforms",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नद्या आणि भूरूपे"
   },
   {
     "id": "u_b7178e75b027",
@@ -4892,7 +5336,8 @@
     "title": "Coastal Landforms",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "किनारी भूरूपे"
   },
   {
     "id": "u_e485f61c0fa5",
@@ -4903,7 +5348,8 @@
     "title": "Climate - Temperature and Pressure Belts",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "हवामान - तापमान आणि दाबपट्टे"
   },
   {
     "id": "u_8d8aac35f828",
@@ -4914,7 +5360,8 @@
     "title": "Winds and Ocean Currents",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वारे आणि सागरी प्रवाह"
   },
   {
     "id": "u_465c41ac0be0",
@@ -4925,7 +5372,8 @@
     "title": "Humidity, Clouds and Precipitation",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आर्द्रता, ढग आणि पर्जन्य"
   },
   {
     "id": "u_273630b1c01f",
@@ -4936,7 +5384,8 @@
     "title": "World Climate Types",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक हवामान प्रकार"
   },
   {
     "id": "u_924746791916",
@@ -4947,7 +5396,8 @@
     "title": "Natural Vegetation and Soil",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नैसर्गिक वनस्पती आणि मृदा"
   },
   {
     "id": "u_13dc66c626d5",
@@ -4958,7 +5408,8 @@
     "title": "Economic Geography - Agriculture",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आर्थिक भूगोल - शेती"
   },
   {
     "id": "u_a3e4dbfcd8cf",
@@ -4969,7 +5420,8 @@
     "title": "Economic Geography - Industry and Minerals",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आर्थिक भूगोल - उद्योग आणि खनिजे"
   },
   {
     "id": "u_c03089be6fd5",
@@ -4980,7 +5432,8 @@
     "title": "Map Reading Practice",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नकाशा वाचन सराव"
   },
   {
     "id": "c_d8d4bbdedcb0",
@@ -4991,7 +5444,8 @@
     "title": "Earth's Interior, Rocks, Volcanoes, Earthquakes",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पृथ्वीचे अंतरंग, खडक, ज्वालामुखी, भूकंप"
   },
   {
     "id": "c_2e06769fb9b8",
@@ -5002,7 +5456,8 @@
     "title": "Atmosphere, Pressure Belts, Winds",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "वातावरण, दाबपट्टे, वारे"
   },
   {
     "id": "c_e91d186e53ca",
@@ -5013,7 +5468,8 @@
     "title": "World Climate / Monsoon Mechanism",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जागतिक हवामान / मान्सून प्रणाली"
   },
   {
     "id": "c_b3eef50b35cf",
@@ -5024,7 +5480,8 @@
     "title": "Ocean Currents & Tides",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सागरी प्रवाह आणि भरती-ओहोटी"
   },
   {
     "id": "c_8753029ca0af",
@@ -5035,7 +5492,8 @@
     "title": "Biomes & Natural Vegetation",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जीवभार प्रदेश आणि नैसर्गिक वनस्पती"
   },
   {
     "id": "c_2c0873cac66d",
@@ -5046,7 +5504,8 @@
     "title": "River Systems (India & World)",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नदीप्रणाली (भारत व जग)"
   },
   {
     "id": "c_2c6b2a03dc6a",
@@ -5057,7 +5516,8 @@
     "title": "Agricultural Geography / Cropping Patterns",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "कृषी भूगोल / पीक पद्धती"
   },
   {
     "id": "u_49e5209d8bb0",
@@ -5068,7 +5528,8 @@
     "title": "Ecology Basics and Ecosystems",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पर्यावरणशास्त्र मूलतत्त्वे आणि परिसंस्था"
   },
   {
     "id": "u_df07c93645ab",
@@ -5079,7 +5540,8 @@
     "title": "Biodiversity and Conservation",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जैवविविधता आणि संवर्धन"
   },
   {
     "id": "u_0caae1569b59",
@@ -5090,7 +5552,8 @@
     "title": "Climate Change Basics",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "हवामान बदलाची मूलतत्त्वे"
   },
   {
     "id": "u_f15dd5f70dad",
@@ -5101,7 +5564,8 @@
     "title": "Pollution - Air, Water, Soil",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "प्रदूषण - हवा, पाणी, मृदा"
   },
   {
     "id": "u_d62e52246f3f",
@@ -5112,7 +5576,8 @@
     "title": "Environmental Laws and Policies",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पर्यावरण कायदे आणि धोरणे"
   },
   {
     "id": "u_a07e9b0eedd1",
@@ -5123,7 +5588,8 @@
     "title": "International Conventions",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आंतरराष्ट्रीय करार"
   },
   {
     "id": "u_15c7725840c9",
@@ -5134,7 +5600,8 @@
     "title": "Protected Areas and Wildlife of India",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "भारतातील संरक्षित क्षेत्रे आणि वन्यजीवन"
   },
   {
     "id": "u_307ef168788c",
@@ -5145,7 +5612,8 @@
     "title": "Renewable Energy and Sustainability",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "नवीकरणीय ऊर्जा आणि शाश्वतता"
   },
   {
     "id": "u_e7a488e80a5a",
@@ -5156,7 +5624,8 @@
     "title": "Disaster Management Basics",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आपत्ती व्यवस्थापन मूलतत्त्वे"
   },
   {
     "id": "u_57ce1d41d343",
@@ -5167,7 +5636,8 @@
     "title": "Environment Current Affairs Compilation",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पर्यावरण चालू घडामोडी संकलन"
   },
   {
     "id": "u_24cad1a7602a",
@@ -5178,7 +5648,8 @@
     "title": "Revision and MCQs - Part 1",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उजळणी आणि MCQ - भाग १"
   },
   {
     "id": "u_d73eb5447eb1",
@@ -5189,7 +5660,8 @@
     "title": "Revision and MCQs - Part 2",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उजळणी आणि MCQ - भाग २"
   },
   {
     "id": "c_d27883f32b51",
@@ -5200,7 +5672,8 @@
     "title": "Biodiversity, Protected Areas, Wildlife",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "जैवविविधता, संरक्षित क्षेत्रे, वन्यजीवन"
   },
   {
     "id": "c_191178081bad",
@@ -5211,7 +5684,8 @@
     "title": "Ecology & Ecosystem Basics",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पारिस्थितिकी व परिसंस्था मूलतत्त्वे"
   },
   {
     "id": "c_936f9fc5116d",
@@ -5222,7 +5696,8 @@
     "title": "Environmental Conservation & Pollution",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पर्यावरण संवर्धन आणि प्रदूषण"
   },
   {
     "id": "c_c0cb698e8a76",
@@ -5233,7 +5708,8 @@
     "title": "National Parks, Biosphere Reserves, Ramsar Sites",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राष्ट्रीय उद्याने, जीवावरण राखीव क्षेत्रे, रामसर स्थळे"
   },
   {
     "id": "c_1d7f1e0efc23",
@@ -5244,7 +5720,8 @@
     "title": "Climate Change & Int'l Conventions (proxy signal)",
     "marker": "S",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "हवामान बदल व आंतरराष्ट्रीय करार (संबंधित संकेत)"
   },
   {
     "id": "u_09ae84c7fefc",
@@ -5255,7 +5732,8 @@
     "title": "National Income Concepts",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राष्ट्रीय उत्पन्न संकल्पना"
   },
   {
     "id": "u_1b0ba7bd5ee2",
@@ -5266,7 +5744,8 @@
     "title": "Economic Growth and Planning",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "आर्थिक वाढ आणि नियोजन"
   },
   {
     "id": "u_9d7bc184035a",
@@ -5277,7 +5756,8 @@
     "title": "Banking and RBI Functions",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बँकिंग आणि RBI चे कार्य"
   },
   {
     "id": "u_4d7a8dd59a12",
@@ -5288,7 +5768,8 @@
     "title": "Money and Inflation",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पैसा आणि महागाई"
   },
   {
     "id": "u_51b82f33f3ec",
@@ -5299,7 +5780,8 @@
     "title": "Fiscal Policy and Union Budget",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राजकोषीय धोरण आणि केंद्रीय अर्थसंकल्प"
   },
   {
     "id": "u_dec3d6311a6e",
@@ -5310,7 +5792,8 @@
     "title": "Public Finance and Taxation",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सार्वजनिक वित्त आणि कर आकारणी"
   },
   {
     "id": "u_0d64240191b7",
@@ -5321,7 +5804,8 @@
     "title": "Agriculture Economy and Policy",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "कृषी अर्थव्यवस्था आणि धोरण"
   },
   {
     "id": "u_99ae4297d13d",
@@ -5332,7 +5816,8 @@
     "title": "Industry and Infrastructure",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उद्योग आणि पायाभूत सुविधा"
   },
   {
     "id": "u_237b3a7a3fed",
@@ -5343,7 +5828,8 @@
     "title": "External Sector - Trade and BoP",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बाह्य क्षेत्र - व्यापार आणि व्यवहारतोल"
   },
   {
     "id": "u_a3e5c69d73b1",
@@ -5354,7 +5840,8 @@
     "title": "Employment and Poverty",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "रोजगार आणि गरिबी"
   },
   {
     "id": "u_20d12a58a7e7",
@@ -5365,7 +5852,8 @@
     "title": "Revision and MCQs",
     "marker": null,
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "उजळणी आणि MCQ"
   },
   {
     "id": "c_79f97c862ccf",
@@ -5376,7 +5864,8 @@
     "title": "National Income & Growth Indicators",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "राष्ट्रीय उत्पन्न व वाढीचे निर्देशांक"
   },
   {
     "id": "c_2763e0bbb51d",
@@ -5387,7 +5876,8 @@
     "title": "Banking, RBI & Monetary Policy",
     "marker": "O",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "बँकिंग, RBI आणि चलनविषयक धोरण"
   },
   {
     "id": "c_9370089698d5",
@@ -5398,7 +5888,8 @@
     "title": "Sectors of Economy / Agriculture / Industry",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "अर्थव्यवस्थेची क्षेत्रे / शेती / उद्योग"
   },
   {
     "id": "c_08272c056533",
@@ -5409,7 +5900,8 @@
     "title": "Trade, Globalisation, Balance of Payments",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "व्यापार, जागतिकीकरण, व्यवहारतोल"
   },
   {
     "id": "c_f22e2f15a77d",
@@ -5420,7 +5912,8 @@
     "title": "Five-Year Plans, NITI Aayog, Budget & Fiscal Policy",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "पंचवार्षिक योजना, नीती आयोग, अर्थसंकल्प व राजकोषीय धोरण"
   },
   {
     "id": "c_e7e61d1fc5bf",
@@ -5431,7 +5924,8 @@
     "title": "Poverty, Food Security, PDS",
     "marker": "G",
     "paperType": null,
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "गरिबी, अन्न सुरक्षा, सार्वजनिक वितरण व्यवस्था"
   },
   {
     "id": "u_c6d8a2a21359",
@@ -5442,7 +5936,8 @@
     "title": "Maharashtra State Budget and Economic Survey Highlights (latest year)",
     "marker": "G",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "महाराष्ट्र राज्य अर्थसंकल्प आणि आर्थिक पाहणी ठळक मुद्दे (ताजे वर्ष)"
   },
   {
     "id": "u_c7e136076ba8",
@@ -5453,7 +5948,8 @@
     "title": "Cooperative Sugar Factories and Credit Societies",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "सहकारी साखर कारखाने आणि पतसंस्था"
   },
   {
     "id": "u_7537caf76366",
@@ -5464,7 +5960,8 @@
     "title": "Industrial Policy and MIDC (Maharashtra Industrial Development Corp.)",
     "marker": "S",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "औद्योगिक धोरण आणि MIDC (महाराष्ट्र औद्योगिक विकास महामंडळ)"
   },
   {
     "id": "u_99ac6e8b0308",
@@ -5475,7 +5972,8 @@
     "title": "Agriculture Economy and Rural Development Schemes",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "कृषी अर्थव्यवस्था आणि ग्रामीण विकास योजना"
   },
   {
     "id": "u_472d303fbaa5",
@@ -5486,6 +5984,7 @@
     "title": "Employment Schemes: Rojgar Hami Yojana, Mahatma Phule Jan Arogya Yojana",
     "marker": "O",
     "paperType": "B",
-    "pageCount": null
+    "pageCount": null,
+    "titleMr": "रोजगार योजना: रोजगार हमी योजना, महात्मा फुले जन आरोग्य योजना"
   }
 ]
